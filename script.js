@@ -43,7 +43,7 @@ function vibrateTouch() {
 }
 
 // 3. Fallback para imagens com erro de carregamento
-const PLACEHOLDER_IMG = "https://upload.wikimedia.org/wikipedia/commons/5/53/Pok%C3%A9_Ball_icon.svg";
+const PLACEHOLDER_IMG = "icon-192.png";
 
 // ── MULTI-TCG ──────────────────────────────────────────────────────────────
 // A chave (ex: "onepiece") é o valor do campo "tcg" no index.json.
@@ -84,7 +84,24 @@ const state = {
   trainerCards: [],              // <-- NOVO: cache de cartas de treinadores/itens
   trainersCardsByName: {},           // <-- Guarda as cartas agrupadas por Treinador { "Misty": [cards...] }
   trainerRepresentatives: {},        // <-- Guarda a carta de capa/favorita de cada Treinador
+  cardsJson: [],                     // <-- Cartas já carregadas (base para indexar por espécie sob demanda)
+  speciesIndexed: false,             // <-- A Pokédex (pokedex.json) já foi baixada e as cartas indexadas?
 };
+
+// ── Caminhos do Firestore do usuário logado (antes repetidos em ~24 lugares) ──
+//   userDoc("collections", id)  → doc(db, "artifacts", appId, "users", uid, "collections", id)
+//   userCol("custom_cards")     → collection(db, "artifacts", appId, "users", uid, "custom_cards")
+const userPath = (...parts) => ["artifacts", firebaseConfig.appId, "users", state.user.uid, ...parts];
+const userDoc = (...parts) => doc(db, ...userPath(...parts));
+const userCol = (...parts) => collection(db, ...userPath(...parts));
+
+// Valor da coleção: declarações aqui no topo porque o listener de login já as usa
+const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const valueKey = () => `collection_value_v1:${state.user?.uid || "anon"}`;
+let valueRun = null; // { cancelled } enquanto o cálculo roda
+
+// Escapa texto para uso seguro dentro de atributos/HTML montados por template string
+const escHTML = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 
 // --- SISTEMA DE TOAST NOTIFICATIONS ---
@@ -111,7 +128,7 @@ function showToast(message, type = 'info', duration = 3500) {
     toast.innerHTML = `
         <i class="fa-solid ${config.icon} text-lg shrink-0"></i>
         <p class="text-xs font-medium text-slate-200 flex-1 leading-snug">${message}</p>
-        <button class="text-slate-500 hover:text-slate-300 transition text-xs ml-2" onclick="this.parentElement.remove()">
+        <button class="text-slate-400 hover:text-slate-300 transition text-xs ml-2" onclick="this.parentElement.remove()">
             <i class="fa-solid fa-xmark"></i>
         </button>
     `;
@@ -246,7 +263,7 @@ state.currentCopaTeam = null;
 // --- FUNÇÕES DA COPA (DINÂMICAS) ---
 function attachCopaListener() {
   if (!state.user) return;
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "copa_2026", "stickers");
+  const docRef = userDoc("copa_2026", "stickers");
   
   if (state.unsubscribeMap['copa']) state.unsubscribeMap['copa']();
   
@@ -263,7 +280,7 @@ function attachCopaListener() {
 
 async function toggleCopaSticker(stickerId, isOwned) {
   if (!state.user) return;
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "copa_2026", "stickers");
+  const docRef = userDoc("copa_2026", "stickers");
   try {
     await setDoc(docRef, { [stickerId]: !isOwned }, { merge: true });
   } catch (error) {
@@ -310,7 +327,7 @@ function renderCopaTeams() {
     const pct = Math.round((ownedInTeam / team.count) * 100) || 0;
     
     const flagHTML = team.iso 
-        ? `<img src="https://flagcdn.com/w40/${team.iso}.png" class="w-8 h-6 rounded-sm object-cover shadow-sm border border-slate-700" alt="${team.name}">`
+        ? `<img referrerpolicy="no-referrer" src="https://flagcdn.com/w40/${team.iso}.png" class="w-8 h-6 rounded-sm object-cover shadow-sm border border-slate-700" alt="${team.name}" width="32" height="24" loading="lazy" decoding="async">`
         : `<div class="w-8 h-6 rounded-sm bg-slate-800 flex items-center justify-center border border-slate-700"><i class="fa-solid ${team.icon} text-emerald-500 text-xs"></i></div>`;
 
     const btn = document.createElement("button");
@@ -322,7 +339,7 @@ function renderCopaTeams() {
           ${flagHTML}
           <div>
             <h4 class="font-bold text-white text-sm group-hover:text-emerald-400 transition">${team.name}</h4>
-            <p class="text-[10px] text-slate-500 font-mono">${team.id}</p>
+            <p class="text-[10px] text-slate-400 font-mono">${team.id}</p>
           </div>
         </div>
         <div class="flex flex-col items-end">
@@ -360,7 +377,7 @@ function renderCopaStickers(teamId) {
   grid.innerHTML = "";
   
   const flagHTML = team.iso 
-      ? `<img src="https://flagcdn.com/w40/${team.iso}.png" class="w-8 h-6 rounded object-cover shadow-sm mr-3 border border-slate-700" alt="${team.name}">`
+      ? `<img referrerpolicy="no-referrer" src="https://flagcdn.com/w40/${team.iso}.png" class="w-8 h-6 rounded object-cover shadow-sm mr-3 border border-slate-700" alt="${team.name}" width="32" height="24" loading="lazy" decoding="async">`
       : `<i class="fa-solid ${team.icon || 'fa-futbol'} text-emerald-500 text-xl mr-3"></i>`;
       
   document.querySelector("#copa-details-title").innerHTML = `<div class="flex items-center">${flagHTML} <span>${team.name}</span></div>`;
@@ -380,7 +397,7 @@ function renderCopaStickers(teamId) {
     btn.className = `aspect-square flex flex-col items-center justify-center rounded-xl font-bold text-sm border-2 transition-all duration-200 transform hover:scale-105 active:scale-95 ${
       isOwned 
         ? 'bg-emerald-500/20 border-emerald-500 text-emerald-400 shadow-[0_0_15px_rgba(16,185,129,0.3)]' 
-        : 'bg-slate-800 border-slate-700 text-slate-500 hover:border-slate-500 hover:text-slate-300'
+        : 'bg-slate-800 border-slate-700 text-slate-400 hover:border-slate-500 hover:text-slate-300'
     }`;
     
     btn.innerHTML = `<span>${displayNum}</span>`;
@@ -552,20 +569,26 @@ function populateThematicSelectInAddModal() {
 }
 
 // --- AUTENTICAÇÃO ---
-$("#login-btn").addEventListener("click", async () => {
-  const email = $("#login-email").value;
+$("#login-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = $("#login-email").value.trim();
   const pass = $("#login-pass").value;
+  const btn = $("#login-btn");
   $("#login-error").classList.add("hidden");
+  btn.disabled = true;
   try { 
       await signInWithEmailAndPassword(auth, email, pass); 
       showToast("Bem-vindo, Treinador!", "success");
   } catch (err) { 
       $("#login-error").classList.remove("hidden"); 
+  } finally {
+      btn.disabled = false;
   }
 });
 
 $("#logout-btn").addEventListener("click", () => {
     signOut(auth);
+    $("#login-pass").value = "";
     showToast("Sessão encerrada.", "info");
 });
 
@@ -580,13 +603,16 @@ onAuthStateChanged(auth, (user) => {
     state.unsubscribeMap = {};
     state.collections = {}; 
 
+    renderValueSummary();
     loadData();
     attachPokedexPrefsListener();
     attachCopaListener(); 
     attachThematicListener(); 
     attachTrainerPrefsListener(); // <-- Adicione esta linha
   } else {
+    if (valueRun) valueRun.cancelled = true;
     state.user = null;
+    renderValueSummary();
     $("#login-screen").classList.remove("hidden"); // <-- CORRIGIDO! Mantém a tela de login visível para deslogados
     $("#main-content").classList.add("hidden");
     Object.values(state.unsubscribeMap).forEach(unsub => unsub());
@@ -614,18 +640,23 @@ document.querySelectorAll(".view-tab").forEach(tab => {
       $("#view-albums").classList.remove("hidden");
     } else if (view === "pokedex") {
       $("#view-pokedex").classList.remove("hidden");
-      renderPokedex();
+      openSpeciesView("#pokedex-grid", () => { if (state.currentView === "pokedex") renderPokedex(); });
     } else if (view === "trainers") {
       $("#view-trainers").classList.remove("hidden");
-      renderTrainers();
+      openSpeciesView("#trainers-grid", () => { if (state.currentView === "trainers") renderTrainers(); });
     } else if (view === "copa") {
       $("#view-copa").classList.remove("hidden");
       renderCopaTeams();
     } else if (view === "tcgdex") {
       $("#view-tcgdex").classList.remove("hidden");
+      ensurePokedex().catch(() => {}); // nomes japoneses ↔ inglês dependem da Pokédex
     } else if (view === "custom-col") {
       $("#view-custom-col").classList.remove("hidden");
       renderThematicAlbums();
+      // A ordenação das cartas temáticas usa o nº da Pokédex: carrega em segundo plano e redesenha
+      if (!state.pokedexSpecies.length) ensurePokedex().then(() => {
+        if (state.currentView === "custom-col" && state.currentThematicCollection) renderThematicCards();
+      }).catch(() => {});
     }
   });
 });
@@ -750,18 +781,11 @@ document.querySelectorAll(".pokedex-filter-btn").forEach(btn => {
 // --- LÓGICA DE DADOS OTIMIZADA ---
 async function loadData() {
   let finalTCGData = [];
-  let finalPokedexData = [];
 
   try {
-    // 1. Carrega a Pokédex base e a lista de coleções (index.json)
-    const [pokedexRes, indexRes] = await Promise.all([
-      fetch("./pokedex.json"),
-      fetch("./data/index.json")
-    ]);
-    
-    finalPokedexData = await pokedexRes.json();
-    finalPokedexData.sort((a, b) => a.id - b.id);
-    state.pokedexSpecies = finalPokedexData;
+    // 1. Carrega a lista de coleções (index.json). O pokedex.json (~1 MB) só é baixado
+    //    quando alguém precisa dele (aba Pokédex/Treinadores etc.): veja ensurePokedex().
+    const indexRes = await fetch("./data/index.json");
 
     const listaColecoes = await indexRes.json();
     state.colecoesIndex = listaColecoes; // Guarda a lista de logos e nomes
@@ -794,7 +818,7 @@ async function loadData() {
   // 3. Carrega cartas avulsas customizadas do Firebase
   if (state.user) {
     try {
-      const customRef = collection(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "custom_cards");
+      const customRef = userCol("custom_cards");
       const snapshot = await getDocs(customRef);
       snapshot.forEach(docSnap => {
         let cardData = docSnap.data();
@@ -818,10 +842,86 @@ async function loadData() {
 }
 
 
+// ── Pokédex sob demanda ──
+// pokedex.json só é baixado na primeira vez que algo precisa dele; o service worker guarda
+// uma cópia, então nas próximas aberturas (e offline) ele sai do cache.
+let pokedexPromise = null;
+function ensurePokedex() {
+  if (state.pokedexSpecies.length) return Promise.resolve(state.pokedexSpecies);
+  if (!pokedexPromise) {
+    pokedexPromise = fetch("./pokedex.json")
+      .then((r) => { if (!r.ok) throw new Error(`pokedex.json: HTTP ${r.status}`); return r.json(); })
+      .then((data) => {
+        data.sort((a, b) => a.id - b.id);
+        state.pokedexSpecies = data;
+        const st = document.querySelector("#pokedex-status span");
+        if (st) st.textContent = "Pokedex base sincronizada.";
+        return data;
+      })
+      .catch((err) => { pokedexPromise = null; throw err; }); // permite tentar de novo
+  }
+  return pokedexPromise;
+}
+
+// Baixa a Pokédex (se preciso) e agrupa as cartas por espécie / treinador
+async function ensureSpeciesIndex() {
+  await ensurePokedex();
+  if (!state.speciesIndexed) indexSpeciesCards(state.cardsJson);
+}
+
+// Mostra "carregando" na grade, indexa e desenha; em caso de erro oferece tentar de novo
+function openSpeciesView(gridSel, render) {
+  if (state.speciesIndexed) { render(); return; }
+  const grid = $(gridSel);
+  if (grid) grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-400 text-xs" role="status"><i class="fa-solid fa-circle-notch animate-spin mr-2"></i>Carregando Pokédex…</div>`;
+  ensureSpeciesIndex().then(render).catch((err) => {
+    console.error("Erro ao carregar a Pokédex:", err);
+    if (grid) {
+      grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-400 text-xs">Não foi possível carregar a Pokédex. <button type="button" class="retry-pokedex underline text-sky-400 hover:text-sky-300">Tentar de novo</button></div>`;
+      grid.querySelector(".retry-pokedex")?.addEventListener("click", () => openSpeciesView(gridSel, render));
+    }
+    showToast("Não foi possível carregar a Pokédex.", "error");
+  });
+}
+
 function processTCGJson(json) {
+  state.cardsJson = json;
+  state.speciesIndexed = false;
   state.pokedexCardsBySpecies = {};
   state.trainersCardsByName = {};
   state.allCardsMap.clear();
+
+  const dynamicCollections = new Set();
+  json.forEach(card => {
+    // Guarda no mapa rápido O(1)
+    state.allCardsMap.set(`${card.Coleção}#${card.Número}`, card);
+    if (card.Coleção) dynamicCollections.add(card.Coleção);
+  });
+
+  state.collections = {};
+
+  Array.from(dynamicCollections).sort().forEach(name => {
+    const filteredCards = json.filter(c => c.Coleção === name);
+    const id = name.replace(/[\s/]/g, '').toLowerCase();
+    const tcgsDoAlbum = new Set(filteredCards.map(tcgOf));
+    if (tcgsDoAlbum.size > 1) console.warn(`A coleção "${name}" aparece em mais de um TCG (${[...tcgsDoAlbum].join(", ")}). Use nomes únicos no index.json.`);
+    state.collections[id] = { name, cards: filteredCards, owned: new Set(), tcg: filteredCards.length ? tcgOf(filteredCards[0]) : DEFAULT_TCG };
+  });
+
+  renderAlbums();
+
+  // Se a Pokédex já foi baixada, reindexa na hora; senão isso acontece quando a aba abrir
+  if (state.pokedexSpecies.length) {
+    indexSpeciesCards(json);
+    renderPokedex();
+    renderTrainers();
+  }
+}
+
+// Agrupa as cartas de Pokémon por espécie e o restante (Treinador/Item/Estádio) por nome
+function indexSpeciesCards(json) {
+  state.pokedexCardsBySpecies = {};
+  state.trainersCardsByName = {};
 
   const speciesMap = {};
   state.pokedexSpecies.forEach(s => {
@@ -842,19 +942,12 @@ function processTCGJson(json) {
     }
   });
 
-  const dynamicCollections = new Set();
-  
   // Lista de espécies oficiais para busca Tag-Team e Master Set
   const officialSpeciesKeys = Object.keys(speciesMap);
   const speciesRegex = {};
   officialSpeciesKeys.forEach(k => { speciesRegex[k] = new RegExp(`(?:^|\\W)(${k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})(?:\\W|$)`, "i"); });
 
   json.forEach(card => {
-    // Guarda no mapa rápido O(1)
-    const cardId = `${card.Coleção}#${card.Número}`;
-    state.allCardsMap.set(cardId, card);
-    if (card.Coleção) dynamicCollections.add(card.Coleção);
-
     // Pokédex e Treinadores são exclusivos de Pokémon: cartas de outros TCGs só entram nos Álbuns
     if (tcgOf(card) !== DEFAULT_TCG) return;
 
@@ -884,29 +977,15 @@ function processTCGJson(json) {
       }
       state.trainersCardsByName[groupName].push(card);
     }
-
-    if (card.Coleção) dynamicCollections.add(card.Coleção);
   });
 
-  state.collections = {};
-
-  Array.from(dynamicCollections).sort().forEach(name => {
-    const filteredCards = json.filter(c => c.Coleção === name);
-    const id = name.replace(/[\s/]/g, '').toLowerCase();
-    const tcgsDoAlbum = new Set(filteredCards.map(tcgOf));
-    if (tcgsDoAlbum.size > 1) console.warn(`A coleção "${name}" aparece em mais de um TCG (${[...tcgsDoAlbum].join(", ")}). Use nomes únicos no index.json.`);
-    state.collections[id] = { name, cards: filteredCards, owned: new Set(), tcg: filteredCards.length ? tcgOf(filteredCards[0]) : DEFAULT_TCG };
-  });
-
-  renderAlbums();
-  renderPokedex();
-  renderTrainers();
+  state.speciesIndexed = true;
 }
 
 // Carrega todas as coleções de uma só vez (Economiza até 40 conexões no Firebase)
 async function loadAllUserCollectionsOnce() {
   try {
-    const colRef = collection(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "collections");
+    const colRef = userCol("collections");
     const snapshot = await getDocs(colRef);
     snapshot.forEach(docSnap => {
       const colId = docSnap.id;
@@ -935,7 +1014,7 @@ function attachActiveCollectionListener(colId) {
     delete state.unsubscribeMap['active_collection'];
   }
 
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "collections", colId);
+  const docRef = userDoc("collections", colId);
   state.unsubscribeMap['active_collection'] = onSnapshot(docRef, (snap) => {
     const data = snap.data() || {};
     if (state.collections[colId]) {
@@ -949,7 +1028,7 @@ function attachActiveCollectionListener(colId) {
 
 function attachPokedexPrefsListener() {
   if (!state.user) return;
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "pokedex_prefs", "representatives");
+  const docRef = userDoc("pokedex_prefs", "representatives");
   onSnapshot(docRef, (snap) => {
     state.representatives = snap.data() || {};
     if (state.currentView === 'pokedex') renderPokedex();
@@ -1039,7 +1118,7 @@ function renderAlbums() {
   });
 
   if (colKeys.length === 0) {
-    grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-500 text-xs">Nenhum álbum encontrado para "${query}".</div>`;
+    grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-400 text-xs">Nenhum álbum encontrado para "${query}".</div>`;
     return;
   }
 
@@ -1070,7 +1149,7 @@ function renderAlbums() {
       ? `
         <div class="flex justify-between items-start mb-3 gap-2">
           <div class="h-12 flex items-center max-w-[65%]">
-            <img src="${logoUrl}" alt="${col.name}" class="max-h-full max-w-full object-contain filter drop-shadow">
+            <img referrerpolicy="no-referrer" src="${logoUrl}" alt="${escHTML(col.name)}" class="max-h-full max-w-full object-contain filter drop-shadow" loading="lazy" decoding="async" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('span'),{className:'text-sm font-bold text-slate-200',textContent:this.alt}))">
           </div>
           <div class="flex flex-col items-end gap-1 shrink-0">
             <span class="text-[10px] bg-slate-700 px-2 py-0.5 rounded-md text-slate-300 font-bold">${pct}%</span>
@@ -1096,7 +1175,7 @@ function renderAlbums() {
         ${headerHTML}
         <div class="flex justify-between items-center text-xs text-slate-400 mt-1">
           <span>${col.owned.size} / ${col.cards.length} obtidas</span>
-          <span class="flex items-center gap-2">${tcgBadge}${anoExibicao ? `<span class="text-[10px] text-slate-500 font-mono">${anoExibicao}</span>` : ''}</span>
+          <span class="flex items-center gap-2">${tcgBadge}${anoExibicao ? `<span class="text-[10px] text-slate-400 font-mono">${anoExibicao}</span>` : ''}</span>
         </div>
       </div>
       <div class="mt-4 w-full h-1.5 bg-slate-700 rounded-full overflow-hidden">
@@ -1143,13 +1222,13 @@ function renderCards() {
     container.className = `flex flex-col gap-2 items-center bg-slate-900/40 p-2 rounded-2xl border border-slate-800 hover:border-slate-700 transition`;
     container.innerHTML = `
       <div class="card-container relative w-full aspect-[3/4] cursor-pointer transition ${isOwned ? '' : 'grayscale opacity-40'}">
-         <img src="${card.Imagem}" class="w-full h-full object-cover rounded-xl border ${isOwned ? 'border-sky-500/50' : 'border-slate-800'}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+         <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl border ${isOwned ? 'border-sky-500/50' : 'border-slate-800'}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
          <div class="absolute bottom-0 inset-x-0 p-2 bg-black/60 backdrop-blur-sm rounded-b-xl opacity-0 hover:opacity-100 transition text-center z-30">
             <p class="text-[8px] font-bold truncate">${card.Pokemon}</p>
          </div>
       </div>
       <div class="flex items-center justify-between w-full px-1 mt-1">
-         <span class="text-[9px] font-mono text-slate-500">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}</span>
+         <span class="text-[9px] font-mono text-slate-400">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}</span>
          <div class="flex items-center gap-2">
             ${tcgOf(card) === DEFAULT_TCG ? `<button class="text-amber-400 hover:text-amber-300 transition text-xs" data-fav title="Favoritar"><i class="fa-solid fa-star"></i></button>` : ''}
             <div class="pokeball-toggle ${isOwned ? 'active' : ''}"></div>
@@ -1172,7 +1251,7 @@ function renderCards() {
 
 function renderPokedex() {
   const grid = document.querySelector("#pokedex-grid");
-  if (!grid) return;
+  if (!grid || !state.speciesIndexed) return;
 
   // Memo por renderização: antes eram 3 varreduras completas por espécie
   const memo = new Map();
@@ -1205,7 +1284,7 @@ function renderPokedex() {
   });
 
   if (!filtered.length) {
-    grid.innerHTML = `<div class="col-span-full py-10 text-center text-slate-500 text-sm">Nenhum Pokémon encontrado com estes filtros.</div>`;
+    grid.innerHTML = `<div class="col-span-full py-10 text-center text-slate-400 text-sm">Nenhum Pokémon encontrado com estes filtros.</div>`;
     return;
   }
 
@@ -1226,11 +1305,11 @@ function renderPokedex() {
     card.innerHTML = `
       <div class="absolute top-2 left-2 pokedex-number-badge ${hasAny ? '' : '!bg-slate-700 !text-slate-400'}">#${String(species.id).padStart(3, '0')}</div>
       <div class="w-[137px] h-[205px] mb-3 flex items-center justify-center relative mx-auto">
-        <img src="${img}" alt="${name}" width="137" height="205" class="max-h-full max-w-full object-contain ${hasAny ? '' : 'brightness-0 opacity-40'}" loading="lazy" decoding="async">
-        ${hasAny ? '<i class="fa-solid fa-circle-check absolute -bottom-1 -right-1 text-emerald-400 text-lg bg-slate-900 rounded-full"></i>' : '<i class="fa-solid fa-lock absolute -bottom-1 -right-1 text-slate-600 text-sm bg-slate-900 rounded-full p-1"></i>'}
+        <img referrerpolicy="no-referrer" src="${img}" alt="${name}" width="137" height="205" class="max-h-full max-w-full object-contain ${hasAny ? '' : 'brightness-0 opacity-40'}" loading="lazy" decoding="async">
+        ${hasAny ? '<i class="fa-solid fa-circle-check absolute -bottom-1 -right-1 text-emerald-400 text-lg bg-slate-900 rounded-full"></i>' : '<i class="fa-solid fa-lock absolute -bottom-1 -right-1 text-slate-400 text-sm bg-slate-900 rounded-full p-1"></i>'}
       </div>
-      <p class="text-xs font-semibold text-center truncate w-full ${hasAny ? 'text-slate-100' : 'text-slate-500'}">${name}</p>
-      <p class="text-[10px] ${hasAny ? 'text-slate-400' : 'text-slate-600'}">${ownedCards.length} ${ownedCards.length === 1 ? 'carta' : 'cartas'}</p>`;
+      <p class="text-xs font-semibold text-center truncate w-full ${hasAny ? 'text-slate-100' : 'text-slate-400'}">${name}</p>
+      <p class="text-[10px] ${hasAny ? 'text-slate-400' : 'text-slate-400'}">${ownedCards.length} ${ownedCards.length === 1 ? 'carta' : 'cartas'}</p>`;
     card.onclick = () => openPokedexModal(species);
     frag.appendChild(card);
   }
@@ -1240,7 +1319,7 @@ function renderPokedex() {
 // --- RENDERIZADOR DA GALERIA DE TREINADORES & ITENS (ESTILO POKEDEX) ---
 function renderTrainers() {
   const grid = document.querySelector("#trainers-grid");
-  if (!grid) return;
+  if (!grid || !state.speciesIndexed) return;
   grid.innerHTML = "";
 
   const trainerNames = Object.keys(state.trainersCardsByName).sort();
@@ -1284,7 +1363,7 @@ function renderTrainers() {
   });
 
   if (filteredNames.length === 0) {
-    grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-500">Nenhum Treinador ou Item encontrado com estes filtros.</div>`;
+    grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-400">Nenhum Treinador ou Item encontrado com estes filtros.</div>`;
     return;
   }
 
@@ -1315,13 +1394,13 @@ function renderTrainers() {
 
     cardEl.innerHTML = `
       <div class="w-[137px] h-[205px] mb-3 flex items-center justify-center relative mx-auto">
-        <img src="${displayImage}" class="max-h-full max-w-full object-contain rounded-lg drop-shadow-2xl transition-all duration-300 ${hasAny ? '' : 'grayscale opacity-50'}" loading="lazy">
+        <img referrerpolicy="no-referrer" src="${displayImage}" alt="" width="137" height="205" class="max-h-full max-w-full object-contain rounded-lg drop-shadow-2xl transition-all duration-300 ${hasAny ? '' : 'grayscale opacity-50'}" loading="lazy" decoding="async">
         ${hasAny 
           ? '<i class="fa-solid fa-circle-check absolute -bottom-1 -right-1 text-amber-400 text-lg bg-slate-900 rounded-full shadow"></i>' 
-          : '<i class="fa-solid fa-lock absolute -bottom-1 -right-1 text-slate-600 text-sm bg-slate-900 rounded-full p-1"></i>'}
+          : '<i class="fa-solid fa-lock absolute -bottom-1 -right-1 text-slate-400 text-sm bg-slate-900 rounded-full p-1"></i>'}
       </div>
-      <p class="text-[11px] font-black uppercase text-center truncate w-full tracking-wider ${hasAny ? 'text-slate-100' : 'text-slate-500'}">${name}</p>
-      <p class="text-[9px] font-bold ${hasAny ? 'text-amber-400' : 'text-slate-600'}">${ownedCards.length} de ${cards.length} Cartas</p>
+      <p class="text-[11px] font-black uppercase text-center truncate w-full tracking-wider ${hasAny ? 'text-slate-100' : 'text-slate-400'}">${name}</p>
+      <p class="text-[9px] font-bold ${hasAny ? 'text-amber-400' : 'text-slate-400'}">${ownedCards.length} de ${cards.length} Cartas</p>
     `;
 
     cardEl.onclick = () => openTrainersModal(name);
@@ -1350,7 +1429,7 @@ function openTrainersModal(trainerName) {
 
     cardEl.innerHTML = `
       <div class="relative group aspect-[3/4] mb-2 overflow-hidden rounded-lg">
-         <img src="${card.Imagem}" class="w-full h-full object-cover">
+         <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover" loading="lazy" decoding="async">
          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex flex-col items-center justify-center gap-3">
             <button class="set-trainer-fav-btn flex items-center gap-2 px-3 py-1.5 bg-amber-400 text-slate-950 rounded-lg text-[10px] font-bold hover:bg-amber-300 transition">
               <i class="fa-solid fa-star"></i> Capa
@@ -1364,7 +1443,7 @@ function openTrainersModal(trainerName) {
         <p class="text-[9px] text-slate-100 font-bold truncate" title="${card.Pokemon}">${card.Pokemon}</p>
         <p class="text-[8px] text-amber-400 font-medium truncate uppercase tracking-wider italic opacity-80">${card.Coleção}</p>
         <div class="flex items-center justify-between pt-1">
-          <span class="text-[8px] text-slate-500 font-mono">#${card.Número}</span>
+          <span class="text-[8px] text-slate-400 font-mono">#${card.Número}</span>
           <div class="pokeball-toggle sm ${isOwned ? 'active' : ''}"></div>
         </div>
       </div>
@@ -1409,7 +1488,7 @@ document.querySelector("#trainers-modal-close")?.addEventListener("click", () =>
 async function setTrainerRepresentative(trainerName, cardId) {
   state.trainerRepresentatives[trainerName] = cardId;
   if (!state.user) return;
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "trainer_prefs", "representatives");
+  const docRef = userDoc("trainer_prefs", "representatives");
   try {
     await setDoc(docRef, { [trainerName]: cardId }, { merge: true });
     showToast(`Capa de ${trainerName} atualizada! ⭐`, "success");
@@ -1421,7 +1500,7 @@ async function setTrainerRepresentative(trainerName, cardId) {
 // Listener para sincronizar as capas favoritas do Firebase ao logar
 function attachTrainerPrefsListener() {
   if (!state.user) return;
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "trainer_prefs", "representatives");
+  const docRef = userDoc("trainer_prefs", "representatives");
   onSnapshot(docRef, (snap) => {
     state.trainerRepresentatives = snap.data() || {};
     if (state.currentView === 'trainers') renderTrainers();
@@ -1463,7 +1542,7 @@ function openPokedexModal(species) {
   container.innerHTML = "";
 
   if (tcgCards.length === 0) {
-    container.innerHTML = `<div class="col-span-full py-20 text-center text-slate-500"><i class="fa-solid fa-box-open text-4xl mb-4"></i><p>Nenhum card TCG deste Pokémon encontrado.</p></div>`;
+    container.innerHTML = `<div class="col-span-full py-20 text-center text-slate-400"><i class="fa-solid fa-box-open text-4xl mb-4"></i><p>Nenhum card TCG deste Pokémon encontrado.</p></div>`;
   }
 
   tcgCards.forEach(card => {
@@ -1476,7 +1555,7 @@ function openPokedexModal(species) {
     cardEl.className = `relative flex flex-col gap-2 p-3 bg-slate-800/40 rounded-2xl border-2 transition ${isFav ? 'border-amber-400 shadow-[0_0_20px_rgba(251,191,36,0.2)]' : 'border-slate-700 opacity-60 hover:opacity-100'}`;
     cardEl.innerHTML = `
       <div class="relative group aspect-[3/4] mb-2 overflow-hidden rounded-lg">
-         <img src="${card.Imagem}" class="w-full h-full object-cover">
+         <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover" loading="lazy" decoding="async">
          <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex flex-col items-center justify-center gap-3">
             <button class="set-fav-btn flex items-center gap-2 px-3 py-1.5 bg-amber-400 text-slate-950 rounded-lg text-[10px] font-bold hover:bg-amber-300 transition">
               <i class="fa-solid fa-star"></i> Favorito
@@ -1490,7 +1569,7 @@ function openPokedexModal(species) {
         <p class="text-[9px] text-slate-100 font-bold truncate">${card.Pokemon}</p>
         <p class="text-[8px] text-sky-400 font-medium truncate uppercase tracking-wider italic opacity-80">${card.Coleção}</p>
         <div class="flex items-center justify-between pt-1">
-          <span class="text-[8px] text-slate-500 font-mono">#${card.Número}</span>
+          <span class="text-[8px] text-slate-400 font-mono">#${card.Número}</span>
           <div class="pokeball-toggle sm ${isOwned ? 'active' : ''}"></div>
         </div>
       </div>
@@ -1515,7 +1594,7 @@ $("#pokedex-modal-close").onclick = () => $("#pokedex-modal").classList.add("hid
 
 async function setPokedexRepresentative(pokemonName, cardId) {
   if (!state.user) return;
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "pokedex_prefs", "representatives");
+  const docRef = userDoc("pokedex_prefs", "representatives");
   try {
     await setDoc(docRef, { [pokemonName]: cardId }, { merge: true });
     showToast(`Carta favorita atualizada para ${pokemonName}!⭐`, "success");
@@ -1543,7 +1622,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
   }
 
   // 2. Gravação no Firebase
-  const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "collections", colId);
+  const docRef = userDoc("collections", colId);
   try {
     await setDoc(docRef, { [cardId]: !isOwned }, { merge: true });
     showToast(!isOwned ? "Carta adicionada à coleção! ✔️" : "Carta removida da coleção.", !isOwned ? "success" : "info");
@@ -1565,7 +1644,6 @@ async function toggleCard(cardId, isOwned, silent = false) {
 
 // ---- Preço estimado em R$ (preços do TCGdex + câmbio da AwesomeAPI) ----
 const PRICE_TTL = 6 * 3600 * 1000;
-const priceCache = new Map();
 let fxCache = null;
 
 async function getFx() {
@@ -1590,7 +1668,8 @@ function getSetsList() {
     setsListPromise = Promise.all([
       tcgJson("https://api.tcgdex.net/v2/pt/sets"),
       tcgJson("https://api.tcgdex.net/v2/en/sets")
-    ]).then(([pt, en]) => [...(pt || []), ...(en || [])]);
+    ]).then(([pt, en]) => [...(pt || []), ...(en || [])])
+      .catch((err) => { setsListPromise = null; throw err; }); // permite tentar de novo depois de uma falha
   }
   return setsListPromise;
 }
@@ -1623,31 +1702,174 @@ async function resolveSetId(colName, numero) {
   return found || null;
 }
 
-function fetchPriceBRL(card) {
-  if (tcgOf(card) !== DEFAULT_TCG) return Promise.resolve(null); // TCGdex só cobre Pokémon
+// Consulta o TCGdex. Devolve { amt, cur: "usd"|"eur", src } | null (carta sem preço).
+// Falhas de rede/API LANÇAM erro (não viram "sem preço"), para não serem guardadas no cache.
+async function fetchPriceRaw(card) {
+  const setId = await resolveSetId(card.Coleção, card.Número);
+  if (!setId) return null;
+  const raw = String(card.Número).split("/")[0].trim();
+  const locals = [...new Set([raw, String(parseInt(raw, 10))])].filter(v => v && v !== "NaN");
+  for (const local of locals) {
+    const res = await fetch(`https://api.tcgdex.net/v2/en/cards/${encodeURIComponent(setId + "-" + local)}`);
+    if (!res.ok) continue;
+    const pr = (await res.json()).pricing;
+    if (!pr) return null;
+    const tp = pr.tcgplayer && Object.values(pr.tcgplayer).find(v => v && typeof v === "object" && v.marketPrice);
+    if (tp) return { amt: tp.marketPrice, cur: "usd", src: "TCGplayer" };
+    const cm = pr.cardmarket?.trend ?? pr.cardmarket?.avg;
+    return cm ? { amt: cm, cur: "eur", src: "Cardmarket" } : null;
+  }
+  return null;
+}
+
+// Cache persistente (24 h) na moeda original: o câmbio é aplicado só na hora de exibir
+const PRICE_STORE_KEY = "price_store_v1", PRICE_STORE_TTL = 24 * 3600 * 1000;
+const priceStore = (() => {
+  try {
+    const o = JSON.parse(localStorage.getItem(PRICE_STORE_KEY) || "{}"), now = Date.now();
+    for (const k of Object.keys(o)) if (!o[k] || now - o[k].t > PRICE_STORE_TTL) delete o[k];
+    return o;
+  } catch { return {}; }
+})();
+const savePriceStore = debounce(() => { try { localStorage.setItem(PRICE_STORE_KEY, JSON.stringify(priceStore)); } catch {} }, 800);
+const priceInflight = new Map();
+
+function getPriceRaw(card) {
   const key = `${card.Coleção}#${card.Número}`;
-  if (priceCache.has(key)) return priceCache.get(key);
-  const p = (async () => {
-    const setId = await resolveSetId(card.Coleção, card.Número);
-    if (!setId) return null;
-    const raw = String(card.Número).split("/")[0].trim();
-    const locals = [...new Set([raw, String(parseInt(raw, 10))])].filter(v => v && v !== "NaN");
-    for (const local of locals) {
-      const res = await fetch(`https://api.tcgdex.net/v2/en/cards/${encodeURIComponent(setId + "-" + local)}`);
-      if (!res.ok) continue;
-      const pr = (await res.json()).pricing;
-      if (!pr) return null;
-      const fx = await getFx();
-      const tp = pr.tcgplayer && Object.values(pr.tcgplayer).find(v => v && typeof v === "object" && v.marketPrice);
-      if (tp) return { brl: tp.marketPrice * fx.usd, src: "TCGplayer" };
-      const cm = pr.cardmarket?.trend ?? pr.cardmarket?.avg;
-      return cm ? { brl: cm * fx.eur, src: "Cardmarket" } : null;
-    }
-    return null;
-  })().catch(() => null);
-  priceCache.set(key, p);
+  const hit = priceStore[key];
+  if (hit && Date.now() - hit.t < PRICE_STORE_TTL) return Promise.resolve(hit.v);
+  if (priceInflight.has(key)) return priceInflight.get(key);
+  const p = fetchPriceRaw(card)
+    .then((v) => { priceStore[key] = { t: Date.now(), v }; savePriceStore(); return v; })
+    .finally(() => priceInflight.delete(key));
+  priceInflight.set(key, p);
   return p;
 }
+
+async function fetchPriceBRL(card) {
+  if (tcgOf(card) !== DEFAULT_TCG) return null; // TCGdex só cobre Pokémon
+  try {
+    const raw = await getPriceRaw(card);
+    if (!raw) return null;
+    const fx = await getFx();
+    return { brl: raw.amt * fx[raw.cur], src: raw.src };
+  } catch { return null; }
+}
+
+// ── Valor total estimado da coleção ──
+function valueDetailText(r) {
+  const when = new Date(r.t).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+  let txt = `${r.priced} de ${r.eligible} cartas com preço · ${r.copies} cópia${r.copies === 1 ? "" : "s"} somada${r.copies === 1 ? "" : "s"}`;
+  if (r.failed) txt += ` · ${r.failed} não puderam ser consultadas (clique em Recalcular)`;
+  if (r.skipped) txt += ` · ${r.skipped} de outros jogos ficam de fora (o TCGdex só cobre Pokémon)`;
+  return `${txt} · atualizado em ${when}`;
+}
+
+function renderValueSummary() {
+  const totalEl = $("#value-total"), detailEl = $("#value-detail"), btn = $("#btn-calc-value span");
+  if (!totalEl || !detailEl) return;
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(valueKey()) || "null"); } catch {}
+  if (saved) {
+    totalEl.textContent = brl(saved.total);
+    detailEl.textContent = valueDetailText(saved);
+    if (btn) btn.textContent = "Recalcular";
+  } else {
+    totalEl.textContent = "—";
+    detailEl.textContent = "Calcule para ver quanto as cartas que você tem valem hoje (TCGplayer/Cardmarket via TCGdex, em reais).";
+    if (btn) btn.textContent = "Calcular valor";
+  }
+}
+
+function setValueProgress(done, total) {
+  const bar = $("#value-progress-bar"), wrap = $("#value-progress");
+  const pct = total ? Math.round((done / total) * 100) : 0;
+  if (bar) bar.style.width = `${pct}%`;
+  if (wrap) wrap.setAttribute("aria-valuenow", String(pct));
+}
+
+async function calculateCollectionValue() {
+  if (valueRun || !state.user) return;
+
+  // Cartas marcadas como obtidas (com quantidade). Só Pokémon tem preço no TCGdex.
+  const items = [];
+  let skipped = 0;
+  Object.values(state.collections).forEach((col) => col.owned.forEach((id) => {
+    const card = state.allCardsMap.get(id);
+    if (!card) return;
+    if (tcgOf(card) !== DEFAULT_TCG) { skipped++; return; }
+    items.push({ card, qty: col.qty?.[id] || 1 });
+  }));
+
+  const detailEl = $("#value-detail"), calcBtn = $("#btn-calc-value"), cancelBtn = $("#btn-cancel-value"), progress = $("#value-progress");
+  if (!items.length) {
+    detailEl.textContent = skipped
+      ? "Nenhuma carta de Pokémon marcada como obtida (o TCGdex só tem preços de Pokémon)."
+      : "Marque algumas cartas como obtidas para calcular o valor.";
+    return;
+  }
+
+  const run = valueRun = { cancelled: false };
+  calcBtn.disabled = true;
+  cancelBtn.classList.remove("hidden");
+  progress.classList.remove("hidden");
+  setValueProgress(0, items.length);
+
+  const finish = () => {
+    valueRun = null;
+    calcBtn.disabled = false;
+    cancelBtn.classList.add("hidden");
+    progress.classList.add("hidden");
+  };
+
+  try {
+    detailEl.textContent = "Buscando o câmbio…";
+    const fx = await getFx();
+
+    // Liga cada coleção ao set do TCGdex uma vez (em série, para não repetir buscas em paralelo)
+    const firstOfCol = new Map();
+    items.forEach(({ card }) => { if (!firstOfCol.has(card.Coleção)) firstOfCol.set(card.Coleção, card); });
+    let n = 0;
+    for (const card of firstOfCol.values()) {
+      if (run.cancelled) break;
+      detailEl.textContent = `Identificando coleções… ${++n}/${firstOfCol.size}`;
+      try { await resolveSetId(card.Coleção, card.Número); } catch { /* conta como falha mais abaixo */ }
+    }
+
+    // Preços: 6 consultas em paralelo (o que já está no cache persistente volta na hora)
+    let done = 0, priced = 0, failed = 0, copies = 0, total = 0, idx = 0;
+    const worker = async () => {
+      while (idx < items.length && !run.cancelled) {
+        const { card, qty } = items[idx++];
+        try {
+          const raw = await getPriceRaw(card);
+          if (raw) { total += raw.amt * fx[raw.cur] * qty; priced++; copies += qty; }
+        } catch { failed++; }
+        done++;
+        setValueProgress(done, items.length);
+        detailEl.textContent = `Consultando preços… ${done}/${items.length}`;
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(6, items.length) }, worker));
+
+    if (run.cancelled) {
+      showToast("Cálculo cancelado.", "info");
+    } else {
+      const result = { t: Date.now(), total, priced, eligible: items.length, copies, failed, skipped };
+      try { localStorage.setItem(valueKey(), JSON.stringify(result)); } catch {}
+      showToast(failed ? "Valor calculado, mas algumas cartas não puderam ser consultadas." : "Valor da coleção atualizado!", failed ? "warning" : "success");
+    }
+  } catch (err) {
+    console.error("Erro ao calcular o valor da coleção:", err);
+    showToast("Não foi possível calcular o valor agora. Tente de novo em instantes.", "error");
+  } finally {
+    finish();
+    renderValueSummary();
+  }
+}
+
+$("#btn-calc-value")?.addEventListener("click", calculateCollectionValue);
+$("#btn-cancel-value")?.addEventListener("click", () => { if (valueRun) valueRun.cancelled = true; });
 
 async function showCardPrice(card, cardId) {
   let el = document.querySelector("#modal-price");
@@ -1674,6 +1896,7 @@ function openModal(card, cardId, isOwned) {
 
   titleEl.textContent = card.Pokemon;
   imgEl.src = card.Imagem;
+  imgEl.alt = card.Pokemon || "";
   numEl.textContent = `Nº ${card.Número} | ${card.Coleção}`;
   showCardPrice(card, cardId);
   renderQtyControl(cardId);
@@ -1697,7 +1920,7 @@ function openModal(card, cardId, isOwned) {
   if (isOwned) {
       wrapper.classList.add("auto-holo");
 
-      wrapper.onpointermove = (e) => {
+      wrapper.onmousemove = (e) => {
           wrapper.classList.remove("auto-holo");
           wrapper.classList.add("active");
 
@@ -1723,15 +1946,15 @@ function openModal(card, cardId, isOwned) {
           wrapper.style.setProperty('--opacity', `${p_opc / 100}`);
       };
 
-      wrapper.onpointerleave = () => {
+      wrapper.onmouseleave = () => {
           wrapper.classList.remove("active");
           wrapper.removeAttribute("style"); 
           wrapper.classList.add("auto-holo"); 
       };
   } else {
       wrapper.classList.remove("auto-holo");
-      wrapper.onpointermove = null;
-      wrapper.onpointerleave = null;
+      wrapper.onmousemove = null;
+      wrapper.onmouseleave = null;
   }
   
   const customActions = document.querySelector("#custom-card-actions");
@@ -1831,7 +2054,7 @@ async function handleAddCustomCard(saveMode, btn) {
 
     try {
         // 1. Salva a carta no banco de dados geral
-        const customCardsRef = collection(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "custom_cards");
+        const customCardsRef = userCol("custom_cards");
         await addDoc(customCardsRef, newCard);
 
         const cardId = `${newCard.Coleção}#${newCard.Número}`;
@@ -1839,13 +2062,14 @@ async function handleAddCustomCard(saveMode, btn) {
 
         // 2. Se o modo inclui marcar como obtida ('owned' ou 'fav')
         if (saveMode === 'owned' || saveMode === 'fav') {
-            const colRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "collections", colId);
+            const colRef = userDoc("collections", colId);
             await setDoc(colRef, { [cardId]: true }, { merge: true });
         }
 
         // 3. Se o modo inclui definir como favorita na Pokédex ('fav')
         if (saveMode === 'fav' && newCard.TCG === DEFAULT_TCG) {
             const baseName = getBaseName(newCard.Pokemon).toLowerCase();
+            await ensurePokedex().catch(() => {});
             const species = state.pokedexSpecies.find(s => s.name.english.toLowerCase() === baseName);
             const officialName = species ? species.name.english : newCard.Pokemon;
             
@@ -1869,7 +2093,7 @@ async function handleAddCustomCard(saveMode, btn) {
             }
 
             if (targetColId) {
-                const thematicRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", targetColId);
+                const thematicRef = userDoc("thematic_collections", targetColId);
                 await setDoc(thematicRef, { name: targetColName, cards: { [cardId]: true } }, { merge: true });
                 showToast(`Carta associada à coleção "${targetColName}"! ⭐`, "success");
             }
@@ -1927,7 +2151,7 @@ async function deleteCustomCard(customId) {
     if (!confirmDelete) return;
 
     try {
-        const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "custom_cards", customId);
+        const docRef = userDoc("custom_cards", customId);
         await deleteDoc(docRef);
         
         document.querySelector("#card-modal").classList.add("hidden");
@@ -1949,7 +2173,7 @@ async function editCustomCard(customId, updatedFields) {
     if (!state.user) return;
 
     try {
-        const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "custom_cards", customId);
+        const docRef = userDoc("custom_cards", customId);
         await updateDoc(docRef, updatedFields);
         
         document.querySelector("#edit-card-modal").classList.add("hidden");
@@ -1961,6 +2185,12 @@ async function editCustomCard(customId, updatedFields) {
         showToast("Erro! Não foi possível editar a carta.", "error");
     }
 }
+
+document.querySelector("#btn-cancel-edit")?.addEventListener("click", () => {
+    const m = document.querySelector("#edit-card-modal");
+    m.classList.add("hidden");
+    m.classList.remove("flex");
+});
 
 document.querySelector("#form-edit-card").addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -2012,6 +2242,7 @@ async function getJapanesePokemonName(inputName) {
         return POKEMON_JA_CACHE[cleanLower];
     }
 
+    await ensurePokedex().catch(() => {});
     if (Array.isArray(state.pokedexSpecies) && state.pokedexSpecies.length > 0) {
         const found = state.pokedexSpecies.find(s => 
             s.name.english.toLowerCase() === cleanLower ||
@@ -2278,7 +2509,7 @@ function renderizarResultadosTCGdex(todasAsCartas) {
     document.getElementById('tcgdex-loading').classList.add('hidden');
 
     if (todasAsCartas.length === 0) {
-        resultsDiv.innerHTML = '<p class="text-slate-500 col-span-full text-center py-8">Nenhuma carta encontrada para este idioma ou filtro.</p>';
+        resultsDiv.innerHTML = '<p class="text-slate-400 col-span-full text-center py-8">Nenhuma carta encontrada para este idioma ou filtro.</p>';
         return;
     }
 
@@ -2321,14 +2552,14 @@ function renderizarResultadosTCGdex(todasAsCartas) {
                     <p class="text-[10px] text-white font-bold mt-2 uppercase tracking-wide">${jaCadastrada ? 'Importar Cópia' : 'Importar'}</p>
                 </div>
 
-                <img src="${imgUrl}" alt="${carta.name}" class="w-full h-full object-cover">
+                <img referrerpolicy="no-referrer" src="${imgUrl}" alt="${escHTML(carta.name)}" width="245" height="342" class="w-full h-full object-cover" loading="lazy" decoding="async">
             </div>
             
             <div class="w-full px-1 text-center">
                 <p class="text-[10px] font-bold text-slate-200 truncate" title="${carta.name}">
                     ${carta.name} ${carta.idiomaObj.codigo === 'ja' && nomePokemonParaImportar !== carta.name ? `<span class="text-[8px] text-slate-400 font-normal">(${nomePokemonParaImportar})</span>` : ''}
                 </p>
-                <p class="text-[9px] font-mono text-slate-500 truncate" title="${nomeColecao}">${nomeColecao} #${carta.localId || '0'}</p>
+                <p class="text-[9px] font-mono text-slate-400 truncate" title="${nomeColecao}">${nomeColecao} #${carta.localId || '0'}</p>
             </div>
         `;
 
@@ -2366,7 +2597,7 @@ function renderizarResultadosTCGdex(todasAsCartas) {
 async function renameThematicCollection(colId, newName) {
     if (!state.user || !colId || !newName.trim()) return;
     try {
-        const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", colId);
+        const docRef = userDoc("thematic_collections", colId);
         await updateDoc(docRef, { name: newName.trim() });
         if (state.currentThematicCollection === colId) {
             $("#thematic-details-title").textContent = newName.trim();
@@ -2393,7 +2624,7 @@ async function deleteThematicCollection(colId) {
     if (!confirmar) return;
 
     try {
-        const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", colId);
+        const docRef = userDoc("thematic_collections", colId);
         await deleteDoc(docRef);
 
         if (state.currentThematicCollection === colId) {
@@ -2424,7 +2655,7 @@ function openRenameThematicModal(colId) {
 // ================= MASTER SETS AUTOMÁTICOS =================
 let syncingMasters = false;
 const ARTIST_SYNC_TTL = 24 * 3600 * 1000;
-const thematicDoc = (colId) => doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", colId);
+const thematicDoc = (colId) => userDoc("thematic_collections", colId);
 
 // Mantém os master sets por Pokémon e por artista sempre completos
 async function syncAutoMastersets() {
@@ -2433,6 +2664,7 @@ async function syncAutoMastersets() {
   try {
     for (const [colId, col] of Object.entries(state.thematicCollections)) {
       if (!col.autoSpecies?.length) continue;
+      try { await ensureSpeciesIndex(); } catch (e) { console.warn("Pokédex indisponível para o sync de master sets:", e); continue; }
       const missing = {};
       col.autoSpecies.forEach(sp => (state.pokedexCardsBySpecies[sp] || []).forEach(c => {
         const id = `${c.Coleção}#${c.Número}`;
@@ -2516,10 +2748,11 @@ function openArtistMastersetDialog() {
   if (!dlg) {
     dlg = document.createElement("div");
     dlg.id = "artist-dialog";
+    dlg.setAttribute("role", "dialog"); dlg.setAttribute("aria-modal", "true"); dlg.setAttribute("aria-labelledby", "artist-title"); dlg.tabIndex = -1;
     dlg.className = "fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4";
     dlg.innerHTML = `
       <div class="w-full max-w-md bg-slate-900 border border-slate-700 rounded-2xl p-6">
-        <h3 class="text-lg font-bold text-white mb-1">Master set por artista</h3>
+        <h3 id="artist-title" class="text-lg font-bold text-white mb-1">Master set por artista</h3>
         <p class="text-sm text-slate-400 mb-4">Traz todas as cartas do artista que existem na sua base. Depois é só marcar as que você tem.</p>
         <input id="artist-name" type="text" placeholder="Ex.: Oswaldo Kato" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white outline-none focus:border-indigo-500">
         <p id="artist-status" class="text-xs text-slate-400 mt-3 min-h-[1rem]"></p>
@@ -2529,6 +2762,7 @@ function openArtistMastersetDialog() {
         </div>
       </div>`;
     document.body.appendChild(dlg);
+    registerModal(dlg);
     const close = () => { dlg.classList.add("hidden"); dlg.classList.remove("flex"); };
     dlg.querySelector("#artist-cancel").onclick = close;
     dlg.onclick = (e) => { if (e.target === dlg) close(); };
@@ -2583,7 +2817,7 @@ function ensureArtistButton(grid) {
 
 function attachThematicListener() {
     if (!state.user) return;
-    const colRef = collection(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections");
+    const colRef = userCol("thematic_collections");
     
     if (state.unsubscribeMap['thematic']) state.unsubscribeMap['thematic']();
     
@@ -2607,7 +2841,7 @@ function renderThematicAlbums() {
 
     const keys = Object.keys(state.thematicCollections);
     if (keys.length === 0) {
-        grid.innerHTML = `<div class="col-span-full py-10 text-center text-slate-500">Você ainda não tem nenhuma Coleção Temática. <br> Abra uma carta e clique em "Adicionar a Coleção Temática".</div>`;
+        grid.innerHTML = `<div class="col-span-full py-10 text-center text-slate-400">Você ainda não tem nenhuma Coleção Temática. <br> Abra uma carta e clique em "Adicionar a Coleção Temática".</div>`;
         return;
     }
 
@@ -2620,7 +2854,7 @@ function renderThematicAlbums() {
         const cardDiv = document.createElement("div");
         cardDiv.className = "group p-5 bg-slate-800/50 border border-slate-700 rounded-2xl text-left hover:border-indigo-500 transition shadow-xl flex flex-col justify-between cursor-pointer";
         cardDiv.innerHTML = `
-            ${coverImg ? `<div class="mb-4 flex justify-center"><img src="${coverImg}" alt="Capa de ${col.name}" class="w-28 aspect-[3/4] object-cover rounded-xl border border-indigo-500/40 shadow-lg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'"></div>` : ''}
+            ${coverImg ? `<div class="mb-4 flex justify-center"><img referrerpolicy="no-referrer" src="${coverImg}" alt="Capa de ${escHTML(col.name)}" width="112" height="149" class="w-28 aspect-[3/4] object-cover rounded-xl border border-indigo-500/40 shadow-lg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'"></div>` : ''}
             <div>
                 <div class="flex justify-between items-start mb-4">
                     <h4 class="font-bold text-indigo-400 text-base group-hover:text-indigo-300 transition pr-2">${col.name}</h4>
@@ -2683,7 +2917,7 @@ function renderThematicCards() {
         $("#thematic-details-subtitle").textContent = `${obtainedCount} obtidas de ${cardsArray.length} totais`;
     }, 50);
     if (cardsArray.length === 0) {
-        grid.innerHTML = `<p class="col-span-full text-center text-slate-500 py-10">Não há cartas nesta coleção.</p>`;
+        grid.innerHTML = `<p class="col-span-full text-center text-slate-400 py-10">Não há cartas nesta coleção.</p>`;
         return;
     }
 
@@ -2733,10 +2967,10 @@ function renderThematicCards() {
         container.className = `flex flex-col gap-2 items-center bg-slate-900/40 p-2 rounded-2xl border ${isOwned ? 'border-indigo-500/50 hover:border-indigo-400' : 'border-slate-800'} transition relative`;
         container.innerHTML = `
         <div class="card-container relative w-full aspect-[3/4] cursor-pointer transition ${isOwned ? '' : 'grayscale opacity-40'}">
-            <img src="${cardObj.Imagem}" class="w-full h-full object-cover rounded-xl border ${isOwned ? 'border-indigo-500/50' : 'border-slate-800'}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+            <img referrerpolicy="no-referrer" src="${cardObj.Imagem}" alt="${escHTML(cardObj.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl border ${isOwned ? 'border-indigo-500/50' : 'border-slate-800'}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
         </div>
         <div class="flex items-center justify-between w-full px-1">
-            <span class="text-[9px] font-mono text-slate-500">#${cardObj.Número}</span>
+            <span class="text-[9px] font-mono text-slate-400">#${cardObj.Número}</span>
             <div class="pokeball-toggle ${isOwned ? 'active' : ''}" title="${isOwned ? 'Tenho' : 'Não tenho'}"></div>
         </div>
         <button class="cover-thematic-btn absolute -top-2 -left-2 w-8 h-8 rounded-full shadow-lg transition flex items-center justify-center text-[12px] z-40 border-2 border-slate-900 ${cardId === coverNow ? 'bg-amber-400 text-slate-950' : 'bg-slate-700 text-slate-300 hover:bg-amber-400 hover:text-slate-950'}" title="${cardId === coverNow ? 'Capa da coleção' : 'Definir como capa'}">
@@ -2784,7 +3018,7 @@ function renderThematicCards() {
             btn.className = btn.className.replace('bg-slate-700 text-slate-300 hover:bg-amber-400 hover:text-slate-950', 'bg-amber-400 text-slate-950');
             btn.title = 'Capa da coleção';
             try {
-                await setDoc(doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", colId), { cover: cardId }, { merge: true });
+                await setDoc(userDoc("thematic_collections", colId), { cover: cardId }, { merge: true });
                 showToast("Capa da coleção definida!", "success");
             } catch (err) {
                 console.error("Erro ao definir capa:", err);
@@ -2803,7 +3037,7 @@ function renderThematicCards() {
                 type: "danger"
             });
             if (confirmar) {
-                const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", state.currentThematicCollection);
+                const docRef = userDoc("thematic_collections", state.currentThematicCollection);
                 try {
                     await setDoc(docRef, { cards: { [cardId]: deleteField() }, excluded: { [cardId]: true } }, { merge: true });
                     showToast("Carta removida da coleção temática.", "info");
@@ -2815,7 +3049,7 @@ function renderThematicCards() {
         };
         fragment.appendChild(container);
     });
-    if (!fragment.childNodes.length) { grid.innerHTML = `<p class="col-span-full text-center text-slate-500 py-10">Nenhuma carta encontrada para essa busca.</p>`; return; }
+    if (!fragment.childNodes.length) { grid.innerHTML = `<p class="col-span-full text-center text-slate-400 py-10">Nenhuma carta encontrada para essa busca.</p>`; return; }
     grid.appendChild(fragment);
 }
 
@@ -2896,11 +3130,12 @@ document.querySelector("#btn-save-custom-col").onclick = async () => {
     btn.textContent = "Salvando...";
 
     try {
-        const docRef = doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "thematic_collections", colId);
+        const docRef = userDoc("thematic_collections", colId);
         
         let cardsToAdd = {};
         let masterSpecies = null;
         if (state.pendingMasterSetPokemon) {
+            await ensureSpeciesIndex();
             const tcgCards = state.pokedexCardsBySpecies[state.pendingMasterSetPokemon] || [];
             tcgCards.forEach(c => { cardsToAdd[`${c.Coleção}#${c.Número}`] = true; });
             masterSpecies = state.pendingMasterSetPokemon;
@@ -2954,7 +3189,7 @@ async function setCardQty(cardId, n) {
   col.qty = col.qty || {};
   if (n) { col.owned.add(cardId); col.qty[cardId] = n; } else { col.owned.delete(cardId); delete col.qty[cardId]; }
   updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards();
-  try { await setDoc(doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "collections", colId), { [cardId]: n || false }, { merge: true }); }
+  try { await setDoc(userDoc("collections", colId), { [cardId]: n || false }, { merge: true }); }
   catch { showToast("Erro ao salvar a quantidade.", "error"); }
 }
 function renderQtyControl(cardId) {
@@ -2988,7 +3223,7 @@ $("#import-input")?.addEventListener("change", async (e) => {
   try {
     const { collections } = JSON.parse(await f.text()); const ids = Object.keys(collections || {}); if (!ids.length) throw new Error("vazio");
     if (!await showConfirmModal({ title: "Importar backup", message: `Mesclar ${ids.length} coleções com o seu progresso atual?`, confirmText: "Importar", cancelText: "Cancelar", type: "warning" })) return;
-    for (const id of ids) await setDoc(doc(db, "artifacts", firebaseConfig.appId, "users", state.user.uid, "collections", id), collections[id], { merge: true });
+    for (const id of ids) await setDoc(userDoc("collections", id), collections[id], { merge: true });
     await loadAllUserCollectionsOnce(); showToast("Backup importado!", "success");
   } catch { showToast("Arquivo de backup inválido.", "error"); }
 });
@@ -3007,10 +3242,11 @@ function openCharacterMastersetDialog() {
   if (!dlg) {
     dlg = document.createElement("div");
     dlg.id = "char-dialog";
+    dlg.setAttribute("role", "dialog"); dlg.setAttribute("aria-modal", "true"); dlg.setAttribute("aria-labelledby", "char-title"); dlg.tabIndex = -1;
     dlg.className = "fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4";
     dlg.innerHTML = `
       <div class="w-full max-w-md bg-slate-900 border border-slate-700 rounded-2xl p-6">
-        <h3 class="text-lg font-bold text-white mb-1">Master set de personagem</h3>
+        <h3 id="char-title" class="text-lg font-bold text-white mb-1">Master set de personagem</h3>
         <p class="text-sm text-slate-400 mb-4">Reúne todas as cartas do personagem no jogo escolhido. Cartas novas dele entram sozinhas quando você adicionar coleções.</p>
         <select id="char-tcg" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white outline-none focus:border-indigo-500 mb-3"></select>
         <input id="char-name" type="text" placeholder="Ex.: Nico Robin" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white outline-none focus:border-indigo-500">
@@ -3021,6 +3257,7 @@ function openCharacterMastersetDialog() {
         </div>
       </div>`;
     document.body.appendChild(dlg);
+    registerModal(dlg);
     const close = () => { dlg.classList.add("hidden"); dlg.classList.remove("flex"); };
     dlg.querySelector("#char-cancel").onclick = close;
     dlg.onclick = (e) => { if (e.target === dlg) close(); };
@@ -3053,8 +3290,104 @@ $("#thematic-search")?.addEventListener("input", (e) => {
   thematicSearchTimer = setTimeout(() => { state.thematicSearch = e.target.value; renderThematicCards(); }, 200);
 });
 
-// --- MOBILE: mantém a aba ativa visível na barra de abas rolável ---
-document.addEventListener('click', (e) => {
-  const t = e.target.closest?.('.view-tab');
-  if (t) requestAnimationFrame(() => t.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }));
+// ── Acessibilidade dos modais: Esc fecha, foco fica preso dentro e volta para quem abriu ──
+// Funciona observando a classe "hidden" de cada modal, então não depende de como cada um abre/fecha.
+const MODAL_CLOSE_BTN = {
+  "custom-confirm-modal": "#confirm-btn-cancel", "card-modal": "#modal-close", "pokedex-modal": "#pokedex-modal-close",
+  "trainers-modal": "#trainers-modal-close", "add-card-modal": "#btn-cancel-add", "edit-card-modal": "#btn-cancel-edit",
+  "custom-col-modal": "#btn-cancel-custom-col", "rename-thematic-modal": "#btn-cancel-rename-thematic",
+  "char-dialog": "#char-cancel", "artist-dialog": "#artist-cancel",
+};
+const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]):not([type="hidden"]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+const openModals = new Map(); // elemento → { opener }
+let lastInteraction = null;
+
+const isModalOpen = (el) => !el.classList.contains("hidden");
+const focusablesIn = (el) => [...el.querySelectorAll(FOCUSABLE)].filter((n) => n.getClientRects().length > 0);
+
+document.addEventListener("pointerdown", (e) => { lastInteraction = e.target.closest?.("button,a,input,select,textarea,[tabindex],[onclick]") || e.target; }, true);
+document.addEventListener("focusin", (e) => { lastInteraction = e.target; }, true);
+
+function onModalOpened(el) {
+  const prev = lastInteraction && lastInteraction.isConnected && !el.contains(lastInteraction) ? lastInteraction : null;
+  openModals.set(el, { opener: prev || (document.activeElement !== document.body ? document.activeElement : null) });
+  // Se o código já focou algo dentro do modal (ex.: um input), respeita; senão vai para o 1º item focável
+  if (!el.contains(document.activeElement)) (focusablesIn(el)[0] || el).focus({ preventScroll: true });
+}
+function onModalClosed(el) {
+  const { opener } = openModals.get(el) || {};
+  openModals.delete(el);
+  if (opener && opener.isConnected && opener.getClientRects().length > 0 && !el.contains(opener)) opener.focus({ preventScroll: true });
+}
+
+const modalObserver = new MutationObserver((records) => {
+  for (const { target: el } of records) {
+    const open = isModalOpen(el), known = openModals.has(el);
+    if (open && !known) onModalOpened(el);
+    else if (!open && known) onModalClosed(el);
+  }
 });
+function registerModal(el) {
+  if (!el || el.dataset.a11y) return;
+  el.dataset.a11y = "1";
+  modalObserver.observe(el, { attributes: true, attributeFilter: ["class"] });
+  if (isModalOpen(el)) onModalOpened(el);
+}
+document.querySelectorAll('[role="dialog"],[role="alertdialog"]').forEach(registerModal);
+
+function topModal() {
+  let top = null, topZ = -Infinity;
+  for (const el of openModals.keys()) {
+    const z = parseInt(getComputedStyle(el).zIndex, 10) || 0;
+    if (z > topZ || (z === topZ && top && (top.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING))) { top = el; topZ = z; }
+  }
+  return top;
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.isComposing) return;
+  const el = topModal();
+  if (!el) return;
+
+  if (e.key === "Escape") {
+    e.preventDefault();
+    const btn = el.querySelector(MODAL_CLOSE_BTN[el.id] || "[data-close]");
+    if (btn) btn.click(); else { el.classList.add("hidden"); el.classList.remove("flex"); }
+    return;
+  }
+
+  if (e.key === "Tab") {
+    const items = focusablesIn(el);
+    if (!items.length) { e.preventDefault(); el.focus(); return; }
+    const first = items[0], last = items[items.length - 1], active = document.activeElement;
+    if (!el.contains(active) || active === el) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+    else if (e.shiftKey && active === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+  }
+});
+
+// ── Imagens que falham: 3 tentativas antes do placeholder ──
+//  1) de novo, ignorando o cache (download cortado/corrompido guardado pelo navegador)
+//  2) via proxy de imagens wsrv.nl (servidores que bloqueiam o pedido vindo de outro site, ex.: hotlink)
+//  3) desiste: onerror da própria tag ou placeholder local
+document.addEventListener("error", (e) => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || img.dataset.fallback) return;
+  const src = img.currentSrc || img.src;
+  const stage = Number(img.dataset.stage || 0);
+  let external = false;
+  try { external = /^https?:$/.test(new URL(src).protocol) && new URL(src).origin !== location.origin; } catch {}
+
+  if (!external || stage >= 2) {
+    if (!img.getAttribute("onerror")) { img.dataset.fallback = "1"; img.src = PLACEHOLDER_IMG; }
+    return;
+  }
+  e.stopPropagation(); // o onerror da própria tag só roda se a última tentativa também falhar
+  if (!img.dataset.orig) img.dataset.orig = src;
+  img.dataset.stage = String(stage + 1);
+  const orig = img.dataset.orig;
+  const next = stage === 0
+    ? orig + (orig.includes("?") ? "&" : "?") + "r=" + Date.now()
+    : "https://wsrv.nl/?url=" + encodeURIComponent(orig);
+  setTimeout(() => { img.src = next; }, stage === 0 ? 600 : 0);
+}, true);

@@ -1,0 +1,45 @@
+/* tailwind.input.css — fonte do tw.css (substitui o cdn.tailwindcss.com + tailwind.config do index.html)
+   Para regenerar o tw.css depois de mudar classes em index.html / script.js:
+     npm install            (uma vez)
+     npm run build:css      (ou: npm run watch:css enquanto edita)  */
+@import "tailwindcss";
+
+/* Onde o Tailwind procura nomes de classes */
+@source "./index.html";
+@source "./script.js";
+
+/* O site usa <html class="dark"> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-inter: 'Inter', system-ui, sans-serif;
+
+  /* Paleta personalizada (era o tailwind.config do index.html) */
+  --color-slate-50: #f6f7f9;
+  --color-slate-100: #eceef2;
+  --color-slate-200: #d5d9e0;
+  --color-slate-300: #b4bac6;
+  --color-slate-400: #8a92a3;
+  --color-slate-500: #667085;
+  --color-slate-600: #4a5262;
+  --color-slate-700: #353b48;
+  --color-slate-800: #232833;
+  --color-slate-900: #181c25;
+  --color-slate-950: #0f1218;
+  --color-sky-300: #9db8f5;
+  --color-sky-400: #7c9ef0;
+  --color-sky-500: #5b82e8;
+  --color-sky-600: #4468cf;
+
+  /* Mantém o desfoque do Tailwind v3 (no v4 o "sm" ficou o dobro) */
+  --blur-sm: 4px;
+}
+
+/* Compatibilidade com o comportamento do Tailwind v3 que o layout já assume */
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+  input::placeholder, textarea::placeholder { color: var(--color-slate-400); }
+}
