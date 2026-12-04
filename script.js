@@ -95,6 +95,11 @@ const userPath = (...parts) => ["artifacts", firebaseConfig.appId, "users", stat
 const userDoc = (...parts) => doc(db, ...userPath(...parts));
 const userCol = (...parts) => collection(db, ...userPath(...parts));
 
+// Cartas que NÃO devem contar na Pokédex (aparecem em Álbuns e na aba Treinadores).
+// Nome em minúsculas, igual ao campo "Pokemon" da carta. Alternativa sem mexer aqui:
+// adicione  "Pokedex": false  na carta dentro do JSON da coleção.
+const POKEDEX_EXCLUDE = new Set(["floette ange"]);
+
 // Valor da coleção: declarações aqui no topo porque o listener de login já as usa
 const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 const valueKey = () => `collection_value_v1:${state.user?.uid || "anon"}`;
@@ -950,12 +955,14 @@ function indexSpeciesCards(json) {
   json.forEach(card => {
     // Pokédex e Treinadores são exclusivos de Pokémon: cartas de outros TCGs só entram nos Álbuns
     if (tcgOf(card) !== DEFAULT_TCG) return;
+    // Excluída da Pokédex = tratada como não-Pokémon (vai para Treinadores)
+    const excluded = card.Pokedex === false || POKEDEX_EXCLUDE.has(String(card.Pokemon).toLowerCase().trim()) || POKEDEX_EXCLUDE.has(getBaseName(card.Pokemon).toLowerCase().trim());
 
     const baseNameRaw = getBaseName(card.Pokemon).toLowerCase();
     let isPokemon = false;
 
     // Procura todos os Pokémons incluídos no nome da carta (Ex: "Pikachu & Zekrom")
-    officialSpeciesKeys.forEach(speciesKey => {
+    if (!excluded) officialSpeciesKeys.forEach(speciesKey => {
       // Escapa caracteres especiais e usa verificação exata de palavra (impede que 'Pawmo' valide 'Pawmot' ou 'Mew' valide 'Mewtwo')
       const regex = speciesRegex[speciesKey];
       
