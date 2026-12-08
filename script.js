@@ -1994,20 +1994,55 @@ async function showCardPrice(card, cardId) {
 }
 
 // Link para a carta na Liga (base de preço das trocas no Brasil).
-// Abre a busca pelo nome: a Liga lista todas as edições e preços daquela carta.
-function ligaUrl(card) {
-  const liga = TCGS[tcgOf(card)]?.liga;
-  if (!liga || !card?.Pokemon) return null;
-  return { name: liga.name, url: `https://${liga.host}/?view=cards/search&card=${encodeURIComponent(card.Pokemon.trim())}` };
+// Formato da página da carta:  ?view=cards/card&tipo=1&card=Caterpie (1/264)
+// O "/264" é o total IMPRESSO na carta. Os sets mais novos do index.json só trazem "001",
+// então o total vem desta tabela (por código do set) ou, se faltar, do TCGdex (cardCount.official).
+const LIGA_PRINTED_TOTAL = {
+  SV1: 198, PAL: 193, OBF: 197, MEW: 165, PAR: 182, PAF: 91, TEF: 162, TWM: 167, SFA: 64,
+  SCR: 142, SSP: 191, PRE: 131, JTG: 159, DRI: 182, BLK: 86, WHT: 86, MEG: 132, PFL: 94,
+};
+const ligaTotalCache = {};
+async function ligaPrintedTotal(card) {
+  const meta = (state.colecoesIndex || []).find(c => c.name === card.Coleção || c.id === card.Coleção);
+  if (meta?.codigo && LIGA_PRINTED_TOTAL[meta.codigo]) return LIGA_PRINTED_TOTAL[meta.codigo];
+  if (/promo/i.test(card.Coleção)) return null; // promos não têm total impresso
+  if (card.Coleção in ligaTotalCache) return ligaTotalCache[card.Coleção];
+  let total = null;
+  try {
+    const setId = await resolveSetId(card.Coleção, card.Número);
+    if (setId) total = (await getSetsList()).find(x => x.id === setId)?.cardCount?.official || null;
+  } catch {}
+  return (ligaTotalCache[card.Coleção] = total);
 }
-function renderLigaLink(card) {
+// "001" → "1" (a Liga não usa zeros à esquerda); códigos como "TG05" ficam como estão
+const ligaNum = (n) => /^\d+$/.test(n) ? String(parseInt(n, 10)) : n;
+
+async function ligaUrl(card) {
+  const liga = TCGS[tcgOf(card)]?.liga;
+  const name = String(card?.Pokemon || "").trim();
+  if (!liga || !name) return null;
+  const base = `https://${liga.host}/?view=cards%2F`;
+  const search = { name: liga.name, url: `${base}search&card=${encodeURIComponent(name)}` };
+  if (tcgOf(card) !== DEFAULT_TCG) return search;
+  let [num, total] = String(card.Número || "").split("/").map(t => t.trim());
+  if (!num) return search;
+  if (!total) total = await ligaPrintedTotal(card);
+  if (!total) return search;
+  const q = `${name} (${ligaNum(num)}/${ligaNum(String(total))})`;
+  return { name: liga.name, url: `${base}card&tipo=1&card=${encodeURIComponent(q).replace(/%20/g, "+").replace(/\(/g, "%28").replace(/\)/g, "%29")}` };
+}
+async function renderLigaLink(card) {
   const el = document.querySelector("#modal-liga");
   if (!el) return;
-  const l = ligaUrl(card);
-  el.classList.toggle("hidden", !l);
-  if (!l) return;
-  el.href = l.url;
-  el.querySelector("span").textContent = `Ver na ${l.name}`;
+  const viewing = state.currentViewedCardId;
+  const liga = TCGS[tcgOf(card)]?.liga;
+  el.classList.toggle("hidden", !liga);
+  if (!liga) return;
+  el.querySelector("span").textContent = `Ver na ${liga.name}`;
+  el.removeAttribute("href");
+  const l = await ligaUrl(card);
+  if (state.currentViewedCardId !== viewing) return;
+  if (l) el.href = l.url; else el.classList.add("hidden");
 }
 
 function openModal(card, cardId, isOwned) {
