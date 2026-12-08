@@ -1,7 +1,7 @@
 // 1. IMPORTAÇÕES (Devem ser sempre a primeira coisa do arquivo)
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
 import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
-import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, getFirestore, doc, setDoc, onSnapshot, collection, addDoc, getDocs, getDocsFromCache, deleteDoc, updateDoc, arrayUnion, deleteField } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, getFirestore, doc, setDoc, onSnapshot, collection, addDoc, getDocs, getDocsFromCache, getDoc, deleteDoc, updateDoc, arrayUnion, deleteField } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
 // 2. CONFIGURAÇÃO
 const DATA_VERSION = "1.25"; 
@@ -629,6 +629,7 @@ onAuthStateChanged(auth, (user) => {
     if ($("#user-email")) $("#user-email").textContent = email;
     if ($("#user-avatar")) $("#user-avatar").textContent = (email[0] || "T").toUpperCase();
     applyRoute(readRoute(), { push: false });
+    loadUserTheme(user);
     
     Object.values(state.unsubscribeMap).forEach(unsub => unsub());
     state.unsubscribeMap = {};
@@ -697,6 +698,8 @@ function switchView(view, { push = true } = {}) {
   sec?.classList.remove("hidden");
   sec?.classList.remove("view-enter"); void sec?.offsetWidth; sec?.classList.add("view-enter");
   const mt = $("#mobile-title"); if (mt) mt.textContent = view === "home" ? "PokeManager" : VIEW_TITLES[view];
+  const pt = $("#page-title"); if (pt) pt.textContent = VIEW_TITLES[view];
+  document.title = `${VIEW_TITLES[view]} · PokeManager`;
   $("#more-menu")?.classList.add("hidden");
   $("#more-btn")?.classList.toggle("is-active", ["trainers", "copa", "tcgdex"].includes(view));
 
@@ -1200,7 +1203,7 @@ function renderAlbums() {
     const multiTcg = new Set(Object.values(state.collections).map(c => c.tcg || DEFAULT_TCG)).size > 1;
     const tcgInfo = tcgInfoOf(col.tcg || DEFAULT_TCG);
     const tcgBadge = multiTcg
-      ? `<span class="inline-flex items-center gap-1 text-[9px] font-bold px-1.5 py-0.5 rounded border ${tcgInfo.chip}"><i class="fa-solid ${tcgInfo.icon}"></i>${tcgInfo.label}</span>`
+      ? `<span class="tcg-chip ${tcgInfo.chip}"><i class="fa-solid ${tcgInfo.icon}" aria-hidden="true"></i>${tcgInfo.label}</span>`
       : "";
     
     // Formata o ano ou data para exibição discreta
@@ -1219,21 +1222,21 @@ function renderAlbums() {
     btn.innerHTML = `
       <div class="album-banner">
         ${logoUrl
-          ? `<img referrerpolicy="no-referrer" src="${logoUrl}" alt="${escHTML(col.name)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('span'),{className:'font-display text-lg font-bold text-slate-200 text-center',textContent:this.alt}))">`
-          : `<span class="font-display text-lg font-bold text-slate-200 text-center">${escHTML(col.name)}</span>`}
-        ${codigo ? `<span class="absolute top-3 left-3 text-[9px] font-mono font-bold text-slate-300 bg-slate-950/60 border border-slate-700 px-1.5 py-0.5 rounded">${escHTML(codigo)}</span>` : ''}
-        ${done ? `<span class="absolute top-3 right-3 text-[10px] font-bold text-amber-200 bg-amber-500/15 border border-amber-400/40 px-2 py-0.5 rounded-full"><i class="fa-solid fa-trophy mr-1"></i>Completo</span>` : ''}
+          ? `<img referrerpolicy="no-referrer" src="${logoUrl}" alt="${escHTML(col.name)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('span'),{className:'font-display text-2xl font-bold uppercase text-center',textContent:this.alt}))">`
+          : `<span class="font-display text-2xl font-bold uppercase text-center">${escHTML(col.name)}</span>`}
+        ${codigo ? `<span class="set-code">${escHTML(codigo)}</span>` : ''}
+        ${done ? `<span class="complete-ribbon"><i class="fa-solid fa-trophy" aria-hidden="true"></i>Completo</span>` : ''}
       </div>
-      <div class="flex items-center gap-3 p-4">
-        <div class="album-ring" style="--p:${pct}" data-label="${pct}%"></div>
-        <div class="min-w-0 flex-1">
-          <h4 class="font-semibold text-sm text-white truncate" title="${escHTML(col.name)}">${escHTML(col.name)}</h4>
-          <p class="text-[11px] text-slate-400 mt-0.5">${col.owned.size} / ${col.cards.length}${done ? "" : ` · faltam ${missing}`}</p>
+      <div class="album-body">
+        <div class="flex items-start justify-between gap-2">
+          <h4 class="font-semibold text-[15px] text-white truncate" title="${escHTML(col.name)}">${escHTML(col.name)}</h4>
+          <div class="flex items-center gap-1.5 shrink-0">${tcgBadge}${anoExibicao ? `<span class="text-xs text-slate-500 font-mono">${anoExibicao}</span>` : ''}</div>
         </div>
-        <div class="flex flex-col items-end gap-1 shrink-0">
-          ${tcgBadge}
-          ${anoExibicao ? `<span class="text-[10px] text-slate-500 font-mono">${anoExibicao}</span>` : ''}
+        <div class="flex items-end justify-between mt-2">
+          <p class="album-count">${col.owned.size}<small>/${col.cards.length}</small></p>
+          <p class="text-xs ${done ? "text-gold font-semibold" : "text-slate-400"}">${done ? "Master set!" : `faltam ${missing} · ${pct}%`}</p>
         </div>
+        <div class="progress mt-2"><div class="progress-fill" style="width:${pct}%"></div></div>
       </div>
     `;
 
@@ -1305,6 +1308,8 @@ function renderCards() {
   });
   
   const pctCol = col.cards.length ? Math.round((col.owned.size / col.cards.length) * 100) : 0;
+  const meta = metaOf(state.currentCollection), dm = $("#details-meta");
+  if (dm) dm.textContent = [meta.codigo, meta.dataLancamento && new Date(meta.dataLancamento + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" }), tcgInfoOf(col.tcg || DEFAULT_TCG).label].filter(Boolean).join(" · ");
   document.querySelector("#details-subtitle").textContent = `${col.owned.size} de ${col.cards.length} obtidas · ${pctCol}%${col.owned.size < col.cards.length ? ` · faltam ${col.cards.length - col.owned.size}` : " · completo! 🏆"}`;
   if (!filtered.length) grid.innerHTML = `<div class="col-span-full py-16 text-center text-slate-400 text-sm"><i class="fa-solid fa-magnifying-glass text-3xl text-slate-600 mb-3 block"></i>Nenhuma carta com esse filtro.</div>`;
   document.querySelector("#details-progress-bar").style.width = `${(col.owned.size / col.cards.length) * 100}%`;
@@ -1317,7 +1322,7 @@ function renderCards() {
     const container = document.createElement("div");
     container.className = `card-tile${isOwned ? " is-owned" : ""}`;
     container.innerHTML = `
-      <div class="card-container relative w-full aspect-[3/4] cursor-pointer transition ${isOwned ? '' : 'grayscale opacity-40'}">
+      <div class="card-container relative w-full aspect-[3/4] cursor-pointer transition">
          <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
          <div class="absolute bottom-0 inset-x-0 p-2 bg-black/60 backdrop-blur-sm rounded-b-xl opacity-0 hover:opacity-100 transition text-center z-30">
             <p class="text-[8px] font-bold truncate">${card.Pokemon}</p>
@@ -3553,7 +3558,7 @@ function launchConfetti() {
   if (!cv || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const ctx = cv.getContext("2d"), dpr = Math.min(devicePixelRatio || 1, 2);
   cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; ctx.scale(dpr, dpr);
-  const colors = ["#8b7cff", "#4fd1ff", "#7dffc4", "#ff7ac8", "#f5c542", "#ffffff"];
+  const colors = ["#f2b705", "#fde08a", "#e3350d", "#3b6fd6", "#20a464", "#ffffff"];
   const parts = Array.from({ length: 160 }, () => ({
     x: innerWidth / 2 + (Math.random() - .5) * 120, y: innerHeight * .45,
     vx: (Math.random() - .5) * 16, vy: -Math.random() * 15 - 5,
@@ -3726,6 +3731,7 @@ function buildPalette() {
     { icon: "fa-plus", label: "Adicionar carta avulsa", run: () => $("#btn-open-add-card")?.click() },
     { icon: "fa-calculator", label: "Calcular valor da coleção", run: () => { switchView("home"); setTimeout(() => $("#btn-calc-value")?.click(), 50); } },
     { icon: "fa-download", label: "Exportar backup", run: () => $("#btn-export")?.click() },
+    { icon: "fa-circle-half-stroke", label: "Alternar tema claro/escuro", run: () => setTheme(currentTheme() === "dark" ? "light" : "dark") },
     { icon: "fa-right-from-bracket", label: "Sair", run: () => doLogout() },
   ].filter(a => !q || norm(a.label).includes(q));
 
@@ -3886,3 +3892,54 @@ function renderConditionControl(cardId) {
 }
 
 document.querySelector("#card-cond-filter")?.addEventListener("change", (e) => { state.condFilter = e.target.value; renderCards(); });
+
+
+// ════════════════════════════════════════════════════════════════════════════
+// TEMA CLARO / ESCURO — lembrado por usuário
+//  • neste aparelho: localStorage "pm_theme:<uid>" (e "pm_theme" para a tela de login)
+//  • em todos os aparelhos: Firestore  users/<uid>/ui_prefs/settings  { theme }
+// Sem escolha salva, segue o tema do sistema (claro/escuro do celular ou computador).
+// ════════════════════════════════════════════════════════════════════════════
+const THEME_COLORS = { dark: "#0b1120", light: "#f3f0e7" };
+function applyTheme(theme) {
+  if (theme !== "light" && theme !== "dark") return;
+  const de = document.documentElement;
+  de.dataset.theme = theme;
+  de.classList.toggle("dark", theme === "dark");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_COLORS[theme]);
+  document.querySelectorAll("[data-theme-toggle]").forEach(b => {
+    const toLight = theme === "dark";
+    b.innerHTML = `<i class="fa-solid ${toLight ? "fa-sun" : "fa-moon"}" aria-hidden="true"></i>`;
+    b.setAttribute("aria-label", toLight ? "Mudar para o tema claro" : "Mudar para o tema escuro");
+    b.title = toLight ? "Tema claro" : "Tema escuro";
+  });
+}
+const currentTheme = () => document.documentElement.dataset.theme === "light" ? "light" : "dark";
+
+async function setTheme(theme, { save = true } = {}) {
+  applyTheme(theme);
+  try {
+    localStorage.setItem("pm_theme", theme);
+    if (state.user) localStorage.setItem(`pm_theme:${state.user.uid}`, theme);
+  } catch {}
+  if (save && state.user) {
+    try { await setDoc(userDoc("ui_prefs", "settings"), { theme }, { merge: true }); }
+    catch (err) { console.warn("Tema salvo só neste aparelho (sem permissão no Firebase?):", err); }
+  }
+}
+async function loadUserTheme(user) {
+  let local = null;
+  try { local = localStorage.getItem(`pm_theme:${user.uid}`); } catch {}
+  if (local) setTheme(local, { save: false });
+  try {
+    const snap = await getDoc(userDoc("ui_prefs", "settings"));
+    const remote = snap.exists() ? snap.data().theme : null;
+    if (state.user !== user) return;
+    if (remote && remote !== currentTheme()) setTheme(remote, { save: false });
+    else if (!remote && local) setTheme(local); // 1ª vez: sobe a escolha deste aparelho
+  } catch (err) { console.warn("Não foi possível ler o tema salvo:", err); }
+}
+document.addEventListener("click", (e) => {
+  if (e.target.closest("[data-theme-toggle]")) setTheme(currentTheme() === "dark" ? "light" : "dark");
+});
+applyTheme(currentTheme());

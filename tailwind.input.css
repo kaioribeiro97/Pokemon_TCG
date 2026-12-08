@@ -12,27 +12,28 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-inter: 'Plus Jakarta Sans', system-ui, sans-serif;
-  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-inter: 'Barlow', system-ui, sans-serif;
+  --font-display: 'Barlow Condensed', 'Barlow', system-ui, sans-serif;
 
-  /* Paleta "Holo Night": tons escuros levemente azulados/violeta */
-  --color-slate-50: #f5f6fb;
-  --color-slate-100: #eceef7;
-  --color-slate-200: #d8dbec;
-  --color-slate-300: #b6bad3;
-  --color-slate-400: #8e93b3;
-  --color-slate-500: #686d8f;
-  --color-slate-600: #474c6d;
-  --color-slate-700: #2c3050;
-  --color-slate-800: #1a1d33;
-  --color-slate-900: #10121f;
-  --color-slate-950: #07080f;
+  /* Tema ESCURO (padrão): azul-marinho de mesa de jogo.
+     No tema claro estes mesmos tokens são remapeados em style.css (html[data-theme="light"]). */
+  --color-slate-50: #f7f9fc;
+  --color-slate-100: #eef2fa;
+  --color-slate-200: #dbe1ec;
+  --color-slate-300: #bcc5d6;
+  --color-slate-400: #97a3bb;
+  --color-slate-500: #6f7c98;
+  --color-slate-600: #3a4867;
+  --color-slate-700: #26324d;
+  --color-slate-800: #19233a;
+  --color-slate-900: #111a2d;
+  --color-slate-950: #0b1120;
 
-  /* Destaque principal: violeta-lavanda iridescente */
-  --color-sky-300: #c9c1ff;
-  --color-sky-400: #ab9fff;
-  --color-sky-500: #8b7cff;
-  --color-sky-600: #6f5ff0;
+  /* Destaque principal: dourado da borda das cartas */
+  --color-sky-300: #fde08a;
+  --color-sky-400: #f8cd45;
+  --color-sky-500: #f2b705;
+  --color-sky-600: #d49c00;
 
   /* Mantém o desfoque do Tailwind v3 (no v4 o "sm" ficou o dobro) */
   --blur-sm: 4px;
