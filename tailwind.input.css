@@ -12,24 +12,27 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-inter: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
 
-  /* Paleta personalizada (era o tailwind.config do index.html) */
-  --color-slate-50: #f6f7f9;
-  --color-slate-100: #eceef2;
-  --color-slate-200: #d5d9e0;
-  --color-slate-300: #b4bac6;
-  --color-slate-400: #8a92a3;
-  --color-slate-500: #667085;
-  --color-slate-600: #4a5262;
-  --color-slate-700: #353b48;
-  --color-slate-800: #232833;
-  --color-slate-900: #181c25;
-  --color-slate-950: #0f1218;
-  --color-sky-300: #9db8f5;
-  --color-sky-400: #7c9ef0;
-  --color-sky-500: #5b82e8;
-  --color-sky-600: #4468cf;
+  /* Paleta "Holo Night": tons escuros levemente azulados/violeta */
+  --color-slate-50: #f5f6fb;
+  --color-slate-100: #eceef7;
+  --color-slate-200: #d8dbec;
+  --color-slate-300: #b6bad3;
+  --color-slate-400: #8e93b3;
+  --color-slate-500: #686d8f;
+  --color-slate-600: #474c6d;
+  --color-slate-700: #2c3050;
+  --color-slate-800: #1a1d33;
+  --color-slate-900: #10121f;
+  --color-slate-950: #07080f;
+
+  /* Destaque principal: violeta-lavanda iridescente */
+  --color-sky-300: #c9c1ff;
+  --color-sky-400: #ab9fff;
+  --color-sky-500: #8b7cff;
+  --color-sky-600: #6f5ff0;
 
   /* Mantém o desfoque do Tailwind v3 (no v4 o "sm" ficou o dobro) */
   --blur-sm: 4px;

@@ -2,18 +2,16 @@
 <html lang="pt-BR" class="dark">
 <head>
   <meta charset="UTF-8" />
-  <title>TCG Manager – Coleção Privada</title>
+  <title>PokeManager – Coleção Privada</title>
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#07080f" />
   <link rel="apple-touch-icon" href="icon-192.png">
-  <meta name="theme-color" content="#0f1218" />
-
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="tw.css" />
   <link rel="stylesheet" href="style.css" />
@@ -21,7 +19,7 @@
 <body class="min-h-screen bg-slate-950 text-slate-100">
 
   <!-- CONTAINER DE TOAST NOTIFICATIONS -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-3 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
+  <div id="toast-container" class="fixed bottom-24 lg:bottom-6 right-5 z-[100] flex flex-col gap-3 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
 
   <!-- MODAL DE CONFIRMAÇÃO CUSTOMIZADO -->
   <div id="custom-confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-message" tabindex="-1" class="fixed inset-0 z-[90] hidden bg-slate-950/80 backdrop-blur-md items-center justify-center p-4">
@@ -31,7 +29,6 @@
       </div>
       <h3 id="confirm-title" class="text-lg font-bold text-white mb-2"></h3>
       <p id="confirm-message" class="text-xs text-slate-400 mb-6 leading-relaxed whitespace-pre-line"></p>
-      
       <div class="flex gap-3">
         <button id="confirm-btn-cancel" class="flex-1 py-3 bg-slate-800 text-slate-300 rounded-xl font-bold text-xs hover:bg-slate-700 transition">Cancelar</button>
         <button id="confirm-btn-ok" class="flex-1 py-3 bg-rose-500 text-white rounded-xl font-bold text-xs hover:bg-rose-400 transition shadow-lg shadow-rose-500/20">Confirmar</button>
@@ -40,187 +37,325 @@
   </div>
 
   <!-- 1. TELA DE LOGIN -->
-  <div id="login-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950">
-    <div class="w-full max-w-md p-8 bg-slate-900 rounded-2xl border border-slate-700 shadow-2xl">
-      <div class="flex flex-col items-center mb-6">
-        <div class="w-16 h-16 rounded-2xl bg-sky-500 flex items-center justify-center shadow-lg shadow-sky-500/20 mb-4">
-          <i class="fa-solid fa-lock text-slate-950 text-2xl"></i>
+  <div id="login-screen" class="fixed inset-0 z-50 overflow-y-auto bg-slate-950">
+    <div class="aurora" aria-hidden="true"></div>
+    <div class="relative min-h-full grid lg:grid-cols-2">
+      <!-- Vitrine -->
+      <div class="hidden lg:flex flex-col justify-between p-12 xl:p-16">
+        <div class="flex items-center gap-3">
+          <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+          <span class="font-display text-lg font-bold tracking-tight">PokeManager</span>
         </div>
-        <h2 class="text-2xl font-bold text-white">Treinador Master</h2>
-        <p class="text-slate-400 text-sm">Acesse sua coleção privada</p>
+        <div class="login-fan" aria-hidden="true">
+          <div class="fan-card c1"><span></span></div>
+          <div class="fan-card c2"><span></span></div>
+          <div class="fan-card c3"><span></span></div>
+        </div>
+        <div>
+          <h1 class="font-display text-5xl xl:text-6xl font-bold leading-[1.05] tracking-tight">Sua coleção,<br><span class="holo-text">brilhando.</span></h1>
+          <p class="mt-4 text-slate-400 max-w-md">Álbuns, Pokédex, master sets e o valor da sua coleção — tudo sincronizado, em qualquer tela.</p>
+        </div>
       </div>
-
-      <form id="login-form" class="space-y-4" aria-label="Entrar">
-        <div>
-          <label for="login-email" class="block text-xs text-slate-400 mb-1 ml-1">E-mail</label>
-          <input type="email" id="login-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required placeholder="exemplo@email.com" class="w-full p-3 rounded-xl bg-slate-800 border border-slate-700 text-white outline-none focus:border-sky-500 transition">
+      <!-- Formulário -->
+      <div class="flex items-center justify-center p-6 sm:p-10">
+        <div class="w-full max-w-sm">
+          <div class="lg:hidden flex flex-col items-center text-center mb-8">
+            <span class="brand-mark w-14 h-14 text-xl mb-4"><i class="fa-solid fa-bolt"></i></span>
+            <h1 class="font-display text-3xl font-bold tracking-tight">Sua coleção, <span class="holo-text">brilhando.</span></h1>
+          </div>
+          <div class="glass-panel p-7 sm:p-8">
+            <h2 class="font-display text-2xl font-bold text-white">Bem-vindo de volta</h2>
+            <p class="text-slate-400 text-sm mt-1 mb-6">Entre para acessar sua coleção privada.</p>
+            <form id="login-form" class="space-y-4" aria-label="Entrar">
+              <div>
+                <label for="login-email" class="block text-xs font-semibold text-slate-300 mb-1.5">E-mail</label>
+                <div class="relative">
+                  <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                  <input type="email" id="login-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required placeholder="exemplo@email.com" class="w-full pl-10 pr-3 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white outline-none focus:border-sky-500 transition">
+                </div>
+              </div>
+              <div>
+                <label for="login-pass" class="block text-xs font-semibold text-slate-300 mb-1.5">Senha</label>
+                <div class="relative">
+                  <i class="fa-solid fa-lock absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                  <input type="password" id="login-pass" name="password" autocomplete="current-password" required placeholder="••••••••" class="w-full pl-10 pr-11 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white outline-none focus:border-sky-500 transition">
+                  <button type="button" id="toggle-pass" aria-label="Mostrar senha" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-lg text-slate-500 hover:text-white transition"><i class="fa-regular fa-eye"></i></button>
+                </div>
+              </div>
+              <button id="login-btn" type="submit" class="btn-holo w-full py-3 font-bold rounded-xl disabled:opacity-60 disabled:cursor-wait">
+                Entrar no painel <i class="fa-solid fa-arrow-right ml-1"></i>
+              </button>
+              <p id="login-error" role="alert" class="text-rose-400 text-xs text-center hidden">Credenciais inválidas ou acesso negado.</p>
+            </form>
+          </div>
+          <p class="text-center text-[11px] text-slate-500 mt-6"><i class="fa-solid fa-shield-halved mr-1"></i>Acesso restrito a treinadores autorizados</p>
         </div>
-        <div>
-          <label for="login-pass" class="block text-xs text-slate-400 mb-1 ml-1">Senha</label>
-          <input type="password" id="login-pass" name="password" autocomplete="current-password" required placeholder="••••••••" class="w-full p-3 rounded-xl bg-slate-800 border border-slate-700 text-white outline-none focus:border-sky-500 transition">
-        </div>
-        <button id="login-btn" type="submit" class="w-full py-3 bg-sky-500 text-slate-950 font-bold rounded-xl hover:bg-sky-400 transition shadow-lg shadow-sky-500/20 disabled:opacity-60 disabled:cursor-wait">
-          Entrar no Painel
-        </button>
-        <p id="login-error" role="alert" class="text-rose-400 text-xs text-center hidden">Credenciais inválidas ou acesso negado.</p>
-      </form>
+      </div>
     </div>
   </div>
 
   <!-- 2. CONTEÚDO PROTEGIDO -->
   <div id="main-content" class="hidden">
-    
+    <div class="aurora aurora-soft" aria-hidden="true"></div>
 
-    
-
-    <nav class="fixed top-0 inset-x-0 z-20">
-      <div class="mx-auto max-w-6xl px-4 py-3 mt-3 rounded-2xl border border-slate-700/60 bg-slate-900/50 backdrop-blur-xl shadow-[0_0_40px_rgba(15,23,42,0.9)] flex items-center justify-between">
-        <div class="flex items-center gap-3">
-          <div class="w-9 h-9 rounded-xl bg-sky-500 flex items-center justify-center shadow-lg">
-            <i class="fa-solid fa-dragon text-slate-950"></i>
-          </div>
-          <div class="hidden sm:block">
-            <h1 class="text-sm font-semibold tracking-tight">PokeManager Pro</h1>
-            <p class="text-[11px] text-slate-400">Pokedex & TCG Tracker</p>
-          </div>
+    <!-- BARRA LATERAL (desktop) -->
+    <aside id="sidebar" class="hidden lg:flex fixed inset-y-0 left-0 z-30 w-64 flex-col border-r border-slate-800/80 bg-slate-950/70 backdrop-blur-xl">
+      <div class="flex items-center gap-3 px-6 h-20 shrink-0">
+        <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+        <div>
+          <p class="font-display text-base font-bold tracking-tight leading-none">PokeManager</p>
+          <p class="text-[11px] text-slate-500 mt-1">Pokédex & TCG Tracker</p>
         </div>
+      </div>
 
-               <!-- ABA DE NAVEGAÇÃO (Com suporte a telas mobile sem estourar a tela + nova aba Treinadores) -->
-        <div class="flex items-center bg-slate-800/80 p-1 rounded-xl border border-slate-700 overflow-x-auto no-scrollbar max-w-full">
-          <button data-view="albums" class="view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium transition bg-sky-500 text-slate-950 whitespace-nowrap">
-            Álbuns
-          </button>
-          <button data-view="pokedex" class="view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition whitespace-nowrap">
-            Pokedex
-          </button>
-          <button data-view="trainers" class="view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition whitespace-nowrap flex items-center gap-1.5">
-            <i class="fa-solid fa-id-badge text-amber-400"></i> Treinadores
-          </button>
-          <button data-view="copa" class="view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition whitespace-nowrap">
-            Copa 2026
-          </button>
-          <button data-view="tcgdex" class="view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition whitespace-nowrap flex items-center gap-1.5">
-            <i class="fa-solid fa-globe"></i> TCGdex
-          </button>
-          <button data-view="custom-col" class="view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition whitespace-nowrap flex items-center gap-1.5">
-            <i class="fa-solid fa-star text-indigo-400"></i> Minhas Coleções
-          </button>
+      <button type="button" data-open-palette class="mx-4 mb-4 flex items-center gap-2 px-3 py-2.5 rounded-xl border border-slate-800 bg-slate-900/70 text-slate-500 text-xs hover:border-slate-600 hover:text-slate-300 transition">
+        <i class="fa-solid fa-magnifying-glass"></i><span class="flex-1 text-left">Buscar tudo…</span><kbd class="kbd">Ctrl K</kbd>
+      </button>
+
+      <nav class="flex-1 overflow-y-auto px-3 space-y-0.5" aria-label="Seções">
+        <p class="nav-label">Principal</p>
+        <button data-view="home" class="view-tab side-link"><i class="fa-solid fa-house"></i><span>Início</span></button>
+        <button data-view="albums" class="view-tab side-link"><i class="fa-solid fa-book-open"></i><span>Álbuns</span><span class="side-count" data-count="albums"></span></button>
+        <button data-view="custom-col" class="view-tab side-link"><i class="fa-solid fa-star"></i><span>Minhas Coleções</span><span class="side-count" data-count="thematic"></span></button>
+        <p class="nav-label">Explorar</p>
+        <button data-view="pokedex" class="view-tab side-link"><i class="fa-solid fa-circle-half-stroke rotate-90"></i><span>Pokédex</span></button>
+        <button data-view="trainers" class="view-tab side-link"><i class="fa-solid fa-id-badge"></i><span>Treinadores</span></button>
+        <button data-view="tcgdex" class="view-tab side-link"><i class="fa-solid fa-globe"></i><span>TCGdex</span></button>
+        <p class="nav-label">Extras</p>
+        <button data-view="copa" class="view-tab side-link"><i class="fa-solid fa-futbol"></i><span>Copa 2026</span></button>
+      </nav>
+
+      <div class="p-4 shrink-0 space-y-3">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+          <div class="flex items-center justify-between text-[11px] text-slate-400 mb-2">
+            <span>Progresso geral</span>
+            <span id="side-progress-text" class="font-display font-bold text-white">0%</span>
+          </div>
+          <div class="h-1.5 rounded-full bg-slate-800 overflow-hidden"><div id="side-progress-bar" class="h-full holo-fill transition-all duration-700" style="width:0%"></div></div>
+          <p id="side-progress-detail" class="text-[10px] text-slate-500 mt-2">—</p>
         </div>
-
-        <div class="flex items-center gap-3">
-          <button id="logout-btn" aria-label="Sair" class="w-9 h-9 flex items-center justify-center rounded-xl bg-slate-800 text-slate-400 hover:text-white border border-slate-700 transition">
+        <div class="flex items-center gap-3 px-1">
+          <span id="user-avatar" class="w-9 h-9 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-xs font-bold text-slate-300">T</span>
+          <div class="min-w-0 flex-1">
+            <p class="text-xs font-semibold text-slate-200 truncate">Treinador</p>
+            <p id="user-email" class="text-[10px] text-slate-500 truncate"></p>
+          </div>
+          <button id="logout-btn" aria-label="Sair" title="Sair" class="w-9 h-9 flex items-center justify-center rounded-xl text-slate-400 hover:text-rose-400 hover:bg-rose-500/10 transition">
             <i class="fa-solid fa-right-from-bracket"></i>
           </button>
         </div>
       </div>
-    </nav>
+    </aside>
 
-    <main class="relative z-10 max-w-6xl mx-auto px-4 pt-28 pb-48">
-      
-      <!-- VISÃO: ÁLBUNS -->
-      <section id="view-albums" class="space-y-6">
-        <section class="border border-slate-800 bg-slate-900 rounded-2xl p-5 flex flex-col gap-3">
-          <div class="flex items-center justify-between">
-            <h2 class="text-sm font-semibold text-slate-300">Carregar Dados</h2>
-            <div id="global-progress" class="hidden flex items-center gap-3">
-              <div class="w-24 h-1.5 rounded-full bg-slate-800 overflow-hidden">
-                <div id="global-progress-bar" class="h-full bg-sky-400 transition-all duration-300" style="width:0%"></div>
-              </div>
-              <span id="global-progress-text" class="text-slate-300 text-[9px]">0%</span>
-            </div>
+    <!-- TOPO (mobile) -->
+    <header class="lg:hidden sticky top-0 z-30 flex items-center justify-between gap-3 px-4 h-16 border-b border-slate-800/70 bg-slate-950/80 backdrop-blur-xl">
+      <div class="flex items-center gap-2.5">
+        <span class="brand-mark w-9 h-9"><i class="fa-solid fa-bolt"></i></span>
+        <span id="mobile-title" class="font-display font-bold tracking-tight">PokeManager</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" data-open-palette aria-label="Buscar" class="w-10 h-10 rounded-xl border border-slate-800 bg-slate-900 text-slate-300 flex items-center justify-center"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button type="button" id="logout-btn-m" aria-label="Sair" class="w-10 h-10 rounded-xl border border-slate-800 bg-slate-900 text-slate-400 flex items-center justify-center"><i class="fa-solid fa-right-from-bracket"></i></button>
+      </div>
+    </header>
+
+    <main class="relative z-10 lg:pl-64">
+     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 pt-6 lg:pt-10 pb-36 lg:pb-20">
+
+      <!-- VISÃO: INÍCIO (painel) -->
+      <section id="view-home" class="space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <p id="home-date" class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500"></p>
+            <h2 id="home-greeting" class="font-display text-3xl sm:text-4xl font-bold tracking-tight mt-1">Olá, Treinador</h2>
           </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <label class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-dashed border-slate-600/70 cursor-pointer hover:border-sky-500 transition text-[11px]">
-              <i class="fa-solid fa-upload text-sky-400"></i>
-              <span>Carregar TCG_CARD.json</span>
-              <input id="file-input" type="file" accept="application/json" class="hidden" />
-            </label>
-            <div id="pokedex-status" class="px-3 py-2 rounded-xl border border-slate-700 bg-slate-800/50 text-[11px] flex items-center gap-2 text-slate-400">
-              <i class="fa-solid fa-circle-info text-blue-400"></i>
-              <span>Pokedex base: carrega ao abrir a aba.</span>
-            </div>
+          <div class="flex gap-2">
+            <button type="button" data-quick="add-card" class="chip-btn"><i class="fa-solid fa-plus"></i>Carta avulsa</button>
+            <button type="button" data-open-palette class="chip-btn"><i class="fa-solid fa-magnifying-glass"></i>Buscar</button>
           </div>
-        </section>
-                <div class="flex flex-wrap gap-2">
-          <button id="btn-export" class="px-3 py-2 rounded-xl border border-slate-700 bg-slate-800/60 text-[11px] text-slate-300 hover:border-sky-500 transition flex items-center gap-2"><i class="fa-solid fa-download text-sky-400"></i>Exportar backup</button>
-          <label class="px-3 py-2 rounded-xl border border-slate-700 bg-slate-800/60 text-[11px] text-slate-300 hover:border-sky-500 transition flex items-center gap-2 cursor-pointer"><i class="fa-solid fa-upload text-sky-400"></i>Importar backup<input id="import-input" type="file" accept="application/json" class="hidden"></label>
         </div>
 
-        <!-- VALOR ESTIMADO DA COLEÇÃO -->
-        <section id="collection-value" aria-labelledby="value-title" class="border border-slate-800 bg-slate-900 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="min-w-0 flex-1">
-            <h2 id="value-title" class="text-sm font-semibold text-slate-300 flex items-center gap-2"><i class="fa-solid fa-coins text-amber-400"></i> Valor estimado da coleção</h2>
-            <p id="value-total" class="text-2xl font-black text-emerald-400 mt-1">—</p>
-            <p id="value-detail" role="status" aria-live="polite" class="text-[11px] text-slate-400 mt-1">Calcule para ver quanto as cartas que você tem valem hoje (TCGplayer/Cardmarket via TCGdex, em reais).</p>
-            <div id="value-progress" role="progressbar" aria-label="Progresso do cálculo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="hidden mt-3 h-1.5 w-full max-w-xs rounded-full bg-slate-800 overflow-hidden">
-              <div id="value-progress-bar" class="h-full bg-emerald-400 transition-all duration-300" style="width:0%"></div>
+        <!-- Hero: progresso geral + KPIs -->
+        <div class="grid lg:grid-cols-[1.15fr_1fr] gap-4">
+          <div class="hero-panel p-6 sm:p-7 flex flex-col sm:flex-row items-center gap-6">
+            <div class="ring-wrap" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="w-36 h-36 -rotate-90">
+                <defs><linearGradient id="holoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7cff"/><stop offset=".5" stop-color="#4fd1ff"/><stop offset="1" stop-color="#ff7ac8"/></linearGradient></defs>
+                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="10"/>
+                <circle id="home-ring" cx="60" cy="60" r="52" fill="none" stroke="url(#holoGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" style="transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)"/>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <span id="home-ring-pct" class="font-display text-3xl font-bold">0%</span>
+                <span class="text-[10px] uppercase tracking-widest text-slate-400">completo</span>
+              </div>
+            </div>
+            <div class="flex-1 min-w-0 text-center sm:text-left">
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Cartas na coleção</p>
+              <p class="font-display text-5xl font-bold tracking-tight mt-1"><span id="home-owned">0</span><span class="text-slate-500 text-2xl font-semibold"> / <span id="home-total">0</span></span></p>
+              <p id="home-hint" class="text-sm text-slate-400 mt-2">Carregando sua coleção…</p>
             </div>
           </div>
-          <div class="flex gap-2 shrink-0">
-            <button id="btn-calc-value" type="button" class="px-4 py-2 rounded-xl border border-emerald-500/50 bg-emerald-500/10 text-xs text-emerald-400 hover:bg-emerald-500 hover:text-slate-950 transition flex items-center gap-2 disabled:opacity-60"><i class="fa-solid fa-calculator"></i><span>Calcular valor</span></button>
-            <button id="btn-cancel-value" type="button" class="hidden px-4 py-2 rounded-xl border border-slate-700 bg-slate-800 text-xs text-slate-300 hover:border-rose-500 transition">Cancelar</button>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="kpi"><i class="fa-solid fa-trophy text-amber-300"></i><p class="kpi-value" id="kpi-complete">0</p><p class="kpi-label">álbuns completos</p></div>
+            <div class="kpi"><i class="fa-solid fa-book-open text-sky-300"></i><p class="kpi-value" id="kpi-started">0</p><p class="kpi-label">álbuns iniciados</p></div>
+            <div class="kpi"><i class="fa-solid fa-clone text-fuchsia-300"></i><p class="kpi-value" id="kpi-dupes">0</p><p class="kpi-label">cópias repetidas</p></div>
+            <div class="kpi cursor-pointer" id="kpi-value-tile" title="Ver valor da coleção"><i class="fa-solid fa-coins text-emerald-300"></i><p class="kpi-value text-emerald-300" id="kpi-value">—</p><p class="kpi-label">valor estimado</p></div>
           </div>
-        </section>
+        </div>
 
-        <!-- FILTRO POR TCG (preenchido via JS) -->
-        <div id="tcg-filter-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar"></div>
-
-        <!-- BARRA DE AÇÕES: ADICIONAR CARTA + PESQUISAR ÁLBUM -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-          <button id="btn-open-add-card" class="px-3 py-2 rounded-xl border border-sky-500/50 bg-sky-500/10 text-[11px] flex items-center justify-center gap-2 text-sky-400 hover:bg-sky-500 hover:text-slate-950 transition shrink-0">
-            <i class="fa-solid fa-plus"></i>
-            <span>Adicionar Carta Avulsa</span>
-          </button>
-
-                    <!-- CONTROLES: BUSCA E ORDENAÇÃO -->
-          <div class="flex flex-col sm:flex-row items-center gap-2 w-full sm:w-auto">
-            <!-- CAMPO DE BUSCA (POR NOME OU CÓDIGO) -->
-            <div class="relative w-full sm:w-64">
-              <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
-              <input type="text" id="album-search" placeholder="Buscar por nome ou código (ex: SV09)..." 
-                class="w-full pl-9 pr-3 py-2 bg-slate-800/80 border border-slate-700 rounded-xl text-xs text-white outline-none focus:border-sky-500 transition">
+        <div class="grid lg:grid-cols-3 gap-4 items-start">
+         <div class="lg:col-span-2 space-y-4">
+          <!-- Continue colecionando -->
+          <section class="panel p-5">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-fire text-orange-400"></i>Quase lá</h3>
+              <button type="button" class="link-btn" data-goto="albums">Ver álbuns <i class="fa-solid fa-arrow-right"></i></button>
             </div>
+            <div id="home-close" class="grid sm:grid-cols-2 gap-3"></div>
+          </section>
+          <!-- Atividade recente -->
+          <section class="panel p-5">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-clock-rotate-left text-sky-300"></i>Adicionadas recentemente</h3>
+            </div>
+            <div id="home-recent" class="flex gap-3 overflow-x-auto no-scrollbar pb-1"></div>
+          </section>
+          <!-- VALOR ESTIMADO DA COLEÇÃO -->
+          <section id="collection-value" aria-labelledby="value-title" class="panel p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="min-w-0 flex-1">
+              <h3 id="value-title" class="text-sm font-semibold text-slate-300 flex items-center gap-2"><i class="fa-solid fa-coins text-amber-400"></i> Valor estimado da coleção</h3>
+              <p id="value-total" class="font-display text-3xl font-bold text-emerald-300 mt-1">—</p>
+              <p id="value-detail" role="status" aria-live="polite" class="text-[11px] text-slate-400 mt-1">Calcule para ver quanto as cartas que você tem valem hoje (TCGplayer/Cardmarket via TCGdex, em reais).</p>
+              <div id="value-progress" role="progressbar" aria-label="Progresso do cálculo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="hidden mt-3 h-1.5 w-full max-w-xs rounded-full bg-slate-800 overflow-hidden">
+                <div id="value-progress-bar" class="h-full bg-emerald-400 transition-all duration-300" style="width:0%"></div>
+              </div>
+            </div>
+            <div class="flex gap-2 shrink-0">
+              <button id="btn-calc-value" type="button" class="px-4 py-2.5 rounded-xl border border-emerald-500/40 bg-emerald-500/10 text-xs font-semibold text-emerald-300 hover:bg-emerald-500 hover:text-slate-950 transition flex items-center gap-2 disabled:opacity-60"><i class="fa-solid fa-calculator"></i><span>Calcular valor</span></button>
+              <button id="btn-cancel-value" type="button" class="hidden px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-800 text-xs text-slate-300 hover:border-rose-500 transition">Cancelar</button>
+            </div>
+          </section>
+          <section class="panel p-5 space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-slate-300 flex items-center gap-2"><i class="fa-solid fa-toolbox text-slate-400"></i>Dados & backup</h3>
+              <div id="global-progress" class="hidden flex items-center gap-2">
+                <div class="w-16 h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                  <div id="global-progress-bar" class="h-full holo-fill transition-all duration-300" style="width:0%"></div>
+                </div>
+                <span id="global-progress-text" class="text-slate-400 text-[10px] font-mono">0%</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button id="btn-export" class="tool-btn"><i class="fa-solid fa-download"></i>Exportar</button>
+              <label class="tool-btn cursor-pointer"><i class="fa-solid fa-upload"></i>Importar<input id="import-input" type="file" accept="application/json" class="hidden"></label>
+              <label class="tool-btn cursor-pointer col-span-2"><i class="fa-solid fa-file-import"></i>Carregar TCG_CARD.json<input id="file-input" type="file" accept="application/json" class="hidden" /></label>
+            </div>
+            <div id="pokedex-status" class="text-[10px] flex items-center gap-2 text-slate-500">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Pokédex base: carrega ao abrir a aba.</span>
+            </div>
+          </section>
+         </div>
+         <div class="space-y-4">
+          <!-- Carta em destaque -->
+          <section class="panel p-5 flex flex-col">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-wand-magic-sparkles text-fuchsia-300"></i>Carta do dia</h3>
+              <button type="button" id="spotlight-shuffle" class="link-btn" title="Sortear outra"><i class="fa-solid fa-shuffle"></i></button>
+            </div>
+            <div id="home-spotlight" class="flex flex-col items-center justify-center py-2"></div>
+          </section>
+          <!-- Lançamentos -->
+          <section class="panel p-5">
+            <div class="panel-head">
+              <h3><i class="fa-solid fa-calendar-days text-emerald-300"></i>Lançamentos</h3>
+            </div>
+            <ul id="home-releases" class="space-y-2"></ul>
+          </section>
+         </div>
+        </div>
+      </section>
 
-            <!-- SELETOR DE ORDENAÇÃO -->
-            <div class="relative w-full sm:w-auto shrink-0">
-              <select id="album-sort" class="w-full sm:w-auto px-3 py-2 bg-slate-800/80 border border-slate-700 rounded-xl text-xs text-slate-200 outline-none focus:border-sky-500 transition cursor-pointer">
-                <option value="date-desc">Mais Recentes</option>
-                <option value="date-asc">Mais Antigas</option>
+      <!-- VISÃO: ÁLBUNS -->
+      <section id="view-albums" class="hidden space-y-5">
+        <div class="albums-browse space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <h2 class="page-title"><i class="fa-solid fa-book-open text-sky-400"></i>Álbuns</h2>
+              <p id="albums-summary" class="text-sm text-slate-400 mt-1">Suas expansões e coleções oficiais.</p>
+            </div>
+            <button id="btn-open-add-card" class="btn-holo px-4 py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-2 shrink-0">
+              <i class="fa-solid fa-plus"></i><span>Adicionar Carta Avulsa</span>
+            </button>
+          </div>
+
+          <div class="toolbar">
+            <!-- FILTRO POR TCG (preenchido via JS) -->
+            <div id="tcg-filter-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar"></div>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 w-full">
+              <div id="album-status-bar" class="seg" role="group" aria-label="Filtrar por progresso">
+                <button type="button" data-status="all" class="is-active">Todos</button>
+                <button type="button" data-status="progress">Em andamento</button>
+                <button type="button" data-status="complete">Completos</button>
+                <button type="button" data-status="new">Não iniciados</button>
+              </div>
+              <div class="relative flex-1 sm:max-w-xs sm:ml-auto">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xs"></i>
+                <input type="text" id="album-search" placeholder="Nome ou código (ex: SV09)…"
+                  class="w-full pl-9 pr-3 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-white outline-none focus:border-sky-500 transition">
+              </div>
+              <select id="album-sort" class="px-3 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-slate-200 outline-none focus:border-sky-500 transition cursor-pointer">
+                <option value="date-desc">Mais recentes</option>
+                <option value="date-asc">Mais antigas</option>
                 <option value="name-asc">Nome (A - Z)</option>
                 <option value="name-desc">Nome (Z - A)</option>
-                <option value="progress-desc">Maior Conclusão</option>
+                <option value="progress-desc">Maior conclusão</option>
               </select>
             </div>
           </div>
+
+          <div id="albums-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4"></div>
         </div>
 
-        <div id="albums-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-
-        <section id="collection-details" class="mt-8 hidden space-y-4">
-          <header class="border border-slate-700/60 bg-slate-900/70 rounded-2xl p-5">
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
-              <div>
-                <h3 id="details-title" class="text-lg font-bold text-sky-400 mb-1"></h3>
-                <p id="details-subtitle" class="text-xs text-slate-400"></p>
-                <button id="btn-missing-list" class="mt-2 px-3 py-1.5 rounded-lg border border-slate-700 bg-slate-800 text-[11px] text-slate-300 hover:border-sky-500 transition"><i class="fa-solid fa-clipboard-list mr-1"></i>Copiar lista de faltantes</button>
+        <section id="collection-details" class="hidden space-y-4">
+          <header class="detail-head">
+            <button id="close-collection-details" type="button" class="back-btn"><i class="fa-solid fa-arrow-left"></i>Álbuns</button>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mt-3">
+              <div class="flex items-center gap-4 min-w-0">
+                <div id="details-logo" class="hidden h-14 w-28 shrink-0 items-center"></div>
+                <div class="min-w-0">
+                  <h3 id="details-title" class="font-display text-2xl font-bold text-white truncate"></h3>
+                  <p id="details-subtitle" class="text-xs text-slate-400 mt-0.5"></p>
+                </div>
               </div>
-              <div class="relative w-full md:w-64">
-                <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
-                <input type="text" id="card-search" placeholder="Buscar carta ou nº..." 
-                  class="w-full pl-9 pr-3 py-2 bg-slate-800 border border-slate-700 rounded-xl text-xs text-white outline-none focus:border-sky-500 transition">
+              <div class="flex items-center gap-2">
+                <button id="btn-missing-list" class="chip-btn"><i class="fa-solid fa-clipboard-list"></i>Copiar faltantes</button>
               </div>
             </div>
-            <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div id="details-progress-bar" class="h-full bg-sky-400 transition-all duration-300" style="width:0%"></div>
+            <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden mt-4">
+              <div id="details-progress-bar" class="h-full holo-fill transition-all duration-500" style="width:0%"></div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2 mt-4">
+              <div id="card-filter-bar" class="seg" role="group" aria-label="Filtrar cartas">
+                <button type="button" data-cf="all" class="is-active">Todas</button>
+                <button type="button" data-cf="owned">Tenho</button>
+                <button type="button" data-cf="missing">Faltam</button>
+                <button type="button" data-cf="dupes">Repetidas</button>
+              </div>
+              <div class="relative flex-1 sm:max-w-xs sm:ml-auto">
+                <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xs"></i>
+                <input type="text" id="card-search" placeholder="Buscar carta ou nº…"
+                  class="w-full pl-9 pr-3 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-white outline-none focus:border-sky-500 transition">
+              </div>
             </div>
           </header>
-          <div id="cards-grid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+          <div id="cards-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4"></div>
         </section>
       </section>
 
       <!-- VISÃO: POKEDEX -->
       <section id="view-pokedex" class="hidden space-y-6">
-        <header class="border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
+        <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
               <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
@@ -266,7 +401,7 @@
 
       <!-- VISÃO: COPA 2026 -->
       <section id="view-copa" class="hidden space-y-6">
-        <header class="border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
+        <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
               <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
@@ -298,7 +433,7 @@
         <div id="copa-teams-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
 
         <section id="copa-details" class="mt-8 hidden space-y-4">
-          <header class="border border-slate-700/60 bg-slate-900/70 rounded-2xl p-5 flex justify-between items-center">
+          <header class="detail-head border border-slate-700/60 bg-slate-900/70 rounded-2xl p-5 flex justify-between items-center">
             <div>
               <h3 id="copa-details-title" class="text-lg font-bold text-emerald-400 mb-1"></h3>
               <p id="copa-details-subtitle" class="text-xs text-slate-400"></p>
@@ -313,7 +448,7 @@
 
       <!-- VISÃO: MINHAS COLEÇÕES (TEMÁTICAS) -->
       <section id="view-custom-col" class="hidden space-y-6">
-        <header class="border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
+        <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
               <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
@@ -327,7 +462,7 @@
         <div id="thematic-albums-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
 
         <section id="thematic-collection-details" class="mt-8 hidden space-y-4">
-          <header class="border border-slate-700/60 bg-slate-900/70 rounded-2xl p-5 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+          <header class="detail-head border border-slate-700/60 bg-slate-900/70 rounded-2xl p-5 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
             <div>
               <h3 id="thematic-details-title" class="text-lg font-bold text-indigo-400 mb-1"></h3>
               <p id="thematic-details-subtitle" class="text-xs text-slate-400"></p>
@@ -354,7 +489,7 @@
   
       <!-- VISÃO: TREINADORES & ITENS (AGRUPADOS COMO A POKEDEX) -->
       <section id="view-trainers" class="hidden space-y-6">
-        <header class="border border-slate-800 bg-slate-900 rounded-2xl p-4 sm:p-6 flex flex-col gap-4 sm:gap-6">
+        <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-4 sm:p-6 flex flex-col gap-4 sm:gap-6">
           <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div>
               <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
@@ -400,7 +535,7 @@
       </section>
       <!-- VISÃO: TCGDEX EXPLORER (FILTROS COMBINADOS MULTI-CRITÉRIO) -->
       <section id="view-tcgdex" class="hidden space-y-6">
-        <header class="border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
+        <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
               <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
@@ -484,6 +619,7 @@
         <div id="tcgdex-results" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-5"></div>
       </section>
 
+     </div>
     </main>
 
     <!-- MODAL: DETALHES POKEMON (POKEDEX) -->
@@ -733,42 +869,43 @@
       </div>
     </div>
 
-    <!-- Botões Flutuantes e Pesquisa Rápida (AGORA DENTRO DO MAIN-CONTENT) -->
-    <div class="fixed bottom-5 right-5 z-[90] flex flex-col items-end gap-2">
-      
-      <!-- Painel de Pesquisa Flutuante Dinâmico -->
-      <div id="float-search-panel" class="hidden bg-slate-900/95 backdrop-blur-xl border border-slate-700 p-4 rounded-2xl shadow-[0_0_40px_rgba(0,0,0,0.8)] mb-2 w-[calc(100vw-2.5rem)] max-w-xs flex-col gap-3 transition-all">
-        <div class="flex justify-between items-center">
-          <h4 id="float-search-title" class="text-xs font-black uppercase tracking-widest text-white">Pesquisa</h4>
-          <button onclick="document.getElementById('float-search-panel').classList.add('hidden')" class="w-6 h-6 flex items-center justify-center rounded-full bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700 transition">
-            <i class="fa-solid fa-xmark text-sm"></i>
-          </button>
+    <!-- PALETA DE COMANDOS (Ctrl/⌘ + K) -->
+    <div id="palette" role="dialog" aria-modal="true" aria-label="Busca global" tabindex="-1" class="fixed inset-0 z-[95] hidden items-start justify-center bg-slate-950/70 backdrop-blur-sm p-4 pt-[12vh]">
+      <div class="palette-box w-full max-w-xl">
+        <div class="flex items-center gap-3 px-4 border-b border-slate-800">
+          <i class="fa-solid fa-magnifying-glass text-slate-500"></i>
+          <input id="palette-input" type="text" autocomplete="off" spellcheck="false" placeholder="Buscar álbuns, cartas, Pokémon, ações…" class="flex-1 bg-transparent py-4 text-sm text-white outline-none" role="combobox" aria-expanded="true" aria-controls="palette-list">
+          <button type="button" data-close class="kbd hover:text-white">Esc</button>
         </div>
-        
-        <div id="float-container-album" class="hidden">
-          <input type="text" id="float-search-album" placeholder="Buscar por nome ou código..." class="w-full px-3 py-2.5 bg-slate-800 border border-slate-700 rounded-xl text-xs text-white outline-none focus:border-sky-500 transition">
+        <ul id="palette-list" role="listbox" class="max-h-[55vh] overflow-y-auto p-2"></ul>
+        <div class="flex items-center gap-4 px-4 py-2.5 border-t border-slate-800 text-[10px] text-slate-500">
+          <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> navegar</span><span><kbd class="kbd">Enter</kbd> abrir</span><span class="ml-auto hidden sm:inline">Dica: pressione <kbd class="kbd">/</kbd> em qualquer tela</span>
         </div>
-
-        <div id="float-container-pokemon" class="hidden">
-          <input type="text" id="float-search-pokemon" placeholder="Buscar Pokémon..." class="w-full px-3 py-2.5 bg-slate-800 border border-slate-700 rounded-xl text-xs text-white outline-none focus:border-rose-500 transition">
-        </div>
-      </div>
-
-      <!-- 3 Botões de Ação -->
-      <div class="flex flex-col gap-2">
-        <button onclick="window.openFloatSearch('pokemon')" class="w-12 h-12 bg-rose-500 text-white rounded-full shadow-lg shadow-rose-500/30 flex items-center justify-center hover:bg-rose-400 transition text-xl" title="Pesquisar Pokémon">
-          <i class="fa-solid fa-dragon"></i>
-        </button>
-
-        <button onclick="window.openFloatSearch('album')" class="w-12 h-12 bg-sky-500 text-slate-950 rounded-full shadow-lg shadow-sky-500/30 flex items-center justify-center hover:bg-sky-400 transition text-xl" title="Pesquisar Coleção">
-          <i class="fa-solid fa-book"></i>
-        </button>
-
-        <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="w-12 h-12 bg-slate-800 border border-slate-700 text-slate-400 rounded-full shadow-lg flex items-center justify-center hover:bg-slate-700 hover:text-white transition text-xl" title="Voltar ao Topo">
-          <i class="fa-solid fa-arrow-up"></i>
-        </button>
       </div>
     </div>
+
+    <!-- NAVEGAÇÃO INFERIOR (mobile) -->
+    <nav id="bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-800/80 bg-slate-950/90 backdrop-blur-xl" aria-label="Seções">
+      <div class="grid grid-cols-5 max-w-lg mx-auto">
+        <button data-view="home" class="view-tab bottom-link"><i class="fa-solid fa-house"></i><span>Início</span></button>
+        <button data-view="albums" class="view-tab bottom-link"><i class="fa-solid fa-book-open"></i><span>Álbuns</span></button>
+        <button data-view="pokedex" class="view-tab bottom-link"><i class="fa-solid fa-circle-half-stroke rotate-90"></i><span>Pokédex</span></button>
+        <button data-view="custom-col" class="view-tab bottom-link"><i class="fa-solid fa-star"></i><span>Coleções</span></button>
+        <button id="more-btn" type="button" class="bottom-link" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-grip"></i><span>Mais</span></button>
+      </div>
+      <div id="more-menu" class="hidden absolute bottom-full right-3 mb-3 w-56 rounded-2xl border border-slate-800 bg-slate-900/95 backdrop-blur-xl p-2 shadow-2xl">
+        <button data-view="trainers" class="view-tab side-link"><i class="fa-solid fa-id-badge"></i><span>Treinadores</span></button>
+        <button data-view="tcgdex" class="view-tab side-link"><i class="fa-solid fa-globe"></i><span>TCGdex</span></button>
+        <button data-view="copa" class="view-tab side-link"><i class="fa-solid fa-futbol"></i><span>Copa 2026</span></button>
+      </div>
+    </nav>
+
+    <!-- Voltar ao topo -->
+    <button id="to-top" type="button" aria-label="Voltar ao topo" class="fixed right-5 bottom-24 lg:bottom-6 z-20 w-11 h-11 rounded-full border border-slate-700 bg-slate-900/90 backdrop-blur text-slate-300 hover:text-white shadow-xl flex items-center justify-center opacity-0 pointer-events-none transition">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <canvas id="confetti" class="fixed inset-0 z-[120] pointer-events-none" aria-hidden="true"></canvas>
 
   </div> <!-- FIM DO #main-content -->
 

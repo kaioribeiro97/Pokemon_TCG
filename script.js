@@ -70,8 +70,10 @@ const state = {
   searchQuery: "",
   pokedexSearch: "",
   albumSort: "date-desc", // <-- Padrão: mais recentes primeiro
+  albumStatus: "all",     // <-- filtro de progresso dos álbuns (all | progress | complete | new)
+  cardFilter: "all",      // <-- filtro das cartas dentro do álbum (all | owned | missing | dupes)
   pokedexFilter: "all",
-  currentView: "albums",
+  currentView: "home",
   thematicCollections: {},
   currentThematicCollection: null,
   currentViewedCardId: null,  
@@ -591,10 +593,18 @@ $("#login-form").addEventListener("submit", async (e) => {
   }
 });
 
-$("#logout-btn").addEventListener("click", () => {
+const doLogout = () => {
     signOut(auth);
     $("#login-pass").value = "";
     showToast("Sessão encerrada.", "info");
+};
+$("#logout-btn").addEventListener("click", doLogout);
+$("#logout-btn-m")?.addEventListener("click", doLogout);
+$("#toggle-pass")?.addEventListener("click", () => {
+  const inp = $("#login-pass"), show = inp.type === "password";
+  inp.type = show ? "text" : "password";
+  $("#toggle-pass").innerHTML = `<i class="fa-regular ${show ? "fa-eye-slash" : "fa-eye"}"></i>`;
+  $("#toggle-pass").setAttribute("aria-label", show ? "Ocultar senha" : "Mostrar senha");
 });
 
 // ✅ CORREÇÃO CRÍTICA DO STATUS DE AUTENTICAÇÃO
@@ -603,6 +613,10 @@ onAuthStateChanged(auth, (user) => {
     state.user = user;
     $("#login-screen").classList.add("hidden");
     $("#main-content").classList.remove("hidden");
+    const email = user.email || "";
+    if ($("#user-email")) $("#user-email").textContent = email;
+    if ($("#user-avatar")) $("#user-avatar").textContent = (email[0] || "T").toUpperCase();
+    switchView(state.currentView || "home");
     
     Object.values(state.unsubscribeMap).forEach(unsub => unsub());
     state.unsubscribeMap = {};
@@ -626,45 +640,62 @@ onAuthStateChanged(auth, (user) => {
 });
 
 // --- NAVEGAÇÃO ---
-document.querySelectorAll(".view-tab").forEach(tab => {
-  tab.addEventListener("click", () => {
-    const view = tab.dataset.view;
-    state.currentView = view;
-    window.scrollTo({ top: 0, behavior: 'instant' });
-    document.querySelectorAll(".view-tab").forEach(t => t.className = "view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition whitespace-nowrap");
-    
-    tab.className = "view-tab shrink-0 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-medium transition bg-sky-500 text-slate-950 whitespace-nowrap";
-    $("#view-albums").classList.add("hidden");
-    $("#view-pokedex").classList.add("hidden");
-    $("#view-trainers")?.classList.add("hidden");
-    $("#view-copa").classList.add("hidden");   
-    $("#view-tcgdex").classList.add("hidden");
-    $("#view-custom-col").classList.add("hidden");
-    
-    if (view === "albums") {
-      $("#view-albums").classList.remove("hidden");
-    } else if (view === "pokedex") {
-      $("#view-pokedex").classList.remove("hidden");
-      openSpeciesView("#pokedex-grid", () => { if (state.currentView === "pokedex") renderPokedex(); });
-    } else if (view === "trainers") {
-      $("#view-trainers").classList.remove("hidden");
-      openSpeciesView("#trainers-grid", () => { if (state.currentView === "trainers") renderTrainers(); });
-    } else if (view === "copa") {
-      $("#view-copa").classList.remove("hidden");
-      renderCopaTeams();
-    } else if (view === "tcgdex") {
-      $("#view-tcgdex").classList.remove("hidden");
-      ensurePokedex().catch(() => {}); // nomes japoneses ↔ inglês dependem da Pokédex
-    } else if (view === "custom-col") {
-      $("#view-custom-col").classList.remove("hidden");
-      renderThematicAlbums();
-      // A ordenação das cartas temáticas usa o nº da Pokédex: carrega em segundo plano e redesenha
-      if (!state.pokedexSpecies.length) ensurePokedex().then(() => {
-        if (state.currentView === "custom-col" && state.currentThematicCollection) renderThematicCards();
-      }).catch(() => {});
-    }
+const VIEWS = ["home", "albums", "pokedex", "trainers", "copa", "tcgdex", "custom-col"];
+const VIEW_TITLES = { home: "Início", albums: "Álbuns", pokedex: "Pokédex", trainers: "Treinadores", copa: "Copa 2026", tcgdex: "TCGdex", "custom-col": "Minhas Coleções" };
+
+function switchView(view) {
+  if (!VIEWS.includes(view)) view = "home";
+  state.currentView = view;
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  document.querySelectorAll(".view-tab").forEach(t => {
+    const on = t.dataset.view === view;
+    t.classList.toggle("is-active", on);
+    if (on) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current");
   });
+  VIEWS.forEach(v => $(`#view-${v}`)?.classList.add("hidden"));
+  const sec = $(`#view-${view}`);
+  sec?.classList.remove("hidden");
+  sec?.classList.remove("view-enter"); void sec?.offsetWidth; sec?.classList.add("view-enter");
+  const mt = $("#mobile-title"); if (mt) mt.textContent = view === "home" ? "PokeManager" : VIEW_TITLES[view];
+  $("#more-menu")?.classList.add("hidden");
+  $("#more-btn")?.classList.toggle("is-active", ["trainers", "copa", "tcgdex"].includes(view));
+
+  if (view === "home") {
+    renderHome();
+  } else if (view === "pokedex") {
+    openSpeciesView("#pokedex-grid", () => { if (state.currentView === "pokedex") renderPokedex(); });
+  } else if (view === "trainers") {
+    openSpeciesView("#trainers-grid", () => { if (state.currentView === "trainers") renderTrainers(); });
+  } else if (view === "copa") {
+    renderCopaTeams();
+  } else if (view === "tcgdex") {
+    ensurePokedex().catch(() => {}); // nomes japoneses ↔ inglês dependem da Pokédex
+  } else if (view === "custom-col") {
+    renderThematicAlbums();
+    // A ordenação das cartas temáticas usa o nº da Pokédex: carrega em segundo plano e redesenha
+    if (!state.pokedexSpecies.length) ensurePokedex().then(() => {
+      if (state.currentView === "custom-col" && state.currentThematicCollection) renderThematicCards();
+    }).catch(() => {});
+  }
+}
+
+document.querySelectorAll(".view-tab").forEach(tab => {
+  tab.addEventListener("click", () => switchView(tab.dataset.view));
 });
+document.addEventListener("click", (e) => {
+  const g = e.target.closest("[data-goto]");
+  if (g) switchView(g.dataset.goto);
+  const more = $("#more-menu");
+  if (more && !more.classList.contains("hidden") && !e.target.closest("#more-menu, #more-btn")) more.classList.add("hidden");
+});
+$("#more-btn")?.addEventListener("click", () => {
+  const m = $("#more-menu"); m.classList.toggle("hidden");
+  $("#more-btn").setAttribute("aria-expanded", String(!m.classList.contains("hidden")));
+});
+// Botão "voltar ao topo" só aparece depois de rolar
+const toTop = $("#to-top");
+toTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+window.addEventListener("scroll", () => toTop?.classList.toggle("show", window.scrollY > 700), { passive: true });
 
 
 document.querySelectorAll(".trainers-filter-btn").forEach(btn => {
@@ -702,70 +733,8 @@ $("#album-sort")?.addEventListener("change", (e) => {
   renderAlbums();
 });
 
-// --- PESQUISA RÁPIDA FLUTUANTE (DINÂMICA) ---
-window.openFloatSearch = function(type) {
-  const panel = document.getElementById('float-search-panel');
-  const contAlbum = document.getElementById('float-container-album');
-  const contPoke = document.getElementById('float-container-pokemon');
-  const title = document.getElementById('float-search-title');
-  
-  panel.classList.remove('hidden');
-  panel.classList.add('flex');
-
-  if (type === 'album') {
-    contAlbum.classList.remove('hidden');
-    contPoke.classList.add('hidden');
-    title.innerHTML = '<i class="fa-solid fa-book mr-1"></i> Buscar Coleção';
-    title.className = "text-xs font-black text-sky-400 uppercase tracking-widest";
-    document.getElementById('float-search-album').focus();
-  } else {
-    contAlbum.classList.add('hidden');
-    contPoke.classList.remove('hidden');
-    
-    const pokeInput = document.getElementById('float-search-pokemon');
-    
-    // Se estiver em Álbuns E com um Álbum aberto, pesquisa dentro da coleção atual
-    if (state.currentView === 'albums' && state.currentCollection) {
-      title.innerHTML = '<i class="fa-solid fa-box-open mr-1"></i> Cartas da Coleção';
-      title.className = "text-xs font-black text-emerald-400 uppercase tracking-widest";
-      pokeInput.placeholder = "Buscar carta ou nº...";
-      pokeInput.className = "w-full px-3 py-2.5 bg-slate-800 border border-slate-700 rounded-xl text-xs text-white outline-none focus:border-emerald-500 transition";
-    } else {
-      // Senão, é pesquisa de Pokedex
-      title.innerHTML = '<i class="fa-solid fa-dragon mr-1"></i> Pokedex Global';
-      title.className = "text-xs font-black text-rose-400 uppercase tracking-widest";
-      pokeInput.placeholder = "Buscar Pokémon (ex: Pikachu)...";
-      pokeInput.className = "w-full px-3 py-2.5 bg-slate-800 border border-slate-700 rounded-xl text-xs text-white outline-none focus:border-rose-500 transition";
-    }
-    pokeInput.focus();
-  }
-};
-
-$("#float-search-album")?.addEventListener("input", debounce((e) => {
-  const val = e.target.value.toLowerCase().trim();
-  if (state.currentView !== "albums") document.querySelector('[data-view="albums"]')?.click();
-  
-  state.albumSearch = val;
-  if ($("#album-search")) $("#album-search").value = val;
-  renderAlbums();
-}, 200));
-
-$("#float-search-pokemon")?.addEventListener("input", debounce((e) => {
-  const val = e.target.value.toLowerCase().trim();
-  
-  if (state.currentView === "albums" && state.currentCollection) {
-    // Pesquisa dentro da coleção aberta (Filtra as Cartas)
-    state.searchQuery = val;
-    if ($("#card-search")) $("#card-search").value = val;
-    renderCards();
-  } else {
-    // Pesquisa na Pokedex Geral
-    if (state.currentView !== "pokedex") document.querySelector('[data-view="pokedex"]')?.click();
-    state.pokedexSearch = val;
-    if ($("#pokedex-search")) $("#pokedex-search").value = val;
-    renderPokedex();
-  }
-}, 250));
+// --- PESQUISA RÁPIDA: agora tudo passa pela paleta de comandos (Ctrl/⌘ + K) ---
+window.openFloatSearch = () => openPalette();
 
 document.querySelector("#copa-search")?.addEventListener("input", debounce((e) => { 
   state.copaSearch = e.target.value.toLowerCase().trim(); 
@@ -1071,20 +1040,29 @@ function renderTcgFilter() {
   });
 }
 
+// Metadados do index.json (logo, código, data) por nome ou id da coleção
+function getMetaMap() {
+  const metaMap = {};
+  (state.colecoesIndex || []).forEach(col => {
+    metaMap[col.name.toLowerCase()] = col;
+    metaMap[col.id.toLowerCase()] = col;
+  });
+  return metaMap;
+}
+const metaOf = (id) => { const m = getMetaMap(), col = state.collections[id]; return (col && m[col.name.toLowerCase()]) || m[id.toLowerCase()] || {}; };
+// Cor (matiz) estável por coleção, usada no brilho do banner
+const hueOf = (str) => { let h = 0; for (const c of String(str)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % 360; };
+const albumStatus = (col) => !col.owned.size ? "new" : col.owned.size >= col.cards.length ? "complete" : "progress";
+
 function renderAlbums() {
   renderTcgFilter();
+  updateSidebarCounts();
+  if (state.currentView === "home") renderHome();
   const grid = $("#albums-grid"); 
   if (!grid) return;
   grid.innerHTML = "";
 
-  // Cria um mapa com todos os metadados do index.json (logo, código, data)
-  const metaMap = {};
-  if (state.colecoesIndex) {
-    state.colecoesIndex.forEach(col => {
-      metaMap[col.name.toLowerCase()] = col;
-      metaMap[col.id.toLowerCase()] = col;
-    });
-  }
+  const metaMap = getMetaMap();
 
   const query = state.albumSearch || "";
 
@@ -1092,6 +1070,7 @@ function renderAlbums() {
   let colKeys = Object.keys(state.collections).filter(id => {
     const col = state.collections[id];
     if (state.tcgFilter !== "all" && (col.tcg || DEFAULT_TCG) !== state.tcgFilter) return false;
+    if (state.albumStatus !== "all" && albumStatus(col) !== state.albumStatus) return false;
     const meta = metaMap[col.name.toLowerCase()] || metaMap[id.toLowerCase()] || {};
     const codigo = (meta.codigo || "").toLowerCase();
     const nome = col.name.toLowerCase();
@@ -1124,8 +1103,15 @@ function renderAlbums() {
     return 0;
   });
 
+  const summary = $("#albums-summary");
+  if (summary) {
+    const all = Object.values(state.collections);
+    const done = all.filter(c => albumStatus(c) === "complete").length;
+    summary.textContent = all.length ? `${all.length} álbuns · ${done} completo${done === 1 ? "" : "s"} · mostrando ${colKeys.length}` : "Carregando álbuns…";
+  }
+
   if (colKeys.length === 0) {
-    grid.innerHTML = `<div class="col-span-full py-12 text-center text-slate-400 text-xs">Nenhum álbum encontrado para "${query}".</div>`;
+    grid.innerHTML = `<div class="col-span-full py-16 text-center text-slate-400 text-sm"><i class="fa-solid fa-box-open text-3xl text-slate-600 mb-3 block"></i>Nenhum álbum encontrado${query ? ` para "${escHTML(query)}"` : " com esse filtro"}.</div>`;
     return;
   }
 
@@ -1148,64 +1134,77 @@ function renderAlbums() {
       anoExibicao = meta.dataLancamento.split("-")[0]; // Pega o ano (ex: 2025)
     }
 
+    const done = col.cards.length && col.owned.size >= col.cards.length;
+    const missing = col.cards.length - col.owned.size;
     const btn = document.createElement("button");
-    btn.className = "group p-5 bg-slate-800/50 border border-slate-700 rounded-2xl text-left hover:border-sky-500 transition shadow-xl flex flex-col justify-between";
-
-    // Cabeçalho com Logo ou Nome + Código e Porcentagem
-    const headerHTML = logoUrl
-      ? `
-        <div class="flex justify-between items-start mb-3 gap-2">
-          <div class="h-12 flex items-center max-w-[65%]">
-            <img referrerpolicy="no-referrer" src="${logoUrl}" alt="${escHTML(col.name)}" class="max-h-full max-w-full object-contain filter drop-shadow" loading="lazy" decoding="async" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('span'),{className:'text-sm font-bold text-slate-200',textContent:this.alt}))">
-          </div>
-          <div class="flex flex-col items-end gap-1 shrink-0">
-            <span class="text-[10px] bg-slate-700 px-2 py-0.5 rounded-md text-slate-300 font-bold">${pct}%</span>
-            ${codigo ? `<span class="text-[9px] font-mono text-sky-400 bg-sky-500/10 border border-sky-500/30 px-1.5 py-0.5 rounded font-black">${codigo}</span>` : ''}
-          </div>
-        </div>
-        <h4 class="font-bold text-sky-400 text-sm mb-1 truncate" title="${col.name}">${col.name}</h4>
-      `
-      : `
-        <div class="flex justify-between items-start mb-3">
-          <div class="max-w-[70%]">
-            <h4 class="font-bold text-sky-400 text-base leading-tight">${col.name}</h4>
-          </div>
-          <div class="flex flex-col items-end gap-1 shrink-0">
-            <span class="text-[10px] bg-slate-700 px-2 py-0.5 rounded-md text-slate-300 font-bold">${pct}%</span>
-            ${codigo ? `<span class="text-[9px] font-mono text-sky-400 bg-sky-500/10 border border-sky-500/30 px-1.5 py-0.5 rounded font-black">${codigo}</span>` : ''}
-          </div>
-        </div>
-      `;
+    btn.type = "button";
+    btn.className = `album-card group${done ? " is-complete" : ""}`;
+    btn.style.setProperty("--h", hueOf(col.name));
 
     btn.innerHTML = `
-      <div>
-        ${headerHTML}
-        <div class="flex justify-between items-center text-xs text-slate-400 mt-1">
-          <span>${col.owned.size} / ${col.cards.length} obtidas</span>
-          <span class="flex items-center gap-2">${tcgBadge}${anoExibicao ? `<span class="text-[10px] text-slate-400 font-mono">${anoExibicao}</span>` : ''}</span>
-        </div>
+      <div class="album-banner">
+        ${logoUrl
+          ? `<img referrerpolicy="no-referrer" src="${logoUrl}" alt="${escHTML(col.name)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.replaceWith(Object.assign(document.createElement('span'),{className:'font-display text-lg font-bold text-slate-200 text-center',textContent:this.alt}))">`
+          : `<span class="font-display text-lg font-bold text-slate-200 text-center">${escHTML(col.name)}</span>`}
+        ${codigo ? `<span class="absolute top-3 left-3 text-[9px] font-mono font-bold text-slate-300 bg-slate-950/60 border border-slate-700 px-1.5 py-0.5 rounded">${escHTML(codigo)}</span>` : ''}
+        ${done ? `<span class="absolute top-3 right-3 text-[10px] font-bold text-amber-200 bg-amber-500/15 border border-amber-400/40 px-2 py-0.5 rounded-full"><i class="fa-solid fa-trophy mr-1"></i>Completo</span>` : ''}
       </div>
-      <div class="mt-4 w-full h-1.5 bg-slate-700 rounded-full overflow-hidden">
-        <div class="h-full bg-sky-500 transition-all duration-500" style="width: ${pct}%"></div>
+      <div class="flex items-center gap-3 p-4">
+        <div class="album-ring" style="--p:${pct}" data-label="${pct}%"></div>
+        <div class="min-w-0 flex-1">
+          <h4 class="font-semibold text-sm text-white truncate" title="${escHTML(col.name)}">${escHTML(col.name)}</h4>
+          <p class="text-[11px] text-slate-400 mt-0.5">${col.owned.size} / ${col.cards.length}${done ? "" : ` · faltam ${missing}`}</p>
+        </div>
+        <div class="flex flex-col items-end gap-1 shrink-0">
+          ${tcgBadge}
+          ${anoExibicao ? `<span class="text-[10px] text-slate-500 font-mono">${anoExibicao}</span>` : ''}
+        </div>
       </div>
     `;
 
-    btn.onclick = () => { 
-      state.currentCollection = id; 
-      state.searchQuery = ""; 
-      $("#card-search").value = ""; 
-      $("#details-title").textContent = col.name; 
-      $("#collection-details").classList.remove("hidden"); 
-      if (typeof attachActiveCollectionListener === "function") {
-        attachActiveCollectionListener(id);
-      }
-      renderCards(); 
-      $("#collection-details").scrollIntoView({ behavior: 'smooth' });
-    };
-
+    btn.onclick = () => openCollection(id);
     grid.appendChild(btn);
   });
 }
+
+// Abre um álbum como "página" própria (esconde a grade de álbuns)
+function openCollection(id) {
+  const col = state.collections[id];
+  if (!col) return;
+  if (state.currentView !== "albums") switchView("albums");
+  state.currentCollection = id;
+  state.searchQuery = "";
+  $("#card-search").value = "";
+  $("#details-title").textContent = col.name;
+  const meta = metaOf(id), logo = $("#details-logo");
+  if (logo) {
+    logo.innerHTML = meta.logo ? `<img referrerpolicy="no-referrer" src="${meta.logo}" alt="" class="max-h-full max-w-full object-contain" onerror="this.parentElement.classList.add('hidden');this.parentElement.classList.remove('flex')">` : "";
+    logo.classList.toggle("hidden", !meta.logo);
+    logo.classList.toggle("flex", !!meta.logo);
+  }
+  document.querySelector(".albums-browse")?.classList.add("hidden");
+  $("#collection-details").classList.remove("hidden");
+  attachActiveCollectionListener(id);
+  renderCards();
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+function closeCollection() {
+  state.currentCollection = null;
+  $("#collection-details").classList.add("hidden");
+  document.querySelector(".albums-browse")?.classList.remove("hidden");
+}
+$("#close-collection-details")?.addEventListener("click", closeCollection);
+document.querySelectorAll("#album-status-bar [data-status]").forEach(b => b.addEventListener("click", () => {
+  state.albumStatus = b.dataset.status;
+  document.querySelectorAll("#album-status-bar [data-status]").forEach(x => x.classList.toggle("is-active", x === b));
+  renderAlbums();
+}));
+document.querySelectorAll("#card-filter-bar [data-cf]").forEach(b => b.addEventListener("click", () => {
+  state.cardFilter = b.dataset.cf;
+  document.querySelectorAll("#card-filter-bar [data-cf]").forEach(x => x.classList.toggle("is-active", x === b));
+  renderCards();
+}));
+
 
 
 function renderCards() {
@@ -1215,9 +1214,17 @@ function renderCards() {
   
   const col = state.collections[state.currentCollection];
   if (!col) return;
-  const filtered = col.cards.filter(c => String(c.Pokemon).toLowerCase().includes(state.searchQuery) || String(c.Número).toLowerCase().includes(state.searchQuery));
+  const cf = state.cardFilter;
+  const filtered = col.cards.filter(c => {
+    if (!(String(c.Pokemon).toLowerCase().includes(state.searchQuery) || String(c.Número).toLowerCase().includes(state.searchQuery))) return false;
+    if (cf === "all") return true;
+    const id = `${c.Coleção}#${c.Número}`, has = col.owned.has(id);
+    return cf === "owned" ? has : cf === "missing" ? !has : has && (col.qty?.[id] || 1) > 1;
+  });
   
-  document.querySelector("#details-subtitle").textContent = `${col.owned.size} obtidas de ${col.cards.length} totais`;
+  const pctCol = col.cards.length ? Math.round((col.owned.size / col.cards.length) * 100) : 0;
+  document.querySelector("#details-subtitle").textContent = `${col.owned.size} de ${col.cards.length} obtidas · ${pctCol}%${col.owned.size < col.cards.length ? ` · faltam ${col.cards.length - col.owned.size}` : " · completo! 🏆"}`;
+  if (!filtered.length) grid.innerHTML = `<div class="col-span-full py-16 text-center text-slate-400 text-sm"><i class="fa-solid fa-magnifying-glass text-3xl text-slate-600 mb-3 block"></i>Nenhuma carta com esse filtro.</div>`;
   document.querySelector("#details-progress-bar").style.width = `${(col.owned.size / col.cards.length) * 100}%`;
   // DocumentFragment renderiza tudo de uma só vez (sem lag no DOM)
   const fragment = document.createDocumentFragment();
@@ -1226,10 +1233,10 @@ function renderCards() {
     const isOwned = col.owned.has(cardId);
     
     const container = document.createElement("div");
-    container.className = `flex flex-col gap-2 items-center bg-slate-900/40 p-2 rounded-2xl border border-slate-800 hover:border-slate-700 transition`;
+    container.className = `card-tile${isOwned ? " is-owned" : ""}`;
     container.innerHTML = `
       <div class="card-container relative w-full aspect-[3/4] cursor-pointer transition ${isOwned ? '' : 'grayscale opacity-40'}">
-         <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl border ${isOwned ? 'border-sky-500/50' : 'border-slate-800'}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+         <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
          <div class="absolute bottom-0 inset-x-0 p-2 bg-black/60 backdrop-blur-sm rounded-b-xl opacity-0 hover:opacity-100 transition text-center z-30">
             <p class="text-[8px] font-bold truncate">${card.Pokemon}</p>
          </div>
@@ -1633,6 +1640,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
   try {
     await setDoc(docRef, { [cardId]: !isOwned }, { merge: true });
     showToast(!isOwned ? "Carta adicionada à coleção! ✔️" : "Carta removida da coleção.", !isOwned ? "success" : "info");
+    if (!isOwned) { logRecent(cardId); checkAlbumComplete(colId); }
     
     // Atualiza a tela ativa
     if (state.currentView === 'trainers') renderTrainers();
@@ -1777,6 +1785,8 @@ function renderValueSummary() {
   if (!totalEl || !detailEl) return;
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem(valueKey()) || "null"); } catch {}
+  const kpi = $("#kpi-value");
+  if (kpi) kpi.textContent = saved ? brl(saved.total).replace(/,\d\d$/, "") : "—";
   if (saved) {
     totalEl.textContent = brl(saved.total);
     detailEl.textContent = valueDetailText(saved);
@@ -2001,6 +2011,10 @@ function updateGlobalProgress() {
   $("#global-progress").classList.remove("hidden");
   $("#global-progress-bar").style.width = `${pct}%`;
   $("#global-progress-text").textContent = `${pct}%`;
+  if ($("#side-progress-bar")) $("#side-progress-bar").style.width = `${pct}%`;
+  if ($("#side-progress-text")) $("#side-progress-text").textContent = `${pct}%`;
+  if ($("#side-progress-detail")) $("#side-progress-detail").textContent = `${owned.toLocaleString("pt-BR")} de ${total.toLocaleString("pt-BR")} cartas`;
+  if (state.currentView === "home") renderHome();
 }
 
 $("#file-input").onchange = async (e) => {
@@ -2831,6 +2845,7 @@ function attachThematicListener() {
     state.unsubscribeMap['thematic'] = onSnapshot(colRef, (snapshot) => {
         state.thematicCollections = {};
         snapshot.forEach(doc => { state.thematicCollections[doc.id] = { id: doc.id, ...doc.data() }; });
+        updateSidebarCounts();
         
         if (state.currentView === 'custom-col') {
             renderThematicAlbums();
@@ -3194,7 +3209,9 @@ async function setCardQty(cardId, n) {
   if (!state.user || !col) return;
   n = Math.max(0, Math.min(99, n));
   col.qty = col.qty || {};
+  const wasOwned = col.owned.has(cardId);
   if (n) { col.owned.add(cardId); col.qty[cardId] = n; } else { col.owned.delete(cardId); delete col.qty[cardId]; }
+  if (n && !wasOwned) { logRecent(cardId); checkAlbumComplete(colId); }
   updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards();
   try { await setDoc(userDoc("collections", colId), { [cardId]: n || false }, { merge: true }); }
   catch { showToast("Erro ao salvar a quantidade.", "error"); }
@@ -3398,3 +3415,286 @@ document.addEventListener("error", (e) => {
     : "https://wsrv.nl/?url=" + encodeURIComponent(orig);
   setTimeout(() => { img.src = next; }, stage === 0 ? 600 : 0);
 }, true);
+
+// ════════════════════════════════════════════════════════════════════════════
+// PAINEL "INÍCIO", BUSCA GLOBAL (Ctrl/⌘ + K), ATIVIDADE RECENTE E CELEBRAÇÃO
+// ════════════════════════════════════════════════════════════════════════════
+
+function updateSidebarCounts() {
+  const a = document.querySelector('[data-count="albums"]');
+  if (a) a.textContent = Object.keys(state.collections).length || "";
+  const t = document.querySelector('[data-count="thematic"]');
+  if (t) t.textContent = Object.keys(state.thematicCollections || {}).length || "";
+}
+
+// ── Atividade recente (guardada neste aparelho) ──
+const recentKey = () => `recent_cards_v1:${state.user?.uid || "anon"}`;
+function getRecent() { try { return JSON.parse(localStorage.getItem(recentKey()) || "[]"); } catch { return []; } }
+function logRecent(cardId) {
+  const list = getRecent().filter(r => r.id !== cardId);
+  list.unshift({ id: cardId, t: Date.now() });
+  try { localStorage.setItem(recentKey(), JSON.stringify(list.slice(0, 24))); } catch {}
+  if (state.currentView === "home") renderHome();
+}
+const timeAgo = (t) => {
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 1) return "agora";
+  if (m < 60) return `há ${m} min`;
+  const h = Math.round(m / 60);
+  if (h < 24) return `há ${h} h`;
+  const d = Math.round(h / 24);
+  return d === 1 ? "ontem" : `há ${d} dias`;
+};
+
+// ── Celebração ao completar um álbum ──
+function checkAlbumComplete(colId) {
+  const col = state.collections[colId];
+  if (col && col.cards.length && col.owned.size === col.cards.length) {
+    launchConfetti();
+    showToast(`🏆 Álbum <b>${escHTML(col.name)}</b> completo! Parabéns, Treinador!`, "success", 6000);
+  }
+}
+function launchConfetti() {
+  const cv = document.getElementById("confetti");
+  if (!cv || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const ctx = cv.getContext("2d"), dpr = Math.min(devicePixelRatio || 1, 2);
+  cv.width = innerWidth * dpr; cv.height = innerHeight * dpr; ctx.scale(dpr, dpr);
+  const colors = ["#8b7cff", "#4fd1ff", "#7dffc4", "#ff7ac8", "#f5c542", "#ffffff"];
+  const parts = Array.from({ length: 160 }, () => ({
+    x: innerWidth / 2 + (Math.random() - .5) * 120, y: innerHeight * .45,
+    vx: (Math.random() - .5) * 16, vy: -Math.random() * 15 - 5,
+    s: Math.random() * 7 + 4, r: Math.random() * Math.PI, vr: (Math.random() - .5) * .3,
+    c: colors[(Math.random() * colors.length) | 0],
+  }));
+  const t0 = performance.now();
+  (function frame(t) {
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    const alive = t - t0 < 3200;
+    parts.forEach(p => {
+      p.vy += .35; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+      ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
+      ctx.globalAlpha = Math.max(0, 1 - (t - t0) / 3200);
+      ctx.fillStyle = p.c; ctx.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2);
+      ctx.restore();
+    });
+    if (alive) requestAnimationFrame(frame); else ctx.clearRect(0, 0, innerWidth, innerHeight);
+  })(t0);
+}
+
+// ── Painel Início ──
+var spotlightSeed = null, homeTimer = null; // "var": pode ser chamado antes desta linha rodar
+function renderHome() { clearTimeout(homeTimer); homeTimer = setTimeout(renderHomeNow, 60); }
+function renderHomeNow() {
+  if (state.currentView !== "home" || !$("#view-home")) return;
+  const cols = Object.values(state.collections);
+  let total = 0, owned = 0, dupes = 0;
+  cols.forEach(c => {
+    total += c.cards.length; owned += c.owned.size;
+    Object.values(c.qty || {}).forEach(q => { if (q > 1) dupes += q - 1; });
+  });
+  const pct = total ? (owned / total) * 100 : 0;
+
+  const h = new Date().getHours();
+  $("#home-greeting").textContent = `${h < 5 ? "Boa noite" : h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite"}, Treinador`;
+  $("#home-date").textContent = new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
+  $("#home-owned").textContent = owned.toLocaleString("pt-BR");
+  $("#home-total").textContent = total.toLocaleString("pt-BR");
+  $("#home-ring-pct").textContent = `${pct < 10 && pct > 0 ? pct.toFixed(1) : Math.round(pct)}%`;
+  $("#home-ring").style.strokeDashoffset = String(326.7 * (1 - pct / 100));
+
+  const complete = cols.filter(c => albumStatus(c) === "complete").length;
+  const started = cols.filter(c => albumStatus(c) !== "new").length;
+  $("#kpi-complete").textContent = complete;
+  $("#kpi-started").textContent = started;
+  $("#kpi-dupes").textContent = dupes;
+
+  const inProgress = cols.filter(c => albumStatus(c) === "progress")
+    .sort((a, b) => (b.owned.size / b.cards.length) - (a.owned.size / a.cards.length));
+  const best = inProgress[0];
+  $("#home-hint").innerHTML = !total ? "Carregando sua coleção…"
+    : best ? `Faltam só <b class="text-white">${best.cards.length - best.owned.size}</b> cartas para fechar <b class="text-white">${escHTML(best.name)}</b>.`
+    : owned ? "Todos os álbuns iniciados estão completos. Que tal começar um novo?" : "Abra um álbum e marque as cartas que você tem.";
+
+  // Quase lá
+  const close = $("#home-close");
+  const idOf = (col) => Object.keys(state.collections).find(k => state.collections[k] === col);
+  if (close) {
+    close.innerHTML = inProgress.slice(0, 4).map(c => {
+      const id = idOf(c), p = Math.round((c.owned.size / c.cards.length) * 100), meta = metaOf(id);
+      return `<button type="button" class="mini-album" data-open-col="${escHTML(id)}">
+        <div class="album-ring" style="--p:${p}" data-label="${p}%"></div>
+        <div class="min-w-0 flex-1">
+          <p class="text-sm font-semibold text-white truncate">${escHTML(c.name)}</p>
+          <p class="text-[11px] text-slate-400">faltam ${c.cards.length - c.owned.size} de ${c.cards.length}${meta.codigo ? ` · <span class="font-mono">${escHTML(meta.codigo)}</span>` : ""}</p>
+        </div>
+        <i class="fa-solid fa-chevron-right text-slate-600 text-xs"></i>
+      </button>`;
+    }).join("") || `<p class="text-sm text-slate-400 col-span-full py-6 text-center">Nenhum álbum em andamento ainda. <button type="button" class="text-sky-400 underline" data-goto="albums">Escolher um álbum</button></p>`;
+  }
+
+  // Carta do dia (sorteio estável por dia, entre as cartas que você tem)
+  const spot = $("#home-spotlight");
+  if (spot) {
+    const ownedIds = cols.flatMap(c => [...c.owned]).filter(id => state.allCardsMap.has(id));
+    if (!ownedIds.length) {
+      spot.innerHTML = `<p class="text-sm text-slate-400 text-center py-6">Marque cartas como obtidas para ver uma em destaque aqui.</p>`;
+    } else {
+      if (spotlightSeed === null) { const d = new Date(); spotlightSeed = d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate(); }
+      const id = ownedIds[spotlightSeed % ownedIds.length], card = state.allCardsMap.get(id);
+      spot.innerHTML = `<div class="spotlight-card" role="button" tabindex="0" aria-label="Abrir ${escHTML(card.Pokemon)}"><img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'"></div>
+        <p class="mt-4 text-sm font-semibold text-white text-center">${escHTML(card.Pokemon)}</p>
+        <p class="text-[11px] text-slate-400 text-center">${escHTML(card.Coleção)} · #${escHTML(card.Número)}</p>`;
+      const el = spot.querySelector(".spotlight-card");
+      const open = () => openModal(card, id, true);
+      el.onclick = open; el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } };
+    }
+  }
+
+  // Adicionadas recentemente
+  const rec = $("#home-recent");
+  if (rec) {
+    const items = getRecent().filter(r => state.allCardsMap.has(r.id) && state.collections[colIdOf(r.id)]?.owned.has(r.id)).slice(0, 12);
+    rec.innerHTML = items.map(r => {
+      const c = state.allCardsMap.get(r.id);
+      return `<button type="button" class="recent-card" data-card="${escHTML(r.id)}">
+        <img referrerpolicy="no-referrer" src="${c.Imagem}" alt="${escHTML(c.Pokemon)}" loading="lazy" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+        <p class="text-[11px] font-semibold text-slate-200 truncate mt-1.5">${escHTML(c.Pokemon)}</p>
+        <p class="text-[10px] text-slate-500">${timeAgo(r.t)}</p>
+      </button>`;
+    }).join("") || `<p class="text-sm text-slate-400 py-6 w-full text-center">As cartas que você marcar aparecem aqui.</p>`;
+  }
+
+  // Lançamentos: próximos (com contagem regressiva) e os mais recentes
+  const rel = $("#home-releases");
+  if (rel && state.colecoesIndex) {
+    const today = new Date().toISOString().slice(0, 10);
+    const dated = state.colecoesIndex.filter(c => c.dataLancamento);
+    const upcoming = dated.filter(c => c.dataLancamento > today).sort((a, b) => a.dataLancamento.localeCompare(b.dataLancamento)).slice(0, 3);
+    const recent = dated.filter(c => c.dataLancamento <= today).sort((a, b) => b.dataLancamento.localeCompare(a.dataLancamento)).slice(0, 5 - upcoming.length);
+    const fmt = (d) => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { day: "2-digit", month: "short", year: "numeric" });
+    const row = (c, up) => {
+      const days = Math.ceil((new Date(c.dataLancamento + "T12:00:00") - new Date()) / 864e5);
+      const id = c.name.replace(/[\s/]/g, "").toLowerCase();
+      return `<li><button type="button" class="w-full flex items-center gap-3 p-2 -mx-2 rounded-xl hover:bg-white/5 transition text-left" ${state.collections[id] ? `data-open-col="${escHTML(id)}"` : "disabled"}>
+        <span class="w-11 h-11 rounded-xl ${up ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-300" : "bg-slate-800/70 border-slate-700 text-slate-300"} border flex flex-col items-center justify-center shrink-0 font-display leading-none">
+          ${up ? `<b class="text-sm">${days}</b><span class="text-[8px] uppercase mt-0.5">dias</span>` : `<i class="fa-solid fa-box-open text-xs"></i>`}
+        </span>
+        <span class="min-w-0 flex-1"><span class="block text-sm font-semibold text-slate-100 truncate">${escHTML(c.name)}</span><span class="block text-[11px] text-slate-500">${up ? "chega em " : "lançado em "}${fmt(c.dataLancamento)}${c.codigo ? ` · ${escHTML(c.codigo)}` : ""}</span></span>
+      </button></li>`;
+    };
+    rel.innerHTML = upcoming.map(c => row(c, true)).join("") + recent.map(c => row(c, false)).join("");
+  }
+}
+
+document.addEventListener("click", (e) => {
+  const oc = e.target.closest("[data-open-col]");
+  if (oc) { openCollection(oc.dataset.openCol); return; }
+  const rc = e.target.closest("[data-card]");
+  if (rc && state.allCardsMap.has(rc.dataset.card)) {
+    const id = rc.dataset.card;
+    openModal(state.allCardsMap.get(id), id, !!state.collections[colIdOf(id)]?.owned.has(id));
+  }
+  if (e.target.closest('[data-quick="add-card"]')) $("#btn-open-add-card")?.click();
+  if (e.target.closest("[data-open-palette]")) openPalette();
+});
+$("#spotlight-shuffle")?.addEventListener("click", () => { spotlightSeed = Math.floor(Math.random() * 1e6); renderHome(); });
+$("#kpi-value-tile")?.addEventListener("click", () => $("#collection-value")?.scrollIntoView({ behavior: "smooth", block: "center" }));
+
+// ── Paleta de comandos ──
+const palette = $("#palette"), palInput = $("#palette-input"), palList = $("#palette-list");
+let palItems = [], palIndex = 0;
+const norm = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const highlight = (text, q) => {
+  const t = String(text), i = q ? norm(t).indexOf(q) : -1;
+  return i < 0 ? escHTML(t) : escHTML(t.slice(0, i)) + "<mark>" + escHTML(t.slice(i, i + q.length)) + "</mark>" + escHTML(t.slice(i + q.length));
+};
+
+function openPalette(prefill = "") {
+  if (!palette || !state.user) return;
+  palette.classList.remove("hidden"); palette.classList.add("flex");
+  palInput.value = prefill; buildPalette(); palInput.focus();
+}
+function closePalette() { palette?.classList.add("hidden"); palette?.classList.remove("flex"); }
+palette?.querySelector("[data-close]")?.addEventListener("click", closePalette);
+palette?.addEventListener("mousedown", (e) => { if (e.target === palette) closePalette(); });
+
+function buildPalette() {
+  const q = norm(palInput.value.trim());
+  const groups = [];
+  const actions = [
+    { icon: "fa-house", label: "Ir para Início", run: () => switchView("home") },
+    { icon: "fa-book-open", label: "Ir para Álbuns", run: () => { switchView("albums"); closeCollection(); } },
+    { icon: "fa-star", label: "Ir para Minhas Coleções", run: () => switchView("custom-col") },
+    { icon: "fa-circle-half-stroke", label: "Ir para Pokédex", run: () => switchView("pokedex") },
+    { icon: "fa-id-badge", label: "Ir para Treinadores", run: () => switchView("trainers") },
+    { icon: "fa-globe", label: "Ir para TCGdex", run: () => switchView("tcgdex") },
+    { icon: "fa-futbol", label: "Ir para Copa 2026", run: () => switchView("copa") },
+    { icon: "fa-plus", label: "Adicionar carta avulsa", run: () => $("#btn-open-add-card")?.click() },
+    { icon: "fa-calculator", label: "Calcular valor da coleção", run: () => { switchView("home"); setTimeout(() => $("#btn-calc-value")?.click(), 50); } },
+    { icon: "fa-download", label: "Exportar backup", run: () => $("#btn-export")?.click() },
+    { icon: "fa-right-from-bracket", label: "Sair", run: () => doLogout() },
+  ].filter(a => !q || norm(a.label).includes(q));
+
+  if (q) {
+    const meta = getMetaMap();
+    const albums = Object.entries(state.collections).filter(([id, c]) => norm(c.name).includes(q) || norm(meta[c.name.toLowerCase()]?.codigo).includes(q)).slice(0, 6);
+    if (albums.length) groups.push(["Álbuns", albums.map(([id, c]) => {
+      const p = c.cards.length ? Math.round((c.owned.size / c.cards.length) * 100) : 0;
+      return { icon: "fa-book-open", label: c.name, sub: `${c.owned.size}/${c.cards.length} · ${p}%`, run: () => openCollection(id) };
+    })]);
+
+    if (state.pokedexSpecies.length) {
+      const sp = state.pokedexSpecies.filter(s => norm(s.name.english).includes(q) || String(s.id) === q).slice(0, 5);
+      if (sp.length) groups.push(["Pokédex", sp.map(s => ({ icon: "fa-circle-half-stroke", label: s.name.english, sub: `#${String(s.id).padStart(3, "0")} · ${(s.type || []).join(" / ")}`,
+        run: () => { switchView("pokedex"); ensureSpeciesIndex().then(() => openPokedexModal(s)); } }))]);
+    }
+
+    if (q.length >= 2) {
+      const cards = [];
+      for (const [id, c] of state.allCardsMap) {
+        if (norm(c.Pokemon).includes(q) || (q.length >= 2 && norm(`${c.Coleção} ${c.Número}`) === q)) cards.push([id, c]);
+        if (cards.length >= 40) break;
+      }
+      if (cards.length) groups.push(["Cartas", cards.slice(0, 12).map(([id, c]) => {
+        const has = !!state.collections[colIdOf(id)]?.owned.has(id);
+        return { img: c.Imagem, label: c.Pokemon, sub: `${c.Coleção} · #${c.Número}${has ? " · ✔ tenho" : ""}`, run: () => openModal(c, id, has) };
+      })]);
+    }
+    if (!state.pokedexSpecies.length) actions.push({ icon: "fa-magnifying-glass", label: `Buscar “${palInput.value.trim()}” na Pokédex`, run: () => {
+      switchView("pokedex"); state.pokedexSearch = q; const ps = $("#pokedex-search"); if (ps) ps.value = palInput.value.trim();
+    } });
+  }
+  if (actions.length) groups.push([q ? "Ações" : "Navegar & ações", actions]);
+
+  palItems = groups.flatMap(([, items]) => items);
+  palIndex = 0;
+  let n = 0;
+  palList.innerHTML = groups.map(([title, items]) => `<li class="pal-group" role="presentation">${title}</li>` + items.map(it => `
+    <li class="pal-item" role="option" id="pal-${n}" data-i="${n++}" aria-selected="false">
+      <span class="pal-icon">${it.img ? `<img referrerpolicy="no-referrer" src="${it.img}" alt="" loading="lazy" onerror="this.remove()">` : `<i class="fa-solid ${it.icon}"></i>`}</span>
+      <span class="min-w-0 flex-1"><span class="block truncate">${highlight(it.label, q)}</span>${it.sub ? `<span class="pal-sub block truncate">${escHTML(it.sub)}</span>` : ""}</span>
+    </li>`).join("")).join("") || `<li class="py-10 text-center text-sm text-slate-500">Nada encontrado para “${escHTML(palInput.value)}”.</li>`;
+  markPalette();
+}
+function markPalette() {
+  palList.querySelectorAll(".pal-item").forEach(li => li.setAttribute("aria-selected", String(+li.dataset.i === palIndex)));
+  const sel = palList.querySelector(`[data-i="${palIndex}"]`);
+  sel?.scrollIntoView({ block: "nearest" });
+  palInput.setAttribute("aria-activedescendant", sel ? sel.id : "");
+}
+function runPalette(i) { const it = palItems[i]; if (!it) return; closePalette(); it.run(); }
+palInput?.addEventListener("input", debounce(buildPalette, 90));
+palInput?.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowDown") { e.preventDefault(); palIndex = Math.min(palItems.length - 1, palIndex + 1); markPalette(); }
+  else if (e.key === "ArrowUp") { e.preventDefault(); palIndex = Math.max(0, palIndex - 1); markPalette(); }
+  else if (e.key === "Enter") { e.preventDefault(); runPalette(palIndex); }
+});
+palList?.addEventListener("click", (e) => { const li = e.target.closest(".pal-item"); if (li) runPalette(+li.dataset.i); });
+palList?.addEventListener("mousemove", (e) => { const li = e.target.closest(".pal-item"); if (li && +li.dataset.i !== palIndex) { palIndex = +li.dataset.i; markPalette(); } });
+
+document.addEventListener("keydown", (e) => {
+  if (!state.user) return;
+  const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) || document.activeElement?.isContentEditable;
+  if ((e.key === "k" || e.key === "K") && (e.ctrlKey || e.metaKey)) { e.preventDefault(); palette.classList.contains("hidden") ? openPalette() : closePalette(); }
+  else if (e.key === "/" && !typing && palette.classList.contains("hidden") && !topModal()) { e.preventDefault(); openPalette(); }
+});
