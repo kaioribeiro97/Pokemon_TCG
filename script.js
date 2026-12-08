@@ -60,8 +60,8 @@ const PLACEHOLDER_IMG = "icon-192.png";
 const INITIAL_TCG_FILTER = "pokemon"; // filtro inicial da aba Álbuns ("all" = Todos)
 const DEFAULT_TCG = "pokemon"; // entradas sem "tcg" no index.json contam como Pokémon
 const TCGS = {
-  pokemon:   { label: "Pokémon",   icon: "fa-bolt",             chip: "text-yellow-300 bg-yellow-500/10 border-yellow-500/30" },
-  onepiece:  { label: "One Piece", icon: "fa-skull-crossbones", chip: "text-rose-300 bg-rose-500/10 border-rose-500/30" },
+  pokemon:   { label: "Pokémon",   icon: "fa-bolt",             chip: "text-yellow-300 bg-yellow-500/10 border-yellow-500/30", liga: { name: "Liga Pokémon", host: "www.ligapokemon.com.br" } },
+  onepiece:  { label: "One Piece", icon: "fa-skull-crossbones", chip: "text-rose-300 bg-rose-500/10 border-rose-500/30", liga: { name: "Liga One Piece", host: "www.ligaonepiece.com.br" } },
   riftbound: { label: "Riftbound", icon: "fa-gem",              chip: "text-violet-300 bg-violet-500/10 border-violet-500/30" },
 };
 const tcgOf = (card) => card?.TCG || DEFAULT_TCG;
@@ -1993,6 +1993,23 @@ async function showCardPrice(card, cardId) {
     : "Preço indisponível para esta carta";
 }
 
+// Link para a carta na Liga (base de preço das trocas no Brasil).
+// Abre a busca pelo nome: a Liga lista todas as edições e preços daquela carta.
+function ligaUrl(card) {
+  const liga = TCGS[tcgOf(card)]?.liga;
+  if (!liga || !card?.Pokemon) return null;
+  return { name: liga.name, url: `https://${liga.host}/?view=cards/search&card=${encodeURIComponent(card.Pokemon.trim())}` };
+}
+function renderLigaLink(card) {
+  const el = document.querySelector("#modal-liga");
+  if (!el) return;
+  const l = ligaUrl(card);
+  el.classList.toggle("hidden", !l);
+  if (!l) return;
+  el.href = l.url;
+  el.querySelector("span").textContent = `Ver na ${l.name}`;
+}
+
 function openModal(card, cardId, isOwned) {
   state.currentViewedCardId = cardId;
   const titleEl = document.querySelector("#modal-title");
@@ -2005,6 +2022,7 @@ function openModal(card, cardId, isOwned) {
   imgEl.alt = card.Pokemon || "";
   numEl.textContent = `Nº ${card.Número} | ${card.Coleção}`;
   showCardPrice(card, cardId);
+  renderLigaLink(card);
   renderQtyControl(cardId);
 
   const modal = document.querySelector("#card-modal");
