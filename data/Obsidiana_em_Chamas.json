@@ -1,0 +1,1382 @@
+[
+  {
+    "Pokemon": "Oddish",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "001/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/849s_001.jpg"
+  },
+  {
+    "Pokemon": "Gloom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "002/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/842s_002.jpg"
+  },
+  {
+    "Pokemon": "Bellossom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "003/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/839s_003.jpg"
+  },
+  {
+    "Pokemon": "Scyther",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "004/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/384s_004.jpg"
+  },
+  {
+    "Pokemon": "Shuckle",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "005/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/20s_005.jpg"
+  },
+  {
+    "Pokemon": "Surskit",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "006/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/937s_006.jpg"
+  },
+  {
+    "Pokemon": "Masquerain",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "007/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/930s_007.jpg"
+  },
+  {
+    "Pokemon": "Combee",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "008/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/392s_008.jpg"
+  },
+  {
+    "Pokemon": "Foongus",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "009/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/808s_009.jpg"
+  },
+  {
+    "Pokemon": "Amoonguss",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "010/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/809s_010.jpg"
+  },
+  {
+    "Pokemon": "Phantump",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "011/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/597s_011.jpg"
+  },
+  {
+    "Pokemon": "Trevenant",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "012/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/598s_012.jpg"
+  },
+  {
+    "Pokemon": "Rowlet",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "013/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4216s_013.jpg"
+  },
+  {
+    "Pokemon": "Dartrix",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "014/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4247s_014.jpg"
+  },
+  {
+    "Pokemon": "Decidueye ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "015/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6584s_015.jpg"
+  },
+  {
+    "Pokemon": "Bounsweet",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "016/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4238s_016.jpg"
+  },
+  {
+    "Pokemon": "Steenee",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "017/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4283s_017.jpg"
+  },
+  {
+    "Pokemon": "Tsareena",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "018/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4293s_018.jpg"
+  },
+  {
+    "Pokemon": "Smoliv",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "019/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6291s_019.jpg"
+  },
+  {
+    "Pokemon": "Dolliv",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "020/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6292s_020.jpg"
+  },
+  {
+    "Pokemon": "Arboliva",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "021/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6293s_021.jpg"
+  },
+  {
+    "Pokemon": "Toedscruel ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "022/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6587s_022.jpg"
+  },
+  {
+    "Pokemon": "Capsakid",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "023/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6326s_023.jpg"
+  },
+  {
+    "Pokemon": "Capsakid",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "024/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6326s_024.jpg"
+  },
+  {
+    "Pokemon": "Scovillain",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "025/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6327s_025.jpg"
+  },
+  {
+    "Pokemon": "Charmander",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "026/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/33s_026.jpg"
+  },
+  {
+    "Pokemon": "Charmeleon",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "027/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/34s_027.jpg"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "028/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/36s_028.jpg"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "029/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/37s_029.jpg"
+  },
+  {
+    "Pokemon": "Entei",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "030/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/251s_030.jpg"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "031/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/936s_031.jpg"
+  },
+  {
+    "Pokemon": "Camerupt",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "032/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/923s_032.jpg"
+  },
+  {
+    "Pokemon": "Victini ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "033/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6585s_033.jpg"
+  },
+  {
+    "Pokemon": "Darumaka",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "034/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/983s_034.jpg"
+  },
+  {
+    "Pokemon": "Darmanitan",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "035/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1419s_035.jpg"
+  },
+  {
+    "Pokemon": "Litwick",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "036/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/819s_036.jpg"
+  },
+  {
+    "Pokemon": "Lampent",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "037/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/820s_037.jpg"
+  },
+  {
+    "Pokemon": "Chandelure",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "038/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/821s_038.jpg"
+  },
+  {
+    "Pokemon": "Heatmor",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "039/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/713s_039.jpg"
+  },
+  {
+    "Pokemon": "Larvesta",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "040/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/714s_040.jpg"
+  },
+  {
+    "Pokemon": "Volcarona",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "041/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/715s_041.jpg"
+  },
+  {
+    "Pokemon": "Eiscue ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "042/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6562s_042.jpg"
+  },
+  {
+    "Pokemon": "Charcadet",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "043/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6294s_043.jpg"
+  },
+  {
+    "Pokemon": "Armarouge",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "044/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6295s_044.jpg"
+  },
+  {
+    "Pokemon": "Lapras",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "045/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/163s_045.jpg"
+  },
+  {
+    "Pokemon": "Carvanha",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "046/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/318s_046.jpg"
+  },
+  {
+    "Pokemon": "Sharpedo",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "047/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/280s_047.jpg"
+  },
+  {
+    "Pokemon": "Buizel",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "048/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6s_048.jpg"
+  },
+  {
+    "Pokemon": "Floatzel",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "049/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/177s_049.jpg"
+  },
+  {
+    "Pokemon": "Tympole",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "050/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/55s_050.jpg"
+  },
+  {
+    "Pokemon": "Palpitoad",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "051/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/56s_051.jpg"
+  },
+  {
+    "Pokemon": "Seismitoad",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "052/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/57s_052.jpg"
+  },
+  {
+    "Pokemon": "Cubchoo",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "053/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1417s_053.jpg"
+  },
+  {
+    "Pokemon": "Beartic",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "054/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1418s_054.jpg"
+  },
+  {
+    "Pokemon": "Cryogonal",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "055/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/815s_055.jpg"
+  },
+  {
+    "Pokemon": "Froakie",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "056/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/588s_056.jpg"
+  },
+  {
+    "Pokemon": "Frogadier",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "057/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/589s_057.jpg"
+  },
+  {
+    "Pokemon": "Wiglett",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "058/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6296s_058.jpg"
+  },
+  {
+    "Pokemon": "Wugtrio",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "059/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6297s_059.jpg"
+  },
+  {
+    "Pokemon": "Finizen",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "060/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6563s_060.jpg"
+  },
+  {
+    "Pokemon": "Finizen",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "061/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6563s_061.jpg"
+  },
+  {
+    "Pokemon": "Palafin",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "062/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6557s_062.jpg"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "063/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/453s_063.jpg"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "064/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/431s_064.jpg"
+  },
+  {
+    "Pokemon": "Magnezone",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "065/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/662s_065.jpg"
+  },
+  {
+    "Pokemon": "Tyranitar ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "066/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1884s_066.jpg"
+  },
+  {
+    "Pokemon": "Tynamo",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "067/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/724s_067.jpg"
+  },
+  {
+    "Pokemon": "Eelektrik",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "068/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/5198s_068.jpg"
+  },
+  {
+    "Pokemon": "Eelektross",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "069/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/5197s_069.jpg"
+  },
+  {
+    "Pokemon": "Thundurus",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "070/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/65s_070.jpg"
+  },
+  {
+    "Pokemon": "Toxel",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "071/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/5039s_071.jpg"
+  },
+  {
+    "Pokemon": "Toxtricity",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "072/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/5032s_072.jpg"
+  },
+  {
+    "Pokemon": "Pawmot ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "073/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6588s_073.jpg"
+  },
+  {
+    "Pokemon": "Tadbulb",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "074/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6458s_074.jpg"
+  },
+  {
+    "Pokemon": "Tadbulb",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "075/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6458s_075.jpg"
+  },
+  {
+    "Pokemon": "Tadbulb",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "076/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6458s_076.jpg"
+  },
+  {
+    "Pokemon": "Bellibolt",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "077/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6564s_077.jpg"
+  },
+  {
+    "Pokemon": "Bellibolt",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "078/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6564s_078.jpg"
+  },
+  {
+    "Pokemon": "Miraidon ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "079/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6334s_079.jpg"
+  },
+  {
+    "Pokemon": "Cleffa",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "080/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1073s_080.jpg"
+  },
+  {
+    "Pokemon": "Clefairy",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "081/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/319s_081.jpg"
+  },
+  {
+    "Pokemon": "Clefable ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "082/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/797s_082.jpg"
+  },
+  {
+    "Pokemon": "Togepi",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "083/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/225s_083.jpg"
+  },
+  {
+    "Pokemon": "Togetic",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "084/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/194s_084.jpg"
+  },
+  {
+    "Pokemon": "Togekiss",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "085/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/154s_085.jpg"
+  },
+  {
+    "Pokemon": "Espeon",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "086/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/370s_086.jpg"
+  },
+  {
+    "Pokemon": "Snubbull",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "087/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/223s_087.jpg"
+  },
+  {
+    "Pokemon": "Granbull",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "088/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/179s_088.jpg"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "089/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/166s_089.jpg"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "090/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/592s_090.jpg"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "091/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/593s_091.jpg"
+  },
+  {
+    "Pokemon": "Lunatone",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "092/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/215s_092.jpg"
+  },
+  {
+    "Pokemon": "Solrock",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "093/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/224s_093.jpg"
+  },
+  {
+    "Pokemon": "Baltoy",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "094/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/199s_094.jpg"
+  },
+  {
+    "Pokemon": "Claydol",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "095/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/157s_095.jpg"
+  },
+  {
+    "Pokemon": "Vespiquen ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "096/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6565s_096.jpg"
+  },
+  {
+    "Pokemon": "Sinistea",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "097/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4929s_097.jpg"
+  },
+  {
+    "Pokemon": "Polteageist",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "098/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4920s_098.jpg"
+  },
+  {
+    "Pokemon": "Greavard",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "099/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6335s_099.jpg"
+  },
+  {
+    "Pokemon": "Greavard",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "100/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6335s_100.jpg"
+  },
+  {
+    "Pokemon": "Houndstone",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "101/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6336s_101.jpg"
+  },
+  {
+    "Pokemon": "Houndstone ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "102/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6589s_102.jpg"
+  },
+  {
+    "Pokemon": "Diglett",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "103/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/321s_103.jpg"
+  },
+  {
+    "Pokemon": "Dugtrio",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "104/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/269s_104.jpg"
+  },
+  {
+    "Pokemon": "Larvitar",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "105/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/693s_105.jpg"
+  },
+  {
+    "Pokemon": "Pupitar",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "106/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/691s_106.jpg"
+  },
+  {
+    "Pokemon": "Nosepass",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "107/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/931s_107.jpg"
+  },
+  {
+    "Pokemon": "Barboach",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "108/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/5066s_108.jpg"
+  },
+  {
+    "Pokemon": "Whiscash",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "109/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/929s_109.jpg"
+  },
+  {
+    "Pokemon": "Bonsly",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "110/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1917s_110.jpg"
+  },
+  {
+    "Pokemon": "Drilbur",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "111/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/730s_111.jpg"
+  },
+  {
+    "Pokemon": "Stunfisk",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "112/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/95s_112.jpg"
+  },
+  {
+    "Pokemon": "Diggersby",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "113/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/631s_113.jpg"
+  },
+  {
+    "Pokemon": "Crabrawler",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "114/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4245s_114.jpg"
+  },
+  {
+    "Pokemon": "Crabominable",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "115/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4244s_115.jpg"
+  },
+  {
+    "Pokemon": "Rockruff",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "116/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4314s_116.jpg"
+  },
+  {
+    "Pokemon": "Lycanroc",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "117/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4383s_117.jpg"
+  },
+  {
+    "Pokemon": "Toedscool",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "118/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6324s_118.jpg"
+  },
+  {
+    "Pokemon": "Toedscruel",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "119/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6325s_119.jpg"
+  },
+  {
+    "Pokemon": "Klawf ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "120/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6363s_120.jpg"
+  },
+  {
+    "Pokemon": "Glimmet",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "121/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6444s_121.jpg"
+  },
+  {
+    "Pokemon": "Glimmet",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "122/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6444s_122.jpg"
+  },
+  {
+    "Pokemon": "Glimmora ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "123/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6566s_123.jpg"
+  },
+  {
+    "Pokemon": "Koraidon ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "124/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6308s_124.jpg"
+  },
+  {
+    "Pokemon": "Charizard ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "125/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/796s_125.jpg"
+  },
+  {
+    "Pokemon": "Wooper de Paldea",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "126/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6395s_126.jpg"
+  },
+  {
+    "Pokemon": "Wooper de Paldea",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "127/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6395s_127.jpg"
+  },
+  {
+    "Pokemon": "Clodsire de Paldea",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "128/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6567s_128.jpg"
+  },
+  {
+    "Pokemon": "Clodsire de Paldea",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "129/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6567s_129.jpg"
+  },
+  {
+    "Pokemon": "Umbreon",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "130/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/376s_130.jpg"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "131/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/208s_131.jpg"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "132/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/208s_132.jpg"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "133/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/160s_133.jpg"
+  },
+  {
+    "Pokemon": "Houndoom ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "134/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6590s_134.jpg"
+  },
+  {
+    "Pokemon": "Absol ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "135/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/777s_135.jpg"
+  },
+  {
+    "Pokemon": "Darkrai",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "136/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/150s_136.jpg"
+  },
+  {
+    "Pokemon": "Inkay",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "137/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/607s_137.jpg"
+  },
+  {
+    "Pokemon": "Malamar",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "138/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/608s_138.jpg"
+  },
+  {
+    "Pokemon": "Salandit",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "139/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4360s_139.jpg"
+  },
+  {
+    "Pokemon": "Salazzle",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "140/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4361s_140.jpg"
+  },
+  {
+    "Pokemon": "Scizor",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "141/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/374s_141.jpg"
+  },
+  {
+    "Pokemon": "Skarmory",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "142/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/192s_142.jpg"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "143/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/166s_143.jpg"
+  },
+  {
+    "Pokemon": "Bronzor",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "144/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/389s_144.jpg"
+  },
+  {
+    "Pokemon": "Bronzong",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "145/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/369s_145.jpg"
+  },
+  {
+    "Pokemon": "Probopass",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "146/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1002s_146.jpg"
+  },
+  {
+    "Pokemon": "Excadrill",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "147/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/731s_147.jpg"
+  },
+  {
+    "Pokemon": "Pawniard",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "148/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/612s_148.jpg"
+  },
+  {
+    "Pokemon": "Bisharp",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "149/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/613s_149.jpg"
+  },
+  {
+    "Pokemon": "Kingambit",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "150/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6310s_150.jpg"
+  },
+  {
+    "Pokemon": "Togedemaru",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "151/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4288s_151.jpg"
+  },
+  {
+    "Pokemon": "Meltan",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "152/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4741s_152.jpg"
+  },
+  {
+    "Pokemon": "Melmetal ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "153/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6591s_153.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "154/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6311s_154.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "155/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6311s_155.jpg"
+  },
+  {
+    "Pokemon": "Revavroom ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "156/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6568s_156.jpg"
+  },
+  {
+    "Pokemon": "Dratini",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "157/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/518s_157.jpg"
+  },
+  {
+    "Pokemon": "Dragonair",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "158/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/513s_158.jpg"
+  },
+  {
+    "Pokemon": "Dragonite ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "159/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1538s_159.jpg"
+  },
+  {
+    "Pokemon": "Altaria",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "160/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/103s_160.jpg"
+  },
+  {
+    "Pokemon": "Drampa",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "161/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4347s_161.jpg"
+  },
+  {
+    "Pokemon": "Pidgey",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "162/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/333s_162.jpg"
+  },
+  {
+    "Pokemon": "Pidgeotto",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "163/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/296s_163.jpg"
+  },
+  {
+    "Pokemon": "Pidgeot ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "164/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6569s_164.jpg"
+  },
+  {
+    "Pokemon": "Kangaskhan",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "165/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/381s_165.jpg"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "166/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/127s_166.jpg"
+  },
+  {
+    "Pokemon": "Zigzagoon",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "167/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/232s_167.jpg"
+  },
+  {
+    "Pokemon": "Linoone",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "168/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/183s_168.jpg"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "169/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/111s_169.jpg"
+  },
+  {
+    "Pokemon": "Lillipup",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "170/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/627s_170.jpg"
+  },
+  {
+    "Pokemon": "Herdier",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "171/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/628s_171.jpg"
+  },
+  {
+    "Pokemon": "Stoutland",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "172/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/629s_172.jpg"
+  },
+  {
+    "Pokemon": "Audino",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "173/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/130s_173.jpg"
+  },
+  {
+    "Pokemon": "Bouffalant",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "174/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/115s_174.jpg"
+  },
+  {
+    "Pokemon": "Bunnelby",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "175/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/630s_175.jpg"
+  },
+  {
+    "Pokemon": "Yungoos",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "176/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4297s_176.jpg"
+  },
+  {
+    "Pokemon": "Gumshoos",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "177/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/4468s_177.jpg"
+  },
+  {
+    "Pokemon": "Skwovet",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "178/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/5007s_178.jpg"
+  },
+  {
+    "Pokemon": "Greedent ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "179/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6592s_179.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "180/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6313s_180.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "181/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6313s_181.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "182/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6313s_182.jpg"
+  },
+  {
+    "Pokemon": "Oinkologne",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "183/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6360s_183.jpg"
+  },
+  {
+    "Pokemon": "Oinkologne",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "184/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6360s_184.jpg"
+  },
+  {
+    "Pokemon": "Flamigo",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "185/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6420s_185.jpg"
+  },
+  {
+    "Pokemon": "Arven",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "186/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6350s_186.jpg"
+  },
+  {
+    "Pokemon": "Brás",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "187/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6364s_187.jpg"
+  },
+  {
+    "Pokemon": "Guita",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "188/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6573s_188.jpg"
+  },
+  {
+    "Pokemon": "Mensagem de Encorajamento",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "189/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6570s_189.jpg"
+  },
+  {
+    "Pokemon": "Ortega",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "190/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6574s_190.jpg"
+  },
+  {
+    "Pokemon": "Chapéu de Patrulha",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "191/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6571s_191.jpg"
+  },
+  {
+    "Pokemon": "Sede da Liga Pokémon",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "192/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6578s_192.jpg"
+  },
+  {
+    "Pokemon": "Poppy",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "193/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6575s_193.jpg"
+  },
+  {
+    "Pokemon": "Citrina",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "194/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6576s_194.jpg"
+  },
+  {
+    "Pokemon": "Recruta da Equipe Star",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "195/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6318s_195.jpg"
+  },
+  {
+    "Pokemon": "Loja da Cidade",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "196/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6577s_196.jpg"
+  },
+  {
+    "Pokemon": "Soco Vingativo",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "197/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6572s_197.jpg"
+  },
+  {
+    "Pokemon": "Gloom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "198/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/842s_198.jpg"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "199/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/37s_199.jpg"
+  },
+  {
+    "Pokemon": "Palafin",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "200/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6557s_200.jpg"
+  },
+  {
+    "Pokemon": "Bellibolt",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "201/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6564s_201.jpg"
+  },
+  {
+    "Pokemon": "Cleffa",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "202/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1073s_202.jpg"
+  },
+  {
+    "Pokemon": "Larvitar",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "203/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/693s_203.jpg"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "204/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/208s_204.jpg"
+  },
+  {
+    "Pokemon": "Scizor",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "205/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/374s_205.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "206/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6311s_206.jpg"
+  },
+  {
+    "Pokemon": "Pidgey",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "207/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/333s_207.jpg"
+  },
+  {
+    "Pokemon": "Pidgeotto",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "208/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/296s_208.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "209/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6313s_209.jpg"
+  },
+  {
+    "Pokemon": "Eiscue ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "210/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6562s_210.jpg"
+  },
+  {
+    "Pokemon": "Tyranitar ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "211/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/1884s_211.jpg"
+  },
+  {
+    "Pokemon": "Vespiquen ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "212/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6565s_212.jpg"
+  },
+  {
+    "Pokemon": "Glimmora ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "213/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6566s_213.jpg"
+  },
+  {
+    "Pokemon": "Absol ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "214/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/777s_214.jpg"
+  },
+  {
+    "Pokemon": "Charizard ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "215/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/796s_215.jpg"
+  },
+  {
+    "Pokemon": "Revavroom ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "216/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6568s_216.jpg"
+  },
+  {
+    "Pokemon": "Pidgeot ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "217/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6569s_217.jpg"
+  },
+  {
+    "Pokemon": "Guita",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "218/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6573s_218.jpg"
+  },
+  {
+    "Pokemon": "Ortega",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "219/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6574s_219.jpg"
+  },
+  {
+    "Pokemon": "Poppy",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "220/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6575s_220.jpg"
+  },
+  {
+    "Pokemon": "Citrina",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "221/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6576s_221.jpg"
+  },
+  {
+    "Pokemon": "Eiscue ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "222/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6562s_222.jpg"
+  },
+  {
+    "Pokemon": "Charizard ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "223/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/796s_223.jpg"
+  },
+  {
+    "Pokemon": "Revavroom ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "224/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6568s_224.jpg"
+  },
+  {
+    "Pokemon": "Pidgeot ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "225/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6569s_225.jpg"
+  },
+  {
+    "Pokemon": "Guita",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "226/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6573s_226.jpg"
+  },
+  {
+    "Pokemon": "Poppy",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "227/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6575s_227.jpg"
+  },
+  {
+    "Pokemon": "Charizard ex",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "228/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/796s_228.jpg"
+  },
+  {
+    "Pokemon": "Artazon",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "229/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/6399s_229.jpg"
+  },
+  {
+    "Pokemon": "Energia de Fogo",
+    "Coleção": "Obsidiana em Chamas",
+    "Número": "230/197",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/406/558s_230.jpg"
+  }
+]

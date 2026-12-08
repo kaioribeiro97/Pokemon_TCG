@@ -1,0 +1,1562 @@
+[
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "001/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/911s_001.jpg"
+  },
+  {
+    "Pokemon": "Heracross",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "002/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1041s_002.jpg"
+  },
+  {
+    "Pokemon": "Shroomish",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "003/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/341s_003.jpg"
+  },
+  {
+    "Pokemon": "Breloom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "004/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/287s_004.jpg"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "005/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/200s_005.jpg"
+  },
+  {
+    "Pokemon": "Cacturne",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "006/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/202s_006.jpg"
+  },
+  {
+    "Pokemon": "Tropius",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "007/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/928s_007.jpg"
+  },
+  {
+    "Pokemon": "Scatterbug",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "008/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/572s_008.jpg"
+  },
+  {
+    "Pokemon": "Spewpa",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "009/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/573s_009.jpg"
+  },
+  {
+    "Pokemon": "Vivillon",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "010/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/574s_010.jpg"
+  },
+  {
+    "Pokemon": "Skiddo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "011/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/575s_011.jpg"
+  },
+  {
+    "Pokemon": "Gogoat",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "012/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/576s_012.jpg"
+  },
+  {
+    "Pokemon": "Sprigatito",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "013/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6353_013.jpg"
+  },
+  {
+    "Pokemon": "Floragato",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "014/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6382s_014.jpg"
+  },
+  {
+    "Pokemon": "Meowscarada",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "015/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6416s_015.jpg"
+  },
+  {
+    "Pokemon": "Tarountula",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "016/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6322s_016.jpg"
+  },
+  {
+    "Pokemon": "Tarountula",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "017/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6322s_017.jpg"
+  },
+  {
+    "Pokemon": "Tarountula",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "018/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6322s_018.jpg"
+  },
+  {
+    "Pokemon": "Spidops ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "019/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6323s_019.jpg"
+  },
+  {
+    "Pokemon": "Smoliv",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "020/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6291s_020.jpg"
+  },
+  {
+    "Pokemon": "Smoliv",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "021/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6291s_021.jpg"
+  },
+  {
+    "Pokemon": "Dolliv",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "022/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6292s_022.jpg"
+  },
+  {
+    "Pokemon": "Arboliva",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "023/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6293s_023.jpg"
+  },
+  {
+    "Pokemon": "Toedscool",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "024/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6324s_024.jpg"
+  },
+  {
+    "Pokemon": "Toedscool",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "025/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6324s_025.jpg"
+  },
+  {
+    "Pokemon": "Toedscruel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "026/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6325s_026.jpg"
+  },
+  {
+    "Pokemon": "Capsakid",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "027/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6326s_027.jpg"
+  },
+  {
+    "Pokemon": "Capsakid",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "028/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6326s_028.jpg"
+  },
+  {
+    "Pokemon": "Scovillain",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "029/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6327s_029.jpg"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "030/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/122s_030.jpg"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "031/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/122s_031.jpg"
+  },
+  {
+    "Pokemon": "Arcanine ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "032/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/471s_032.jpg"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "033/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/208s_033.jpg"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "034/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/160s_034.jpg"
+  },
+  {
+    "Pokemon": "Torkoal",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "035/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/432s_035.jpg"
+  },
+  {
+    "Pokemon": "Fuecoco",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "036/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6354s_036.jpg"
+  },
+  {
+    "Pokemon": "Crocalor",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "037/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6387s_037.jpg"
+  },
+  {
+    "Pokemon": "Skeledirge",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "038/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6419s_038.jpg"
+  },
+  {
+    "Pokemon": "Charcadet",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "039/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6294s_039.jpg"
+  },
+  {
+    "Pokemon": "Charcadet",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "040/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6294s_040.jpg"
+  },
+  {
+    "Pokemon": "Armarouge",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "041/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6295s_041.jpg"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "042/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/221s_042.jpg"
+  },
+  {
+    "Pokemon": "Slowbro",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "043/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/193s_043.jpg"
+  },
+  {
+    "Pokemon": "Magikarp",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "044/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/46s_044.jpg"
+  },
+  {
+    "Pokemon": "Gyarados ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "045/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/800s_045.jpg"
+  },
+  {
+    "Pokemon": "Buizel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "046/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6s_046.jpg"
+  },
+  {
+    "Pokemon": "Floatzel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "047/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/177s_047.jpg"
+  },
+  {
+    "Pokemon": "Alomomola",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "048/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/244s_048.jpg"
+  },
+  {
+    "Pokemon": "Clauncher",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "049/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1648s_049.jpg"
+  },
+  {
+    "Pokemon": "Clawitzer",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "050/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1649s_050.jpg"
+  },
+  {
+    "Pokemon": "Bruxish",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "051/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4240s_051.jpg"
+  },
+  {
+    "Pokemon": "Quaxly",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "052/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6355s_052.jpg"
+  },
+  {
+    "Pokemon": "Quaxwell",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "053/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6389s_053.jpg"
+  },
+  {
+    "Pokemon": "Quaquaval",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "054/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6356s_054.jpg"
+  },
+  {
+    "Pokemon": "Wiglett",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "055/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6296s_055.jpg"
+  },
+  {
+    "Pokemon": "Wiglett",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "056/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6296s_056.jpg"
+  },
+  {
+    "Pokemon": "Wugtrio",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "057/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6297s_057.jpg"
+  },
+  {
+    "Pokemon": "Cetoddle",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "058/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6328s_058.jpg"
+  },
+  {
+    "Pokemon": "Cetoddle",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "059/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6328s_059.jpg"
+  },
+  {
+    "Pokemon": "Cetitan",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "060/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6329s_060.jpg"
+  },
+  {
+    "Pokemon": "Dondozo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "061/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6298s_061.jpg"
+  },
+  {
+    "Pokemon": "Tatsugiri",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "062/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6299s_062.jpg"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "063/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/453s_063.jpg"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "064/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/431s_064.jpg"
+  },
+  {
+    "Pokemon": "Magnezone ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "065/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6330s_065.jpg"
+  },
+  {
+    "Pokemon": "Mareep",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "066/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/329s_066.jpg"
+  },
+  {
+    "Pokemon": "Flaaffy",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "067/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/290s_067.jpg"
+  },
+  {
+    "Pokemon": "Pachirisu",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "068/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/10s_068.jpg"
+  },
+  {
+    "Pokemon": "Rotom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "069/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5s_069.jpg"
+  },
+  {
+    "Pokemon": "Rotom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "070/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5s_070.jpg"
+  },
+  {
+    "Pokemon": "Toxel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "071/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5039s_071.jpg"
+  },
+  {
+    "Pokemon": "Toxtricity",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "072/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5032s_072.jpg"
+  },
+  {
+    "Pokemon": "Pawmi",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "073/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6331s_073.jpg"
+  },
+  {
+    "Pokemon": "Pawmi",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "074/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6331s_074.jpg"
+  },
+  {
+    "Pokemon": "Pawmo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "075/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6332s_075.jpg"
+  },
+  {
+    "Pokemon": "Pawmot",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "076/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6333s_076.jpg"
+  },
+  {
+    "Pokemon": "Wattrel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "077/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6300s_077.jpg"
+  },
+  {
+    "Pokemon": "Wattrel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "078/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6300s_078.jpg"
+  },
+  {
+    "Pokemon": "Kilowattrel",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "079/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6301s_079.jpg"
+  },
+  {
+    "Pokemon": "Miraidon",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "080/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6357s_080.jpg"
+  },
+  {
+    "Pokemon": "Miraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "081/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6334s_081.jpg"
+  },
+  {
+    "Pokemon": "Drowzee",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "082/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/204s_082.jpg"
+  },
+  {
+    "Pokemon": "Hypno",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "083/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/161s_083.jpg"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "084/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/74s_084.jpg"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "085/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/75s_085.jpg"
+  },
+  {
+    "Pokemon": "Gardevoir ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "086/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1640s_086.jpg"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "087/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/342s_087.jpg"
+  },
+  {
+    "Pokemon": "Banette ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "088/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/473s_088.jpg"
+  },
+  {
+    "Pokemon": "Drifloon",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "089/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/393s_089.jpg"
+  },
+  {
+    "Pokemon": "Drifblim",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "090/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/664s_090.jpg"
+  },
+  {
+    "Pokemon": "Flabébé",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "091/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4886s_091.jpg"
+  },
+  {
+    "Pokemon": "Floette",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "092/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1961s_092.jpg"
+  },
+  {
+    "Pokemon": "Florges",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "093/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1962s_093.jpg"
+  },
+  {
+    "Pokemon": "Dedenne",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "094/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1172s_094.jpg"
+  },
+  {
+    "Pokemon": "Dedenne",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "095/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1172s_095.jpg"
+  },
+  {
+    "Pokemon": "Klefki",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "096/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1170_096.jpg"
+  },
+  {
+    "Pokemon": "Fidough",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "097/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6302s_097.jpg"
+  },
+  {
+    "Pokemon": "Fidough",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "098/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6302s_098.jpg"
+  },
+  {
+    "Pokemon": "Dachsbun",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "099/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6303s_099.jpg"
+  },
+  {
+    "Pokemon": "Flittle",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "100/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6304s_100.jpg"
+  },
+  {
+    "Pokemon": "Flittle",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "101/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6304s_101.jpg"
+  },
+  {
+    "Pokemon": "Flittle",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "102/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6304s_102.jpg"
+  },
+  {
+    "Pokemon": "Espathra",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "103/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6305s_103.jpg"
+  },
+  {
+    "Pokemon": "Greavard",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "104/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6335s_104.jpg"
+  },
+  {
+    "Pokemon": "Greavard",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "105/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6335s_105.jpg"
+  },
+  {
+    "Pokemon": "Houndstone",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "106/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6336s_106.jpg"
+  },
+  {
+    "Pokemon": "Mankey",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "107/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/218s_107.jpg"
+  },
+  {
+    "Pokemon": "Primeape",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "108/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/169s_108.jpg"
+  },
+  {
+    "Pokemon": "Annihilape",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "109/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6337s_109.jpg"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "110/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/761s_110.jpg"
+  },
+  {
+    "Pokemon": "Medicham",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "111/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5069s_111.jpg"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "112/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/91s_112.jpg"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "113/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/91s_113.jpg"
+  },
+  {
+    "Pokemon": "Lucario",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "114/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/92s_114.jpg"
+  },
+  {
+    "Pokemon": "Sandile",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "115/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/247s_115.jpg"
+  },
+  {
+    "Pokemon": "Krokorok",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "116/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/605s_116.jpg"
+  },
+  {
+    "Pokemon": "Krookodile",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "117/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/606s_117.jpg"
+  },
+  {
+    "Pokemon": "Hawlucha",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "118/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1430s_118.jpg"
+  },
+  {
+    "Pokemon": "Silicobra",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "119/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4967s_119.jpg"
+  },
+  {
+    "Pokemon": "Sandaconda",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "120/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4968s_120.jpg"
+  },
+  {
+    "Pokemon": "Stonjourner",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "121/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4971s_121.jpg"
+  },
+  {
+    "Pokemon": "Klawf",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "122/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6306s_122.jpg"
+  },
+  {
+    "Pokemon": "Presa Grande ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "123/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6307s_123.jpg"
+  },
+  {
+    "Pokemon": "Koraidon",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "124/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6358s_124.jpg"
+  },
+  {
+    "Pokemon": "Koraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "125/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6308s_125.jpg"
+  },
+  {
+    "Pokemon": "Grimer",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "126/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/324s_126.jpg"
+  },
+  {
+    "Pokemon": "Muk",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "127/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/294s_127.jpg"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "128/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/191s_128.jpg"
+  },
+  {
+    "Pokemon": "Spiritomb",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "129/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/98s_129.jpg"
+  },
+  {
+    "Pokemon": "Croagunk",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "130/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/7s_130.jpg"
+  },
+  {
+    "Pokemon": "Toxicroak ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "131/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6309s_131.jpg"
+  },
+  {
+    "Pokemon": "Pawniard",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "132/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/612s_132.jpg"
+  },
+  {
+    "Pokemon": "Bisharp",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "133/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/613s_133.jpg"
+  },
+  {
+    "Pokemon": "Kingambit",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "134/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6310s_134.jpg"
+  },
+  {
+    "Pokemon": "Maschiff",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "135/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6338s_135.jpg"
+  },
+  {
+    "Pokemon": "Maschiff",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "136/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6338s_136.jpg"
+  },
+  {
+    "Pokemon": "Mabosstiff",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "137/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6339s_137.jpg"
+  },
+  {
+    "Pokemon": "Bombirdier",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "138/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6340s_138.jpg"
+  },
+  {
+    "Pokemon": "Forretress",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "139/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/140s_139.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "140/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6311s_140.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "141/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6311s_141.jpg"
+  },
+  {
+    "Pokemon": "Revavroom",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "142/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6312s_142.jpg"
+  },
+  {
+    "Pokemon": "Trilho Férreo ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "143/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6341s_143.jpg"
+  },
+  {
+    "Pokemon": "Chansey",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "144/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/508s_144.jpg"
+  },
+  {
+    "Pokemon": "Blissey",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "145/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/481s_145.jpg"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "146/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/198s_146.jpg"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "147/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/198s_147.jpg"
+  },
+  {
+    "Pokemon": "Starly",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "148/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/400s_148.jpg"
+  },
+  {
+    "Pokemon": "Staravia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "149/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/385s_149.jpg"
+  },
+  {
+    "Pokemon": "Staraptor",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "150/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/685s_150.jpg"
+  },
+  {
+    "Pokemon": "Skwovet",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "151/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5007s_151.jpg"
+  },
+  {
+    "Pokemon": "Greedent",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "152/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5036s_152.jpg"
+  },
+  {
+    "Pokemon": "Indeedee",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "153/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5058s_153.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "154/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6313s_154.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "155/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6313s_155.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "156/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6313s_156.jpg"
+  },
+  {
+    "Pokemon": "Oinkologne",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "157/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6360s_157.jpg"
+  },
+  {
+    "Pokemon": "Oinkologne ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "158/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6314s_158.jpg"
+  },
+  {
+    "Pokemon": "Tandemaus",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "159/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6342s_159.jpg"
+  },
+  {
+    "Pokemon": "Tandemaus",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "160/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6342s_160.jpg"
+  },
+  {
+    "Pokemon": "Maushold",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "161/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6343s_161.jpg"
+  },
+  {
+    "Pokemon": "Squawkabilly",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "162/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6344s_162.jpg"
+  },
+  {
+    "Pokemon": "Cyclizar",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "163/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6345s_163.jpg"
+  },
+  {
+    "Pokemon": "Cyclizar",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "164/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6345s_164.jpg"
+  },
+  {
+    "Pokemon": "Flamigo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "165/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6420s_165.jpg"
+  },
+  {
+    "Pokemon": "Arven",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "166/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6350s_166.jpg"
+  },
+  {
+    "Pokemon": "Quadra de Praia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "167/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6321s_167.jpg"
+  },
+  {
+    "Pokemon": "Martelo Esmagador",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "168/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/119s_168.jpg"
+  },
+  {
+    "Pokemon": "Faixa de Desafio",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "169/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6409s_169.jpg"
+  },
+  {
+    "Pokemon": "Gerador Elétrico",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "170/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6408s_170.jpg"
+  },
+  {
+    "Pokemon": "Recuperação de Energia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "171/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/547s_171.jpg"
+  },
+  {
+    "Pokemon": "Busca de Energia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "172/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/413s_172.jpg"
+  },
+  {
+    "Pokemon": "Substituição de Energia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "173/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/120s_173.jpg"
+  },
+  {
+    "Pokemon": "Compart. Exp.",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "174/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/981s_174.jpg"
+  },
+  {
+    "Pokemon": "Jacques",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "175/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6317s_175.jpg"
+  },
+  {
+    "Pokemon": "Juiz",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "176/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1405s_176.jpg"
+  },
+  {
+    "Pokemon": "Catarina",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "177/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6348s_177.jpg"
+  },
+  {
+    "Pokemon": "Mesaledo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "178/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6352s_178.jpg"
+  },
+  {
+    "Pokemon": "Miriam",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "179/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6351s_179.jpg"
+  },
+  {
+    "Pokemon": "Noêmia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "180/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6362s_180.jpg"
+  },
+  {
+    "Pokemon": "Bola de Ninho",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "181/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4265s_181.jpg"
+  },
+  {
+    "Pokemon": "Pal Pad",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "182/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1968s_182.jpg"
+  },
+  {
+    "Pokemon": "Penélope",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "183/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6320s_183.jpg"
+  },
+  {
+    "Pokemon": "Cesta de Piquenique",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "184/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6347s_184.jpg"
+  },
+  {
+    "Pokemon": "Poké Bola",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "185/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4895s_185.jpg"
+  },
+  {
+    "Pokemon": "Pokegear 3.0",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "186/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5158s_186.jpg"
+  },
+  {
+    "Pokemon": "Pegador de Pokémon",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "187/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4897s_187.jpg"
+  },
+  {
+    "Pokemon": "Poção",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "188/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/359s_188.jpg"
+  },
+  {
+    "Pokemon": "Pesquisa de Professores: Prof. Arka",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "189/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6421s_189.jpg"
+  },
+  {
+    "Pokemon": "Professor's Research: Professor Sada",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "189/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6319_189.jpg"
+  },
+  {
+    "Pokemon": "Pesquisa de Professores: Prof. Turo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "190/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6425s_190.jpg"
+  },
+  {
+    "Pokemon": "Professor's Research: Professor Turo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "190/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6349_190.jpg"
+  },
+  {
+    "Pokemon": "Doce Raro",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "191/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/238s_191.jpg"
+  },
+  {
+    "Pokemon": "Peitoral de Pedra",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "192/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6315s_192.jpg"
+  },
+  {
+    "Pokemon": "Capacete de Pedra",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "193/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/834s_193.jpg"
+  },
+  {
+    "Pokemon": "Substituição",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "194/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/360s_194.jpg"
+  },
+  {
+    "Pokemon": "Recruta da Equipe Star",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "195/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6318s_195.jpg"
+  },
+  {
+    "Pokemon": "Ultra Bola",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "196/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/750s_196.jpg"
+  },
+  {
+    "Pokemon": "Faixa de Vitalidade",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "197/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4907s_197.jpg"
+  },
+  {
+    "Pokemon": "Jovem",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "198/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6413s_198.jpg"
+  },
+  {
+    "Pokemon": "Tarountula",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "199/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6322s_199.jpg"
+  },
+  {
+    "Pokemon": "Dolliv",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "200/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6292s_200.jpg"
+  },
+  {
+    "Pokemon": "Toedscool",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "201/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6324s_201.jpg"
+  },
+  {
+    "Pokemon": "Scovillain",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "202/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6327s_202.jpg"
+  },
+  {
+    "Pokemon": "Armarouge",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "203/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6295s_203.jpg"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "204/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/221s_204.jpg"
+  },
+  {
+    "Pokemon": "Clauncher",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "205/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1648s_205.jpg"
+  },
+  {
+    "Pokemon": "Wiglett",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "206/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6296s_206.jpg"
+  },
+  {
+    "Pokemon": "Dondozo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "207/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6298s_207.jpg"
+  },
+  {
+    "Pokemon": "Pachirisu",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "208/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/10s_208.jpg"
+  },
+  {
+    "Pokemon": "Pawmot",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "209/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6333s_209.jpg"
+  },
+  {
+    "Pokemon": "Drowzee",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "210/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/204s_210.jpg"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "211/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/74s_211.jpg"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "212/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/75s_212.jpg"
+  },
+  {
+    "Pokemon": "Fidough",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "213/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6302s_213.jpg"
+  },
+  {
+    "Pokemon": "Greavard",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "214/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6335s_214.jpg"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "215/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/91s_215.jpg"
+  },
+  {
+    "Pokemon": "Sandile",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "216/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/247s_216.jpg"
+  },
+  {
+    "Pokemon": "Klawf",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "217/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6306s_217.jpg"
+  },
+  {
+    "Pokemon": "Mabosstiff",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "218/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6339_218.jpg"
+  },
+  {
+    "Pokemon": "Bombirdier",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "219/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6340_219.jpg"
+  },
+  {
+    "Pokemon": "Kingambit",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "220/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6310s_220.jpg"
+  },
+  {
+    "Pokemon": "Starly",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "221/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/400s_221.jpg"
+  },
+  {
+    "Pokemon": "Skwovet",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "222/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/5007s_222.jpg"
+  },
+  {
+    "Pokemon": "Spidops ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "223/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6323s_223.jpg"
+  },
+  {
+    "Pokemon": "Arcanine ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "224/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/471s_224.jpg"
+  },
+  {
+    "Pokemon": "Gyarados ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "225/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/800s_225.jpg"
+  },
+  {
+    "Pokemon": "Magnezone ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "226/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6330s_226.jpg"
+  },
+  {
+    "Pokemon": "Miraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "227/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6334s_227.jpg"
+  },
+  {
+    "Pokemon": "Gardevoir ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "228/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1640s_228.jpg"
+  },
+  {
+    "Pokemon": "Banette ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "229/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/473s_229.jpg"
+  },
+  {
+    "Pokemon": "Presa Grande ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "230/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6307s_230.jpg"
+  },
+  {
+    "Pokemon": "Koraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "231/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6308s_231.jpg"
+  },
+  {
+    "Pokemon": "Toxicroak ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "232/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6309s_232.jpg"
+  },
+  {
+    "Pokemon": "Trilho Férreo ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "233/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6341s_233.jpg"
+  },
+  {
+    "Pokemon": "Oinkologne ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "234/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6314s_234.jpg"
+  },
+  {
+    "Pokemon": "Arven",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "235/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6350s_235.jpg"
+  },
+  {
+    "Pokemon": "Jacques",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "236/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6317s_236.jpg"
+  },
+  {
+    "Pokemon": "Catarina",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "237/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6348s_237.jpg"
+  },
+  {
+    "Pokemon": "Miriam",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "238/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6351s_238.jpg"
+  },
+  {
+    "Pokemon": "Penélope",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "239/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6320s_239.jpg"
+  },
+  {
+    "Pokemon": "Pesquisa de Professores: Prof. Arka",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "240/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6421s_240.jpg"
+  },
+  {
+    "Pokemon": "Pesquisa de Professores: Prof. Turo",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "241/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6425s_241.jpg"
+  },
+  {
+    "Pokemon": "Recruta da Equipe Star",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "242/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6318s_242.jpg"
+  },
+  {
+    "Pokemon": "Spidops ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "243/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6323s_243.jpg"
+  },
+  {
+    "Pokemon": "Miraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "244/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6334s_244.jpg"
+  },
+  {
+    "Pokemon": "Gardevoir ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "245/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/1640s_245.jpg"
+  },
+  {
+    "Pokemon": "Presa Grande ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "246/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6307s_246.jpg"
+  },
+  {
+    "Pokemon": "Koraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "247/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6308s_247.jpg"
+  },
+  {
+    "Pokemon": "Trilho Férreo ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "248/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6341s_248.jpg"
+  },
+  {
+    "Pokemon": "Arven",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "249/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6350s_249.jpg"
+  },
+  {
+    "Pokemon": "Jacques",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "250/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6317s_250.jpg"
+  },
+  {
+    "Pokemon": "Miriam",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "251/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6351s_251.jpg"
+  },
+  {
+    "Pokemon": "Penélope",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "252/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6320s_252.jpg"
+  },
+  {
+    "Pokemon": "Miraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "253/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6334s_253.jpg"
+  },
+  {
+    "Pokemon": "Koraidon ex",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "254/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/6308s_254.jpg"
+  },
+  {
+    "Pokemon": "Bola de Ninho",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "255/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/4265s_255.jpg"
+  },
+  {
+    "Pokemon": "Doce Raro",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "256/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/238s_256.jpg"
+  },
+  {
+    "Pokemon": "Energia de Raio",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "257/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/560s_257.jpg"
+  },
+  {
+    "Pokemon": "Energia de Luta",
+    "Coleção": "Escarlate e Violeta",
+    "Número": "258/198",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/343/557s_258.jpg"
+  }
+]

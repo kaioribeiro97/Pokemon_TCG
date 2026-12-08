@@ -1,0 +1,596 @@
+[
+  {
+    "Pokemon": "Joltik",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "001/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f15035ca9-uz5h2-0ruo1-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Galvantula",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "002/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f151dcb18-1qt65-xpd7c-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Rowlet",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "003/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1538dada-x8l7m-ij6t1-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dartrix",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "004/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1553ede9-s407q-xj7fp-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Decidueye",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "005/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f156ea046-ql8vn-bgowe-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Tapu Bulu",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "006/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f158b30ec-6sb8e-fk5l4-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "007/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f15a65406-mkybu-mnez3-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "008/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f15c1337c-p6w5a-h6vja-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Mariposa Férrea",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "009/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f15df197b-4umvh-ybjta-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Horsea",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "010/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f15fb058c-i3p4k-9lk3q-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Seadra",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "011/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1616234d-t5rpk-fz2jd-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Kingdra ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "012/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f16311fdc-leysk-oh12y-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Sneasel",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "013/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f164b0b23-q9fdr-mthra-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Weavile",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "014/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f16669ec5-7wgct-q8eco-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Revavroom ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "015/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f16836b6c-beoli-6k3aj-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Drowzee",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "016/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f169d73dc-hbf65-m4gys-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Hypno",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "017/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f16b8a057-dj1ke-yxu8f-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "018/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f16d3b936-91dan-5qo2c-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dusclops",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "019/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f16ed9427-063w9-kd81r-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dusknoir",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "020/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17091ba2-dmebc-lbkx8-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cresselia",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "021/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17238339-3w6pn-iu5cx-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Sylveon",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "022/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f173dbf95-cgy4m-u853s-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Croagunk",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "023/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17591877-ikgbs-r0kfb-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Toxicroak",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "024/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1773c3dd-p50ut-z7h6t-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Ursaluna Lua Sangrenta",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "025/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17902143-mc70j-2uepw-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Asa Rasteira",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "026/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17ad9243-8m4ja-p1hxi-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Zubat",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "027/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17c8e277-tkjmy-tjlak-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Golbat",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "028/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f17e41a5e-3flav-9oukf-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Crobat",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "029/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f180052b8-5ztpo-d2a4p-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Absol",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "030/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f181a23ba-3d5jm-mxnrv-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Zorua",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "031/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1835f48b-0tw5n-vumik-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Zoroark",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "032/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f18505cc5-06lcg-3fa5c-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Inkay",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "033/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f186a4820-0lmfg-plax1-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Malamar",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "034/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f18853ac8-nc1w7-5e312-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Yveltal",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "035/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f18a00fc9-12ucy-z7l16-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Okidogi ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "036/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f18ba6927-bhw0k-qn97l-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Munkidori ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "037/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f18d6420d-ogi3e-1k2zo-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Fezandipiti ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "038/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f18f11fe1-cvf6o-ca59p-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Pecharunt ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "039/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f190b42b5-v2ped-qpg73-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Genesect",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "040/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1925aac0-zpwng-n1t79-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cufant",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "041/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1940a0ed-4e2v0-fyiva-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Copperajah",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "042/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f195bb4fd-pkgan-hzg20-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "043/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1976ec65-dmb1f-fgnzs-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Axew",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "044/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f199182c9-0lktn-gq95n-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Fraxure",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "045/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f19ab608f-l7fho-fl9sg-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Haxorus",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "046/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f19c67d21-gjz3d-jwifb-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Kyurem",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "047/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f19e1c435-raz5p-hukoj-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Meowth",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "048/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f19fbe1de-4dk01-ahn67-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Persian",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "049/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1a17213b-nbm2s-v317e-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "050/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1a31ae24-7bzxo-4u67g-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Furfrou",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "051/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1a4b87b3-rx59e-v2oal-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Stufful",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "052/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1a65e8df-9g3yv-cl68t-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Bewear",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "053/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1a805760-4nbo2-w3dcg-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Academia à Noite",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "054/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/6ab2fcdff3ab8-cxwr0-mcyio-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Moti Vinculante",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "055/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1ab5fc25-od5mi-5e3so-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cassiopeia",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "056/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1ad04b03-npj95-bmknw-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Tenacidade do Colress",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "057/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/68421920bf42b-c4ge5-iqw4t-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Laser Perigoso",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "058/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1b04ccc7-3si9p-j1seo-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dom Secreto da Janine",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "059/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/692f8343024de-n48hr-euo9j-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Zona de Neutralização",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "060/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/6876c6592ec7f-3z0av-3szdw-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Maca Noturna",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "061/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1b545f1a-3o0z1-hei5n-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Poké Vital A",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "062/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1b6ed12c-hl6ea-3fv7h-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Ampulheta Poderosa",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "063/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1b89298c-hmqtw-cazb1-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Tramoias do Xerosic",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "064/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1ba43e91-u7ajd-7yb9d-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Tapu Bulu",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "065/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1bc16a27-luqxw-x495a-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "066/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1bdb6fe1-89qv2-jd3pz-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Horsea",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "067/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1bf69e70-is9va-l0cdb-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "068/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1c11e69d-47nzt-93pgy-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dusclops",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "069/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1c2ca620-h4bqe-bexw5-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dusknoir",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "070/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1c484a7f-dupro-89yuo-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cresselia",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "071/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1c62e736-nc732-pgxvy-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Munkidori",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "072/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1c8084cb-39ju0-t0s3n-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Fezandipiti",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "073/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1c9a809b-l8yak-la4yv-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Okidogi",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "074/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1cb7deec-63vtm-vmyxc-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Zorua",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "075/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1cd1fdaf-7lwjv-w3aco-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cufant",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "076/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1cec383d-qwg7o-iud8a-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Fraxure",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "077/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1d06deb5-dxo5t-x2rpt-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Persian",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "078/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1d21f2e1-jfydi-r1vqy-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Bewear",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "079/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1d3bbdeb-a5r4j-k1m6a-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Kingdra ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "080/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1d561fc2-aoh24-hc9kr-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Revavroom ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "081/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1d716a6c-va5mi-ty87q-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Okidogi ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "082/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1d8bbb87-j3ctk-7n32d-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Munkidori ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "083/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1da667d6-s1d97-1o52u-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Fezandipiti ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "084/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1dc20d2f-4wc3z-a7cxg-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Pecharunt ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "085/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1ddc18b2-sv3u2-wrmvt-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cassiopeia",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "086/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1df6a204-aiqnm-q4sku-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Tenacidade do Colress",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "087/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/68421922cbb8a-78034-1b59i-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Dom Secreto da Janine",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "088/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/692f8344b9477-j189u-a2cw3-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Tramoias do Xerosic",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "089/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1e46de56-4p1qt-96weg-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Okidogi ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "090/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1e6232a6-abfv4-4uqjf-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Munkidori ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "091/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1e7c2113-gh5wv-k3eg7-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Fezandipiti ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "092/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1e9840b8-w7ytu-eu8wv-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Pecharunt ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "093/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1eb31551-v84jw-txbyf-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Cassiopeia",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "094/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1ece8a81-sgxky-bmso7-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Pecharunt ex",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "095/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1ee8a186-5bzhj-lua9x-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Recipiente Terrestre",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "096/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1f0a4351-uahd1-2h5u9-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Ampulheta Poderosa",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "097/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1f2a081d-0ow3h-oaj6w-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "098/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1f49bb04-0e1vo-s28mo-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Fábulas Nebulosas",
+    "Número": "099/064",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/557/66a3f1f698482-tuavx-9lwno-162bd060035e7a4f5821bdd6bfb03c33.jpg"
+  }
+]

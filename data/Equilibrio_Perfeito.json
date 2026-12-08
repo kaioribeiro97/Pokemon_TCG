@@ -1,0 +1,746 @@
+[
+  {
+    "Pokemon": "Spinarak",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "001/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43471571d8-4k23d-nx09e-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Ariados",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "002/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43472e2af6-euamq-69s1h-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Shaymin",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "003/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434749b954-tu51z-wi4qv-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Snivy",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "004/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434764b136-d1goi-iqp6m-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Servine",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "005/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43478397c1-5qo74-oxfhs-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Serperior",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "006/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43479cc818-1kdx6-9dw62-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Scatterbug",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "007/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4347bc09cd-jsqgw-koa6g-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Spewpa",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "008/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4347dd016e-9mehu-4lrx8-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Vivillon",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "009/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4347fcca7a-lr4pj-jm71h-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Rowlet",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "010/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43481624c9-aoz1g-lhwsp-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Dartrix",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "011/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43483c4a48-k25xq-tf20i-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Decidueye ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "012/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43485cf404-cdgr9-g28nj-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Fletchinder",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "013/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43487c31e2-392y7-5f9d6-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Talonflame",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "014/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43489cfd5c-smegt-jnz0u-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Salandit",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "015/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4348bd0e6d-37lx2-on9g5-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Salazzle ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "016/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4348dc6b65-yl4kr-ymp6j-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Turtonator",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "017/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4348fcd6c6-hbj0c-blq1x-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Seel",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "018/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434922cac9-e07ob-7d106-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Dewgong",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "019/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4349799379-us1o8-b4fda-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Staryu",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "020/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434991b6ba-a9c73-cy5dj-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Starmie ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "021/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4349a9f8fa-adumj-cezu6-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Lapras ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "022/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4349c4c63f-2yp3z-ehp87-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Amaura",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "023/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4349de2482-wj1th-wrl8x-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Aurorus",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "024/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4349f9b8b7-2p50s-5276s-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Volcanion",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "025/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434a13410a-82uqw-kjvme-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Shinx",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "026/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434a2ce2d2-jpruo-n8szv-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Luxio",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "027/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434a46fc13-ctsb5-0riqe-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Luxray",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "028/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434a674a91-yz8m1-5ebp9-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Dedenne",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "029/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434a80ec75-kujr4-sxvkt-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Clefairy",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "030/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434a9869f5-aj7kc-23pbj-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Clefable ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "031/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ab280ee-acmt7-8erzu-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "032/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434acb515c-4a1b9-2sv3z-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Espurr",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "033/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ae3dc10-15hnl-opks4-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Meowstic",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "034/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434afd36ad-j078o-ovuxb-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Spritzee",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "035/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434b166488-oq8f6-2zpq5-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Aromatisse",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "036/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434b2dc4e6-yxdm3-5pq9k-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Nosepass",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "037/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434b49dd51-wk7f4-qv6jl-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Probopass",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "038/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434b632c9a-j96su-4k6b2-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Hippopotas",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "039/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434b7c8a14-t7z02-87gqi-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Hippowdon",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "040/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434b9c72b5-fgwe7-9o5d0-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Landorus",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "041/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434bb6ad6c-7sjbf-yul28-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Binacle",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "042/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434bd2c53f-2jmlp-udxfe-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Barbaracle",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "043/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434bece8ad-7gz8p-4bemj-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Tyrunt",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "044/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434c0569af-6okj4-4g8zw-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Tyrantrum",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "045/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434c1ecebc-d3y64-0c56b-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Hawlucha",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "046/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434c397c57-bczr8-el7xp-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Zygarde ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "047/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434c548bd1-2vbdi-w0xhq-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Gastly",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "048/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434c6e697a-67mhs-3kyea-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Haunter",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "049/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434c8802de-c9q2n-1sq5k-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Gengar",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "050/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ca2b860-cozfq-lrevu-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Skorupi",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "051/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434cbbdb4a-kdfqt-v9kj7-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Drapion",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "052/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434cd5a0b7-70b2s-poaid-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Yveltal ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "053/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434cf506ac-dzwyk-mplc6-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Chien-Pao",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "054/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434d0e2c2a-cty8f-1mo6k-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Skarmory ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "055/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434d2a259e-oxekr-9zibf-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Honedge",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "056/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434d4922ec-91mdk-z3pwc-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Doublade",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "057/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434d644c2f-m6dap-23mjc-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Aegislash",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "058/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434d7f0efe-f78ze-sb2tk-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Klefki",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "059/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434d988f06-rfgqi-dwt4j-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Rattata",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "060/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434db30a60-et1ik-r3jda-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Raticate",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "061/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434dcc891f-k4to0-znstf-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Meowth ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "062/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434de7a959-3i27l-7tmhy-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Snorlax",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "063/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434e02aca1-koex0-48gmy-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Bunnelby",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "064/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434e1c2da3-2hmlw-fdu5j-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Diggersby",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "065/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434e36f39f-pvdhb-fcw95-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Fletchling",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "066/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434e507134-3rgzn-xn5yf-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Furfrou",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "067/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434e6ad7f4-vc1xi-xbgua-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Fóssil de Mandíbula Arcaico",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "068/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434e849d6b-m13r7-jvq5c-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Fóssil de Vela Arcaico",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "069/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ea55e20-8mzkc-7kot9-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Núcleo de Memória",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "070/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ebeea47-s1t0v-jpuy4-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Martelo Esmagador",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "071/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434eda5c33-5rup1-5mi9d-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Busca de Energia",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "072/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ef4d51b-qtih5-2y0m5-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mata-Energia",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "073/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434f0e336b-80k1u-toixe-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Pá de Cavar",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "074/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434f275a33-mwyz3-1ag9d-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Jaci",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "075/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434f40d2ad-saqty-z2gy1-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Juiz",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "076/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434f5a854f-4n6ix-0ya38-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Cidade de Lumiose",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "077/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434f7adf93-6rb4v-fnx73-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Crepe de Lumiose",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "078/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434f93031a-0w3p4-wu05q-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Naveen",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "079/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434fac51ab-zkpwg-bk0eu-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Poké Bola",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "080/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434fc56c75-n8ukx-3jxei-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Poké Tablet",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "081/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434fde9e6d-euxzp-z5xov-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Pegador de Pokémon",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "082/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c434ff93982-vyo83-gvdfy-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Poção",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "083/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4350121c4b-7gl54-9o83t-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Encorajamento da Rose",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "084/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43502a63e8-caw45-v13xs-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Tarragon",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "085/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43504424c5-vuznq-f4asp-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Energia G Crescente",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "086/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c435060bcf9-wdm9k-lmy19-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Energia L Rochosa",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "087/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43507a0f82-h2e6p-tw2p8-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Energia P Telepática",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "088/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43509514f6-q7tkh-ch678-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Spewpa",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "089/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4350ac9e35-h1z94-rl9y7-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Rowlet",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "090/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4350c4c57b-yme3n-xe7c5-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Talonflame",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "091/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4350dd08e7-avosm-4f3yc-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Aurorus",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "092/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4350fc4fd5-4hevp-x5p27-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Dedenne",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "093/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43511c4124-ldhna-bmfql-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Clefairy",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "094/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43513c441f-szqi1-l1hax-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Espurr",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "095/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43515cc67f-pxtvr-vtsmc-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Probopass",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "096/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4351f7bdc9-xhys3-4qrh7-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Drapion",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "097/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4352110cd5-g2350-eqmcu-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Doublade",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "098/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43522c3b49-1pg9h-vo7zh-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Raticate",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "099/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c435252f3d1-0tv27-jlang-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Decidueye ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "100/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43526c6723-91xge-8xp1u-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Salazzle ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "101/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43528cdcf7-ohlp2-jx596-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Starmie ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "102/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4352accf37-qzp3r-bf8d5-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Clefable ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "103/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43533a3217-9hx68-cqkyo-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Zygarde ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "104/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4353531777-s4jc6-obnf0-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Yveltal ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "105/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43536ac66e-rzte2-yv98w-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Skarmory ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "106/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c435385615f-1f628-dvikb-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Meowth ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "107/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4353a6ac45-3gn9w-s26pb-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Reciclador de Energia",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "108/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4353c0ec0b-9bz8k-yvsx9-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Floresta da Vitalidade",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "109/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4353d98de2-9b47v-itbn2-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Jaci",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "110/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4353f1d28d-t1u03-6jtln-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Cidade de Lumiose",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "111/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43540b8d4b-ig46m-wu69l-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Naveen",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "112/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4354262227-li9fk-d0juc-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Poké Tablet",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "113/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c435440ae02-ja8ux-ap8zg-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Encorajamento da Rose",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "114/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43545ab436-2g036-j724e-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Cinza Sagrada",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "115/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4354760649-d1yac-ovcfx-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Tarragon",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "116/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43548d7755-3zuwh-23eg4-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Fragmento Encantado",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "117/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4354a64e75-mjtp0-pix2b-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Starmie ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "118/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4354c09c0e-cz5mn-yavpg-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Clefable ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "119/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4354d8fe28-q5mcy-1bs8m-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Zygarde ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "120/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c4354f6180d-vpo9r-7wnkh-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Meowth ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "121/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c435510e3d0-ml7sj-p9wh8-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Jaci",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "122/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43552ba00f-e8y9x-n7s05-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Encorajamento da Rose",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "123/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c435577e7a0-zbtf5-tuxir-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  },
+  {
+    "Pokemon": "Mega Zygarde ex",
+    "Coleção": "Equilíbrio Perfeito",
+    "Número": "124/088",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/769/69c43559a6442-75fdx-n4aku-5afbc0f581c976245bf93e034f7d3afe.jpg"
+  }
+]

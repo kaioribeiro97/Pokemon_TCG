@@ -1,0 +1,1052 @@
+[
+  {
+    "Pokemon": "Venusaur ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "001/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30aa960bfc-xv4fh-gdy9u-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Ledyba",
+    "Coleção": "Coroa Estelar",
+    "Número": "002/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30aab47979-xz5gl-3ytd1-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Ledian",
+    "Coleção": "Coroa Estelar",
+    "Número": "003/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30aad20a88-l9sn2-jp95s-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Celebi",
+    "Coleção": "Coroa Estelar",
+    "Número": "004/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30aaf0faca-epvgt-tsq1o-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lileep",
+    "Coleção": "Coroa Estelar",
+    "Número": "005/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ab0d66b9-yfckm-pk93i-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Cradily",
+    "Coleção": "Coroa Estelar",
+    "Número": "006/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ab2a94a4-3qton-1d4o7-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Carnivine",
+    "Coleção": "Coroa Estelar",
+    "Número": "007/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ab47b2b8-ityf0-vux8o-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rotom Corte",
+    "Coleção": "Coroa Estelar",
+    "Número": "008/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ab679066-njd43-pk58u-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Grubbin",
+    "Coleção": "Coroa Estelar",
+    "Número": "009/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ab85400d-dxkon-imdkt-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Gossifleur",
+    "Coleção": "Coroa Estelar",
+    "Número": "010/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30aba5efd3-ugfx6-izf7j-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Eldegoss",
+    "Coleção": "Coroa Estelar",
+    "Número": "011/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30abc4cbd7-vgcsh-dpr3y-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Applin",
+    "Coleção": "Coroa Estelar",
+    "Número": "012/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30abe3c7d8-52zy0-mgx3b-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Dipplin",
+    "Coleção": "Coroa Estelar",
+    "Número": "013/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ac02441c-8cwhd-2zsv8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Hydrapple ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "014/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ac1eef4c-jnsxv-d6ynb-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Nymble",
+    "Coleção": "Coroa Estelar",
+    "Número": "015/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ac3c31bd-b59ta-wt37a-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lokix",
+    "Coleção": "Coroa Estelar",
+    "Número": "016/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ac58e860-ngmdw-lvrks-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Toedscool",
+    "Coleção": "Coroa Estelar",
+    "Número": "017/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ac788a6d-gunor-xst3w-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Toedscruel",
+    "Coleção": "Coroa Estelar",
+    "Número": "018/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ac98d888-wfo24-5irpo-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Ponyta",
+    "Coleção": "Coroa Estelar",
+    "Número": "019/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30acb87eb6-0lher-nzp6f-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rapidash",
+    "Coleção": "Coroa Estelar",
+    "Número": "020/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30acd89c86-4rpoe-rhpi8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Pansear",
+    "Coleção": "Coroa Estelar",
+    "Número": "021/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30acf8a221-ufwoe-40tiy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Reshiram",
+    "Coleção": "Coroa Estelar",
+    "Número": "022/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ad186ba8-3m4pd-5v0d9-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Salandit",
+    "Coleção": "Coroa Estelar",
+    "Número": "023/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ad387a66-p9f8r-vhx0q-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Salazzle",
+    "Coleção": "Coroa Estelar",
+    "Número": "024/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ae92ac90-o8q36-sr6hd-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Turtonator",
+    "Coleção": "Coroa Estelar",
+    "Número": "025/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30aff539f9-nkz4f-oph23-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Scorbunny",
+    "Coleção": "Coroa Estelar",
+    "Número": "026/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b01188af-ay9pt-9unzj-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Raboot",
+    "Coleção": "Coroa Estelar",
+    "Número": "027/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b02ca1a1-ewtov-wsr0o-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Cinderace ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "028/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b046f9dd-0wmr7-b7pfh-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Charcadet",
+    "Coleção": "Coroa Estelar",
+    "Número": "029/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b06149e0-s21q5-6mgds-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Blastoise ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "030/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b07bd227-x5vgq-uljvg-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lapras",
+    "Coleção": "Coroa Estelar",
+    "Número": "031/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b095c749-co4hg-wprg6-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lapras ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "032/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b0b02863-potr0-k3wjv-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Marill",
+    "Coleção": "Coroa Estelar",
+    "Número": "033/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b0cbe65d-l5gxe-a6tng-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Azumarill",
+    "Coleção": "Coroa Estelar",
+    "Número": "034/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b0e75d7f-d23sr-13dzh-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Finneon",
+    "Coleção": "Coroa Estelar",
+    "Número": "035/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b1019a99-4uzhr-gn6d1-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lumineon",
+    "Coleção": "Coroa Estelar",
+    "Número": "036/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b11ce5ff-d9kat-ow84u-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Tirtouga",
+    "Coleção": "Coroa Estelar",
+    "Número": "037/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b13769fe-lih13-8l96y-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Carracosta",
+    "Coleção": "Coroa Estelar",
+    "Número": "038/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b151ed7a-dm93s-2rnc3-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Froakie",
+    "Coleção": "Coroa Estelar",
+    "Número": "039/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b16b8812-6lqhu-thpik-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Frogadier",
+    "Coleção": "Coroa Estelar",
+    "Número": "040/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b187772e-953f8-kcptw-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Greninja ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "041/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b1a24a90-m19xn-80nba-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Crabominable",
+    "Coleção": "Coroa Estelar",
+    "Número": "042/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b1bc8c57-nylrw-5f7oy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Chewtle",
+    "Coleção": "Coroa Estelar",
+    "Número": "043/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b1d74086-h9i3u-nzla6-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Drednaw",
+    "Coleção": "Coroa Estelar",
+    "Número": "044/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b1f38ac9-simfk-sjgf0-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Veluza",
+    "Coleção": "Coroa Estelar",
+    "Número": "045/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b20d3389-tqw6a-viwh7-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Electabuzz",
+    "Coleção": "Coroa Estelar",
+    "Número": "046/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b2299deb-qes8z-gun2q-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Electivire",
+    "Coleção": "Coroa Estelar",
+    "Número": "047/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b243ac9f-lbspo-so21i-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Chinchou",
+    "Coleção": "Coroa Estelar",
+    "Número": "048/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b25d6917-4kp5y-l0by4-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lanturn",
+    "Coleção": "Coroa Estelar",
+    "Número": "049/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b2790436-kudri-1exdy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Joltik",
+    "Coleção": "Coroa Estelar",
+    "Número": "050/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b293c7a6-j1s02-bygpf-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Galvantula ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "051/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b2b02586-do4tj-zjqed-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Charjabug",
+    "Coleção": "Coroa Estelar",
+    "Número": "052/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b2caf578-xyscf-ihovt-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Vikavolt",
+    "Coleção": "Coroa Estelar",
+    "Número": "053/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b2e7b364-acf39-4q7m5-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Togedemaru",
+    "Coleção": "Coroa Estelar",
+    "Número": "054/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b306a4fc-cr1t0-o2qhr-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Zeraora",
+    "Coleção": "Coroa Estelar",
+    "Número": "055/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b320cb8a-7pfti-e8u7i-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Pawmi",
+    "Coleção": "Coroa Estelar",
+    "Número": "056/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b33a48bb-nw24h-roshe-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Coroa Estelar",
+    "Número": "057/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b354bde1-t05qp-uspzc-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Slowking",
+    "Coleção": "Coroa Estelar",
+    "Número": "058/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b36f093f-d16z9-fbku8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Mewtwo",
+    "Coleção": "Coroa Estelar",
+    "Número": "059/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b38b6820-lf83n-lp9kh-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Drifloon",
+    "Coleção": "Coroa Estelar",
+    "Número": "060/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b3a68ca1-cyi97-lfjph-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Drifblim",
+    "Coleção": "Coroa Estelar",
+    "Número": "061/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b3c0fb63-r2hcy-o16jy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Yamask",
+    "Coleção": "Coroa Estelar",
+    "Número": "062/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b3dc1a6d-n1dlo-ldv0k-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Comfey",
+    "Coleção": "Coroa Estelar",
+    "Número": "063/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b3f6c08c-imfsd-nzeao-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Milcery",
+    "Coleção": "Coroa Estelar",
+    "Número": "064/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b41600dd-gqwik-91ecs-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Alcremie",
+    "Coleção": "Coroa Estelar",
+    "Número": "065/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b431e4d7-rv4a1-gjx9v-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fidough",
+    "Coleção": "Coroa Estelar",
+    "Número": "066/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b44c6785-k50tv-7ew0u-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Dachsbun ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "067/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b46699f6-x8co6-brjgd-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Flittle",
+    "Coleção": "Coroa Estelar",
+    "Número": "068/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b48132a9-h1nwy-bs24j-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Espathra",
+    "Coleção": "Coroa Estelar",
+    "Número": "069/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b49be1fd-72y01-504c3-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Greavard",
+    "Coleção": "Coroa Estelar",
+    "Número": "070/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b4b5c9ff-3i2bj-7ufwd-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rocha Férrea",
+    "Coleção": "Coroa Estelar",
+    "Número": "071/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b4d06f95-a94gz-3tu1i-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Cubone",
+    "Coleção": "Coroa Estelar",
+    "Número": "072/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b4e992f2-qwu4h-huwt8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Marowak",
+    "Coleção": "Coroa Estelar",
+    "Número": "073/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5062b3e-wf9o3-5mjw1-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rhyhorn",
+    "Coleção": "Coroa Estelar",
+    "Número": "074/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b521d5ea-mxo52-d1lyw-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rhydon",
+    "Coleção": "Coroa Estelar",
+    "Número": "075/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b53cdbd4-j0fnm-iovu3-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rhyperior",
+    "Coleção": "Coroa Estelar",
+    "Número": "076/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5572430-a3q6x-3j4y6-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Coroa Estelar",
+    "Número": "077/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5711784-3xlri-rincd-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Coroa Estelar",
+    "Número": "078/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b58c15e9-f6lcw-nai65-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Medicham",
+    "Coleção": "Coroa Estelar",
+    "Número": "079/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5a62d91-uwdiy-0rvxq-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Medicham ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "080/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5c03953-u8fds-wys0n-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Coroa Estelar",
+    "Número": "081/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5dc8c79-iz36l-ze245-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lucario ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "082/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b5f689dd-dj3iv-lpejn-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Mienfoo",
+    "Coleção": "Coroa Estelar",
+    "Número": "083/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b611541a-edplx-v4w2z-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Mienshao",
+    "Coleção": "Coroa Estelar",
+    "Número": "084/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b62f341d-yudos-bosx5-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Pancham",
+    "Coleção": "Coroa Estelar",
+    "Número": "085/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b64a88af-s3elf-kehs1-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Diancie",
+    "Coleção": "Coroa Estelar",
+    "Número": "086/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b6645687-7bma5-i41w3-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Crabrawler",
+    "Coleção": "Coroa Estelar",
+    "Número": "087/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b67e08f7-7bayq-hci0l-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Falinks",
+    "Coleção": "Coroa Estelar",
+    "Número": "088/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b69a49ec-ibj91-bigwy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Garganacl ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "089/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b6b4b6e0-o9jzy-ldcpt-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Koraidon",
+    "Coleção": "Coroa Estelar",
+    "Número": "090/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b6ce58a9-7ng0v-0fslu-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Gulpin",
+    "Coleção": "Coroa Estelar",
+    "Número": "091/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b6eaa968-3ek6g-3esm2-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Swalot",
+    "Coleção": "Coroa Estelar",
+    "Número": "092/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b70545f7-hsbj9-kls18-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Pangoro",
+    "Coleção": "Coroa Estelar",
+    "Número": "093/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b7223ac1-cpvae-ou982-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Impidimp",
+    "Coleção": "Coroa Estelar",
+    "Número": "094/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b73d40ef-2wp90-dt2i9-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Morgrem",
+    "Coleção": "Coroa Estelar",
+    "Número": "095/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b757a402-8e2gi-i2xem-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Grimmsnarl",
+    "Coleção": "Coroa Estelar",
+    "Número": "096/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b772124c-l7rhy-rpi72-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Bombirdier",
+    "Coleção": "Coroa Estelar",
+    "Número": "097/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b78ca269-14h9l-sw60q-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Jirachi",
+    "Coleção": "Coroa Estelar",
+    "Número": "098/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b7a704ee-orpy0-or1qf-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Klink",
+    "Coleção": "Coroa Estelar",
+    "Número": "099/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b7c12f1c-bf0xl-pkn6c-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Klang",
+    "Coleção": "Coroa Estelar",
+    "Número": "100/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b7dbba08-j6blr-bc5ku-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Klinklang",
+    "Coleção": "Coroa Estelar",
+    "Número": "101/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b7f63460-bo96j-q9o4e-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Meltan",
+    "Coleção": "Coroa Estelar",
+    "Número": "102/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b8101ddc-wnyzj-ixc8j-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Meltan",
+    "Coleção": "Coroa Estelar",
+    "Número": "103/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b82bb15f-gzpha-ge0jc-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Melmetal",
+    "Coleção": "Coroa Estelar",
+    "Número": "104/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b847d799-nk8lm-qd06j-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Melmetal ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "105/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b862e387-qtk28-po4rm-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Duraludon",
+    "Coleção": "Coroa Estelar",
+    "Número": "106/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b87da1f6-odpw8-gm9yf-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Archaludon",
+    "Coleção": "Coroa Estelar",
+    "Número": "107/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b898131f-67cpt-g17k3-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Varoom",
+    "Coleção": "Coroa Estelar",
+    "Número": "108/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b8b36262-j05xh-9u1xn-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Revavroom",
+    "Coleção": "Coroa Estelar",
+    "Número": "109/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b8cd94b8-k9hlp-417tu-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Orthworm ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "110/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b8e95f5b-lkq1p-m0rn3-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Raio Fúria",
+    "Coleção": "Coroa Estelar",
+    "Número": "111/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9046c0f-lqegd-c90b8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Coroa Estelar",
+    "Número": "112/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b91e6546-anzuh-mjqps-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Coroa Estelar",
+    "Número": "113/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b938c0d8-tkvdc-n9lbo-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Hoothoot",
+    "Coleção": "Coroa Estelar",
+    "Número": "114/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9549d00-azfu7-go6tx-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Noctowl",
+    "Coleção": "Coroa Estelar",
+    "Número": "115/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9702bed-rnukc-kr5gx-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Glameow",
+    "Coleção": "Coroa Estelar",
+    "Número": "116/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b98bcf44-64hlz-vw0ca-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Purugly",
+    "Coleção": "Coroa Estelar",
+    "Número": "117/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9a68816-tg0ji-haije-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Rotom Ventilador",
+    "Coleção": "Coroa Estelar",
+    "Número": "118/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9c32b88-h5n79-a6jy9-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Bouffalant",
+    "Coleção": "Coroa Estelar",
+    "Número": "119/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9df1e4f-9eyx6-scaqb-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Tornadus",
+    "Coleção": "Coroa Estelar",
+    "Número": "120/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30b9fa58aa-hekw5-5zgsn-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fletchling",
+    "Coleção": "Coroa Estelar",
+    "Número": "121/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ba150dad-9enzh-epn2a-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fletchinder",
+    "Coleção": "Coroa Estelar",
+    "Número": "122/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ba3870b7-x1lag-7m56a-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Talonflame",
+    "Coleção": "Coroa Estelar",
+    "Número": "123/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ba588382-uhkpq-r3xei-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Wooloo",
+    "Coleção": "Coroa Estelar",
+    "Número": "124/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ba72d57c-n7al5-m92pe-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Dubwool",
+    "Coleção": "Coroa Estelar",
+    "Número": "125/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30ba8dbab4-32zfl-cer4m-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lechonk",
+    "Coleção": "Coroa Estelar",
+    "Número": "126/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bab892ed-dpie6-a6t1b-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Cyclizar",
+    "Coleção": "Coroa Estelar",
+    "Número": "127/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bad87db1-sn90i-bvf23-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Terapagos ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "128/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30baf8e0a0-rjaif-ru24n-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fóssil Casca Arcaico",
+    "Coleção": "Coroa Estelar",
+    "Número": "129/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bb188c4d-yxebt-3jvkp-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fóssil Raiz Arcaico",
+    "Coleção": "Coroa Estelar",
+    "Número": "130/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bc1c6c9b-uirk6-goh74-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Abismo da Área Zero",
+    "Coleção": "Coroa Estelar",
+    "Número": "131/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bc374093-hl3ax-le763-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Urzy",
+    "Coleção": "Coroa Estelar",
+    "Número": "132/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bc5226b2-3h7rb-hmnfx-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Plínio",
+    "Coleção": "Coroa Estelar",
+    "Número": "133/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bc6d12db-o2c0k-g78rk-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Bomba Deluxe",
+    "Coleção": "Coroa Estelar",
+    "Número": "134/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bc884e08-e6a7y-j2p15-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Trompete de Vidro",
+    "Coleção": "Coroa Estelar",
+    "Número": "135/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bca4bd56-ip8q3-hjzcy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Árvore Grandiosa",
+    "Coleção": "Coroa Estelar",
+    "Número": "136/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bcc1e549-zw1ge-9ojhx-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Gema da Gravidade",
+    "Coleção": "Coroa Estelar",
+    "Número": "137/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bcdc477b-zsv14-hksaj-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Álgaro",
+    "Coleção": "Coroa Estelar",
+    "Número": "138/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bcf77f7f-nc1r4-8wikx-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Tarsila",
+    "Coleção": "Coroa Estelar",
+    "Número": "139/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bd11b887-i1n6o-0vn58-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fruta Cau",
+    "Coleção": "Coroa Estelar",
+    "Número": "140/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bd2aed7f-29x56-4w8bo-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Fruta Paiapa",
+    "Coleção": "Coroa Estelar",
+    "Número": "141/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bd4953db-h3iut-qd1pv-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Cristal Cintilante",
+    "Coleção": "Coroa Estelar",
+    "Número": "142/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bd65a416-n81oy-57yku-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Bulbasaur",
+    "Coleção": "Coroa Estelar",
+    "Número": "143/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bd80dc28-lerfc-r5bfh-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Ledian",
+    "Coleção": "Coroa Estelar",
+    "Número": "144/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bd9a7f5f-qrnc0-wimfk-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lileep",
+    "Coleção": "Coroa Estelar",
+    "Número": "145/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bdb95c23-cq2pt-r1dsz-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Turtonator",
+    "Coleção": "Coroa Estelar",
+    "Número": "146/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bdd861c1-vz9ct-jzc2x-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Raboot",
+    "Coleção": "Coroa Estelar",
+    "Número": "147/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bdf2990e-ofw6i-kaehy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Squirtle",
+    "Coleção": "Coroa Estelar",
+    "Número": "148/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30be105117-x1do6-38m2d-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Crabominable",
+    "Coleção": "Coroa Estelar",
+    "Número": "149/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30be29be6f-vhnw1-qa9dx-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Joltik",
+    "Coleção": "Coroa Estelar",
+    "Número": "150/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30be471620-j7mef-l5p6u-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Zeraora",
+    "Coleção": "Coroa Estelar",
+    "Número": "151/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30be64df61-jhifu-sbkw8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Milcery",
+    "Coleção": "Coroa Estelar",
+    "Número": "152/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30be809041-n54e2-byj4n-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Coroa Estelar",
+    "Número": "153/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30be9c9df6-gc5ba-yhlv9-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Gulpin",
+    "Coleção": "Coroa Estelar",
+    "Número": "154/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30beb6c360-bnhxw-ubi9s-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Archaludon",
+    "Coleção": "Coroa Estelar",
+    "Número": "155/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bed311ef-9eujx-wnglp-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Hydrapple ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "156/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bef0197d-d91mu-yftl4-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Cinderace ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "157/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bf0b86b6-9gbns-9vm5l-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Lapras ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "158/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bf258c47-sck3p-hz4mb-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Galvantula ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "159/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bf404ed2-krmpi-abr9v-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Dachsbun ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "160/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bf5ba17c-ux6yg-c8feq-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Medicham ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "161/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bf7608b8-tl92a-hxt1z-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Orthworm ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "162/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bf907a88-58h7i-jxbfy-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Urzy",
+    "Coleção": "Coroa Estelar",
+    "Número": "163/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bfaa5a3a-5lgv1-jtz0f-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Plínio",
+    "Coleção": "Coroa Estelar",
+    "Número": "164/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bfc46e23-37fdp-kdi75-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Álgaro",
+    "Coleção": "Coroa Estelar",
+    "Número": "165/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bfe0473e-zwd9v-on13t-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Tarsila",
+    "Coleção": "Coroa Estelar",
+    "Número": "166/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30bffb6729-vw5ig-eaz6o-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Hydrapple ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "167/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c0175c04-yrc9a-497iu-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Galvantula ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "168/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c0356cf0-hxwif-ectrp-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Dachsbun ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "169/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c053f8e8-vk2he-gvm0l-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Terapagos ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "170/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c07391c6-mo2l1-flviu-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Urzy",
+    "Coleção": "Coroa Estelar",
+    "Número": "171/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c091b3d1-6c2ox-bh02g-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Tarsila",
+    "Coleção": "Coroa Estelar",
+    "Número": "172/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c0ae1607-a9vep-soyl8-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Terapagos ex",
+    "Coleção": "Coroa Estelar",
+    "Número": "173/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c0cdc319-sk0dm-2l0vr-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Abismo da Área Zero",
+    "Coleção": "Coroa Estelar",
+    "Número": "174/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c0ed5cb0-h1bdf-cegst-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  },
+  {
+    "Pokemon": "Pingente de Bravura",
+    "Coleção": "Coroa Estelar",
+    "Número": "175/142",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/612/66e30c10ae02d-kecpq-fx6uj-38b9d094ae0f5311dd3dcfbf65069bbb.jpg"
+  }
+]

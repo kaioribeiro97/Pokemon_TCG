@@ -1,0 +1,734 @@
+[
+  {
+    "Pokemon": "Weedle",
+    "Coleção": "Caos Ascendente",
+    "Número": "001/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e050156273-qzoht-e2rcl-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Kakuna",
+    "Coleção": "Caos Ascendente",
+    "Número": "002/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0502caad5-pfgql-pygca-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Beedrill ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "003/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05044de1c-nkb8w-vj7ek-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Carnivine",
+    "Coleção": "Caos Ascendente",
+    "Número": "004/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0505c0033-wlnjx-9pyks-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Chespin",
+    "Coleção": "Caos Ascendente",
+    "Número": "005/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e050740a7c-t6cn2-ysrto-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Quilladin",
+    "Coleção": "Caos Ascendente",
+    "Número": "006/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0508b126b-ql3b5-97le2-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Chesnaught",
+    "Coleção": "Caos Ascendente",
+    "Número": "007/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e050a302cb-2u4i8-2vmn3-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Caos Ascendente",
+    "Número": "008/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e050ba46ad-qxls8-sf1qz-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "Caos Ascendente",
+    "Número": "009/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e050d238a1-6zqrx-jubh1-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Ho-Oh",
+    "Coleção": "Caos Ascendente",
+    "Número": "010/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e050eb8bb4-1uczk-vl9as-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Fennekin",
+    "Coleção": "Caos Ascendente",
+    "Número": "011/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0510367ee-jfh39-i54vl-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Braixen",
+    "Coleção": "Caos Ascendente",
+    "Número": "012/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0511cc354-72cuj-9xv84-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Delphox",
+    "Coleção": "Caos Ascendente",
+    "Número": "013/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05135d151-xvzpc-r0afn-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Litleo",
+    "Coleção": "Caos Ascendente",
+    "Número": "014/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0514d48c1-0kf4o-83i9d-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Pyroar ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "015/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e051656918-dp8a5-fibx0-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Remoraid",
+    "Coleção": "Caos Ascendente",
+    "Número": "016/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0517ca007-i8pxy-jxvqo-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Octillery",
+    "Coleção": "Caos Ascendente",
+    "Número": "017/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05194c051-wlsgr-w5c3z-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Delibird",
+    "Coleção": "Caos Ascendente",
+    "Número": "018/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e051ac05dd-nmkl4-fbvuj-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Keldeo",
+    "Coleção": "Caos Ascendente",
+    "Número": "019/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e051c43229-1jetz-0fn1k-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Froakie",
+    "Coleção": "Caos Ascendente",
+    "Número": "020/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e051dbb7d6-o0kec-btaho-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Frogadier",
+    "Coleção": "Caos Ascendente",
+    "Número": "021/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e051f3f4f6-lribq-lb0gy-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Greninja ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "022/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0520ba3a1-0o2mz-radg1-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Bergmite",
+    "Coleção": "Caos Ascendente",
+    "Número": "023/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05223cc6c-aeyi2-84drj-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Avalugg",
+    "Coleção": "Caos Ascendente",
+    "Número": "024/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0523c0161-1wolm-4tqd0-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Wimpod",
+    "Coleção": "Caos Ascendente",
+    "Número": "025/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e052541d86-rxjyh-ba73x-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Golisopod",
+    "Coleção": "Caos Ascendente",
+    "Número": "026/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0526c58ef-zifkh-90ewb-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mareep",
+    "Coleção": "Caos Ascendente",
+    "Número": "027/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e052846cb6-6wvep-1gmt3-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Flaaffy",
+    "Coleção": "Caos Ascendente",
+    "Número": "028/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0529b58ae-cjsht-fk27i-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Ampharos",
+    "Coleção": "Caos Ascendente",
+    "Número": "029/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e052b34f55-i39bg-if5wh-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Emolga",
+    "Coleção": "Caos Ascendente",
+    "Número": "030/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e052ca7f52-b7nld-6vof7-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "Caos Ascendente",
+    "Número": "031/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e052e23dec-zxdko-p9w45-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "Caos Ascendente",
+    "Número": "032/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e052f91c83-lazw0-o3qk8-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "Caos Ascendente",
+    "Número": "033/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05310fe93-1f8t3-6457d-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "Caos Ascendente",
+    "Número": "034/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05328069c-sw73l-0ujcq-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Floette ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "035/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e053400180-c87u1-f4mc9-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Espurr",
+    "Coleção": "Caos Ascendente",
+    "Número": "036/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e053570ef5-h1k70-fij9y-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Meowstic",
+    "Coleção": "Caos Ascendente",
+    "Número": "037/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0536e22ea-dv4nu-cmq0l-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Phantump",
+    "Coleção": "Caos Ascendente",
+    "Número": "038/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05385d3c7-lj403-7wlvm-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Trevenant",
+    "Coleção": "Caos Ascendente",
+    "Número": "039/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0539cffea-0g7wc-bvx80-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Pumpkaboo",
+    "Coleção": "Caos Ascendente",
+    "Número": "040/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e053b48159-7cgvl-xgao4-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Gourgeist ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "041/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e053cc99dc-6mgkc-nrg9k-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Xerneas",
+    "Coleção": "Caos Ascendente",
+    "Número": "042/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e053e45d4a-piekc-voe8l-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Sudowoodo",
+    "Coleção": "Caos Ascendente",
+    "Número": "043/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e053fb9515-0nvsx-d87yk-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Phanpy",
+    "Coleção": "Caos Ascendente",
+    "Número": "044/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05413768e-5zmxd-hf1dz-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Donphan",
+    "Coleção": "Caos Ascendente",
+    "Número": "045/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0542a99f2-zmx6j-m3t5o-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Baltoy",
+    "Coleção": "Caos Ascendente",
+    "Número": "046/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05442b2bb-xsht2-4dwox-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Claydol",
+    "Coleção": "Caos Ascendente",
+    "Número": "047/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05459b988-961vy-2804k-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Gallade ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "048/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0547803db-aj95s-w5h3p-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Zubat",
+    "Coleção": "Caos Ascendente",
+    "Número": "049/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05490062b-e1sk4-lco7i-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Golbat",
+    "Coleção": "Caos Ascendente",
+    "Número": "050/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e054a7ea7f-2h4ly-9vwq5-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Crobat",
+    "Coleção": "Caos Ascendente",
+    "Número": "051/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e054bf046f-tm3de-7cfgp-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Qwilfish",
+    "Coleção": "Caos Ascendente",
+    "Número": "052/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e054d6cc0c-1ubhl-5eak3-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Stunky",
+    "Coleção": "Caos Ascendente",
+    "Número": "053/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e054ee0e5e-4j7cf-hq4wv-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Skuntank",
+    "Coleção": "Caos Ascendente",
+    "Número": "054/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05507275d-uvroe-1pwtv-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Krookodile ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "055/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e055216bd1-9a13y-7i65f-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Trubbish",
+    "Coleção": "Caos Ascendente",
+    "Número": "056/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05538983f-ky27c-mhce3-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Garbodor",
+    "Coleção": "Caos Ascendente",
+    "Número": "057/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0555141f5-vrfh4-z1v6s-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Skrelp",
+    "Coleção": "Caos Ascendente",
+    "Número": "058/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05568607e-17qkn-bje5a-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Beldum",
+    "Coleção": "Caos Ascendente",
+    "Número": "059/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05580375c-bu638-xcmew-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Metang",
+    "Coleção": "Caos Ascendente",
+    "Número": "060/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0559740c0-ild0k-kmsqe-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Metagross",
+    "Coleção": "Caos Ascendente",
+    "Número": "061/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e055ae3cc1-qz3tr-5rox9-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Ferroseed",
+    "Coleção": "Caos Ascendente",
+    "Número": "062/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e055cc5ddf-zd8op-p86rh-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Ferrothorn",
+    "Coleção": "Caos Ascendente",
+    "Número": "063/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e055e55994-ziay9-7cuhj-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cobalion ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "064/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e055fcc0c0-u1nfi-nx1e2-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Dragalge ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "065/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05614e52f-obdi3-lzvbt-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Goomy",
+    "Coleção": "Caos Ascendente",
+    "Número": "066/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0562bd48d-5wdex-rxmwt-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Sliggoo",
+    "Coleção": "Caos Ascendente",
+    "Número": "067/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05643a2bf-j4z0v-n2f8m-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Goodra",
+    "Coleção": "Caos Ascendente",
+    "Número": "068/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0565ad95e-1l7c4-eq13w-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Caos Ascendente",
+    "Número": "069/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05672e394-28h9b-31qur-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Patrat",
+    "Coleção": "Caos Ascendente",
+    "Número": "070/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05689e48e-dyf03-laf7p-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Watchog",
+    "Coleção": "Caos Ascendente",
+    "Número": "071/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e056a20474-dzxms-dnsyp-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Minccino",
+    "Coleção": "Caos Ascendente",
+    "Número": "072/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e056b90fe4-v4lcr-pnxql-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cinccino ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "073/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e056d100a8-oxsn2-qs8j4-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Apólice de Adversidade",
+    "Coleção": "Caos Ascendente",
+    "Número": "074/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e056e7fb5f-yta1f-9fil6-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Floette Ange",
+    "Coleção": "Caos Ascendente",
+    "Número": "075/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e056ff134a-5k4ao-2waex-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Tranquilidade do AZ",
+    "Coleção": "Caos Ascendente",
+    "Número": "076/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05717f36a-mfcdv-cjw79-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Emma",
+    "Coleção": "Caos Ascendente",
+    "Número": "077/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0572f1bd6-3dvuh-ubad0-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Rede Grande de Arrasto",
+    "Coleção": "Caos Ascendente",
+    "Número": "078/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05747f0f2-oz9gf-q1jsh-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Philippe",
+    "Coleção": "Caos Ascendente",
+    "Número": "079/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0575ed659-svmxo-j5u9g-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Torre Prisma",
+    "Coleção": "Caos Ascendente",
+    "Número": "080/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0577674ba-m957u-v6lm5-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Show da Roxie",
+    "Coleção": "Caos Ascendente",
+    "Número": "081/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0578e46f0-g2ah9-n4ue8-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cartão Vermelho Especial",
+    "Coleção": "Caos Ascendente",
+    "Número": "082/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e057a60ac4-ideqk-bp9d5-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Tomo da Transformação",
+    "Coleção": "Caos Ascendente",
+    "Número": "083/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e057bd3bdf-j2xg8-fh7rk-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Energia A Borbulhante",
+    "Coleção": "Caos Ascendente",
+    "Número": "084/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e057d4e4a8-e5itk-3omdp-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Energia M Magnética",
+    "Coleção": "Caos Ascendente",
+    "Número": "085/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e057ebdd16-6xesl-obhmz-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Energia F Nitro",
+    "Coleção": "Caos Ascendente",
+    "Número": "086/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05803b3b2-krdv3-9fvds-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Chespin",
+    "Coleção": "Caos Ascendente",
+    "Número": "087/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0581ab7d5-2y8k4-1cyk2-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Froakie",
+    "Coleção": "Caos Ascendente",
+    "Número": "088/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058328532-rxz0p-gpaci-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Frogadier",
+    "Coleção": "Caos Ascendente",
+    "Número": "089/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0584a0992-ciws2-0xhbp-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Ampharos",
+    "Coleção": "Caos Ascendente",
+    "Número": "090/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058622533-wz4ms-8sxvb-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Xerneas",
+    "Coleção": "Caos Ascendente",
+    "Número": "091/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0587ab0b6-7uzpf-8dut7-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Claydol",
+    "Coleção": "Caos Ascendente",
+    "Número": "092/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058929c0f-d5jp7-c2qvw-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Crobat",
+    "Coleção": "Caos Ascendente",
+    "Número": "093/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058a91cba-jikn7-nyeh3-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Metang",
+    "Coleção": "Caos Ascendente",
+    "Número": "094/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058c12fdb-epf1g-3uht1-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Sliggoo",
+    "Coleção": "Caos Ascendente",
+    "Número": "095/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058d87c04-t910h-cy3xj-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Caos Ascendente",
+    "Número": "096/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e058f83736-sfwi1-92yf3-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Watchog",
+    "Coleção": "Caos Ascendente",
+    "Número": "097/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05913ac78-kt491-1hj32-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Beedrill ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "098/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0592a93ee-ulfx1-m23aw-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Pyroar ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "099/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05943902d-jaluf-8exug-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Greninja ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "100/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0595b106e-y8st2-qrlpk-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Floette ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "101/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0597360e9-y6x29-fc1s2-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Gourgeist ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "102/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e0598bf3e8-5dkpr-2tr30-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cobalion ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "103/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e059a3a3be-y7md8-1i5l2-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Dragalge ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "104/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e059bafe69-shk3o-bsj29-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cinccino ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "105/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e059d3465b-pexrg-6nxr8-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Tranquilidade do AZ",
+    "Coleção": "Caos Ascendente",
+    "Número": "106/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e059ea59ad-5wgjd-3pm01-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Emma",
+    "Coleção": "Caos Ascendente",
+    "Número": "107/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05a022901-7s49h-ez1cm-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Recuperação de Energia",
+    "Coleção": "Caos Ascendente",
+    "Número": "108/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05a23e4c7-ib34c-kn50s-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Sorvetão Jumbo",
+    "Coleção": "Caos Ascendente",
+    "Número": "109/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05a43aeb0-mho46-dl80s-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Philippe",
+    "Coleção": "Caos Ascendente",
+    "Número": "110/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05a63c7be-ei6k5-5z9qk-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Torre Prisma",
+    "Coleção": "Caos Ascendente",
+    "Número": "111/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05a83e5dd-wuy3o-easwy-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Show da Roxie",
+    "Coleção": "Caos Ascendente",
+    "Número": "112/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05aa3d04f-92cxr-29sne-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cartão Vermelho Especial",
+    "Coleção": "Caos Ascendente",
+    "Número": "113/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05ac3b776-rehwd-r7u9a-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Praia de Surfista",
+    "Coleção": "Caos Ascendente",
+    "Número": "114/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05ae3d8a7-igcef-6hy43-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Sucateador de Ferramenta",
+    "Coleção": "Caos Ascendente",
+    "Número": "115/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b03eb6e-oh9cg-tolza-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Greninja ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "116/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b1b3735-kiu8x-5ikf8-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Floette ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "117/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b3313a1-e2dom-jcqf8-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Dragalge ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "118/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b4a3b11-cfoj4-kfs93-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Cinccino ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "119/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b62657b-n2caq-df8pa-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Tranquilidade do AZ",
+    "Coleção": "Caos Ascendente",
+    "Número": "120/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b7aea80-nsk3d-4q7ht-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Show da Roxie",
+    "Coleção": "Caos Ascendente",
+    "Número": "121/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05b932d42-19hjo-m3xpg-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  },
+  {
+    "Pokemon": "Mega Greninja ex",
+    "Coleção": "Caos Ascendente",
+    "Número": "122/086",
+    "Imagem": "https://repositorio.sbrauble.com//arquivos/in/pokemon_bkp/cd/773/6a0e05baace72-n0btd-veqnz-e63bc45e9a4283e88131280cd1dc1931.jpg"
+  }
+]
