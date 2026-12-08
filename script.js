@@ -1,7 +1,7 @@
 // 1. IMPORTAÇÕES (Devem ser sempre a primeira coisa do arquivo)
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
-import { getFirestore, doc, setDoc, onSnapshot, collection, addDoc, getDocs, deleteDoc, updateDoc, arrayUnion, deleteField } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, getFirestore, doc, setDoc, onSnapshot, collection, addDoc, getDocs, getDocsFromCache, deleteDoc, updateDoc, arrayUnion, deleteField } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
 // 2. CONFIGURAÇÃO
 const DATA_VERSION = "1.25"; 
@@ -15,8 +15,17 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
+// Login fica salvo no aparelho (IndexedDB; se não der, localStorage): F5 não pede senha de novo
+const auth = initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence] });
+// Cache local do Firestore: ao reabrir, o progresso aparece na hora (vindo do aparelho) e
+// depois se atualiza com o servidor. Se o navegador não suportar, usa o modo normal.
+let db;
+try {
+  db = initializeFirestore(app, { localCache: persistentLocalCache({ tabManager: persistentMultipleTabManager() }) });
+} catch (err) {
+  console.warn("Cache local do Firestore indisponível:", err);
+  db = getFirestore(app);
+}
 
 // Lista de UIDs autorizados a aceder ao painel
 const ALLOWED_UIDS = [
@@ -72,6 +81,7 @@ const state = {
   albumSort: "date-desc", // <-- Padrão: mais recentes primeiro
   albumStatus: "all",     // <-- filtro de progresso dos álbuns (all | progress | complete | new)
   cardFilter: "all",      // <-- filtro das cartas dentro do álbum (all | owned | missing | dupes)
+  condFilter: "all",      // <-- filtro por condição (all | none | M | NM | SP | MP | HP | D)
   pokedexFilter: "all",
   currentView: "home",
   thematicCollections: {},
@@ -611,16 +621,17 @@ $("#toggle-pass")?.addEventListener("click", () => {
 onAuthStateChanged(auth, (user) => {
   if (user && ALLOWED_UIDS.includes(user.uid)) {
     state.user = user;
+    try { localStorage.setItem(SESSION_FLAG, "1"); } catch {}
+    document.documentElement.classList.remove("has-session");
     $("#login-screen").classList.add("hidden");
     $("#main-content").classList.remove("hidden");
     const email = user.email || "";
     if ($("#user-email")) $("#user-email").textContent = email;
     if ($("#user-avatar")) $("#user-avatar").textContent = (email[0] || "T").toUpperCase();
-    switchView(state.currentView || "home");
+    applyRoute(readRoute(), { push: false });
     
     Object.values(state.unsubscribeMap).forEach(unsub => unsub());
     state.unsubscribeMap = {};
-    state.collections = {}; 
 
     renderValueSummary();
     loadData();
@@ -631,6 +642,8 @@ onAuthStateChanged(auth, (user) => {
   } else {
     if (valueRun) valueRun.cancelled = true;
     state.user = null;
+    try { localStorage.removeItem(SESSION_FLAG); } catch {}
+    document.documentElement.classList.remove("has-session");
     renderValueSummary();
     $("#login-screen").classList.remove("hidden"); // <-- CORRIGIDO! Mantém a tela de login visível para deslogados
     $("#main-content").classList.add("hidden");
@@ -643,9 +656,36 @@ onAuthStateChanged(auth, (user) => {
 const VIEWS = ["home", "albums", "pokedex", "trainers", "copa", "tcgdex", "custom-col"];
 const VIEW_TITLES = { home: "Início", albums: "Álbuns", pokedex: "Pokédex", trainers: "Treinadores", copa: "Copa 2026", tcgdex: "TCGdex", "custom-col": "Minhas Coleções" };
 
-function switchView(view) {
+// ── Rotas no endereço (#pokedex, #albums/151…): F5 e o botão "voltar" do celular mantêm a tela ──
+const SESSION_FLAG = "pm_session_v1";
+function readRoute() {
+  const [view, album] = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
+  return { view: VIEWS.includes(view) ? view : "home", album: view === "albums" && album ? album : null };
+}
+function setRoute(route) {
+  const h = "#" + route;
+  if (location.hash !== h) history.pushState(null, "", h);
+}
+function applyRoute({ view, album }) {
+  switchView(view, { push: false });
+  if (view !== "albums") return;
+  if (album) {
+    if (state.collections[album]) openCollection(album, { push: false });
+    else state.pendingAlbum = album; // dados ainda carregando: abre quando chegarem
+  } else if (state.currentCollection) closeCollection({ push: false });
+}
+function openPendingAlbum() {
+  const id = state.pendingAlbum;
+  if (!id || !state.collections[id]) return;
+  state.pendingAlbum = null;
+  if (state.currentView === "albums") openCollection(id, { push: false });
+}
+window.addEventListener("popstate", () => applyRoute(readRoute()));
+
+function switchView(view, { push = true } = {}) {
   if (!VIEWS.includes(view)) view = "home";
   state.currentView = view;
+  if (push) setRoute(view === "albums" && state.currentCollection ? `albums/${state.currentCollection}` : view);
   window.scrollTo({ top: 0, behavior: 'instant' });
   document.querySelectorAll(".view-tab").forEach(t => {
     const on = t.dataset.view === view;
@@ -753,18 +793,22 @@ document.querySelectorAll(".pokedex-filter-btn").forEach(btn => {
 });
 
 // --- LÓGICA DE DADOS OTIMIZADA ---
-async function loadData() {
-  let finalTCGData = [];
-
+// Cartas dos arquivos data/*.json (não dependem do login): começam a baixar assim que o
+// script abre, em paralelo com a verificação do login. Na 2ª visita saem do IndexedDB.
+let staticCardsPromise = null;
+function getStaticCards() {
+  if (!staticCardsPromise) staticCardsPromise = loadStaticCards();
+  return staticCardsPromise;
+}
+async function loadStaticCards() {
   try {
-    // 1. Carrega a lista de coleções (index.json). O pokedex.json (~1 MB) só é baixado
+    // 1. Lista de coleções (index.json). O pokedex.json (~1 MB) só é baixado
     //    quando alguém precisa dele (aba Pokédex/Treinadores etc.): veja ensurePokedex().
     const indexRes = await fetch("./data/index.json");
-
     const listaColecoes = await indexRes.json();
     state.colecoesIndex = listaColecoes; // Guarda a lista de logos e nomes
 
-    // 2. Carrega todos os JSONs de coleções da pasta 'data/' em paralelo
+    // 2. Todos os JSONs de coleções da pasta 'data/' em paralelo
     const carregarColecoes = () => Promise.all(listaColecoes.map(async (col) => {
       try {
         const res = await fetch(`./data/${col.arquivo}`);
@@ -782,37 +826,54 @@ async function loadData() {
     // A chave inclui a lista de coleções: mudou o index.json, o cache se renova sozinho
     const cacheKey = DATA_VERSION + "|" + listaColecoes.map(c => `${c.id}:${c.tcg || ""}`).join(",");
     const cached = await idbGet(cacheKey);
-    finalTCGData = cached || (await carregarColecoes()).flat();
-    if (!cached && finalTCGData.length) idbSet(cacheKey, [...finalTCGData]);
-
+    const cards = cached || (await carregarColecoes()).flat();
+    if (!cached && cards.length) idbSet(cacheKey, [...cards]);
+    return cards;
   } catch (e) {
     console.error("Erro ao carregar dados modulares:", e);
+    staticCardsPromise = null; // permite tentar de novo
+    return [];
   }
+}
 
-  // 3. Carrega cartas avulsas customizadas do Firebase
-  if (state.user) {
-    try {
-      const customRef = userCol("custom_cards");
-      const snapshot = await getDocs(customRef);
-      snapshot.forEach(docSnap => {
-        let cardData = docSnap.data();
-        cardData.customId = docSnap.id;
-        cardData.TCG = cardData.TCG || DEFAULT_TCG;
-        finalTCGData.push(cardData);
-      });
-    } catch (err) {
-      console.error("Erro ao carregar cartas customizadas:", err);
-    }
-  }
+async function loadData() {
+  const user = state.user;
+  if (!user) { processTCGJson(await getStaticCards()); return; }
 
-  // Processa todas as cartas
-  processTCGJson(finalTCGData);
+  // Pedidos ao servidor saem já, em paralelo com o resto
+  const customRef = userCol("custom_cards"), colsRef = userCol("collections");
+  const customServer = getDocs(customRef).catch((err) => { console.error("Erro ao carregar cartas customizadas:", err); return null; });
+  const colsServer = getDocs(colsRef).catch((err) => { console.error("Erro ao carregar progresso das coleções:", err); return null; });
+
+  const staticCards = await getStaticCards();
+  let customKey = null, lastCols = null;
+  // Junta cartas oficiais + avulsas; só reprocessa se as avulsas mudaram
+  const build = (snap) => {
+    const custom = [];
+    snap?.forEach(docSnap => {
+      const cardData = docSnap.data();
+      cardData.customId = docSnap.id;
+      cardData.TCG = cardData.TCG || DEFAULT_TCG;
+      custom.push(cardData);
+    });
+    const key = JSON.stringify(custom);
+    if (key === customKey) return false;
+    customKey = key;
+    processTCGJson([...staticCards, ...custom]);
+    return true;
+  };
+
+  // 1) Mostra na hora o que está salvo no aparelho
+  build(await getDocsFromCache(customRef).catch(() => null));
+  const colsCached = await getDocsFromCache(colsRef).catch(() => null);
+  if (colsCached && !colsCached.empty) { lastCols = colsCached; applyCollectionsSnapshot(colsCached); }
+
+  // 2) Atualiza com o servidor
+  const [customSnap, colsSnap] = await Promise.all([customServer, colsServer]);
+  if (state.user !== user) return; // saiu no meio do caminho
+  if (customSnap && build(customSnap) && lastCols && !colsSnap) applyCollectionsSnapshot(lastCols);
+  if (colsSnap) applyCollectionsSnapshot(colsSnap);
   setTimeout(syncAutoMastersets, 0);
-
-  // Carrega posse do Firebase
-  if (state.user) {
-    await loadAllUserCollectionsOnce();
-  }
 }
 
 
@@ -865,17 +926,21 @@ function processTCGJson(json) {
   state.trainersCardsByName = {};
   state.allCardsMap.clear();
 
-  const dynamicCollections = new Set();
+  // Agrupa por coleção numa única passada (antes era um filter por coleção: 137 × 20 mil)
+  const byCollection = new Map();
   json.forEach(card => {
     // Guarda no mapa rápido O(1)
     state.allCardsMap.set(`${card.Coleção}#${card.Número}`, card);
-    if (card.Coleção) dynamicCollections.add(card.Coleção);
+    if (!card.Coleção) return;
+    let arr = byCollection.get(card.Coleção);
+    if (!arr) byCollection.set(card.Coleção, (arr = []));
+    arr.push(card);
   });
 
   state.collections = {};
 
-  Array.from(dynamicCollections).sort().forEach(name => {
-    const filteredCards = json.filter(c => c.Coleção === name);
+  [...byCollection.keys()].sort().forEach(name => {
+    const filteredCards = byCollection.get(name);
     const id = name.replace(/[\s/]/g, '').toLowerCase();
     const tcgsDoAlbum = new Set(filteredCards.map(tcgOf));
     if (tcgsDoAlbum.size > 1) console.warn(`A coleção "${name}" aparece em mais de um TCG (${[...tcgsDoAlbum].join(", ")}). Use nomes únicos no index.json.`);
@@ -883,6 +948,8 @@ function processTCGJson(json) {
   });
 
   renderAlbums();
+  openPendingAlbum();
+  if (state.currentCollection && state.collections[state.currentCollection]) renderCards();
 
   // Se a Pokédex já foi baixada, reindexa na hora; senão isso acontece quando a aba abrir
   if (state.pokedexSpecies.length) {
@@ -960,9 +1027,17 @@ function indexSpeciesCards(json) {
 
 // Carrega todas as coleções de uma só vez (Economiza até 40 conexões no Firebase)
 async function loadAllUserCollectionsOnce() {
+  const colRef = userCol("collections");
+  // 1º: o que está salvo no aparelho (instantâneo); 2º: o servidor (atualiza a tela se mudou)
+  try { const cached = await getDocsFromCache(colRef); if (!cached.empty) applyCollectionsSnapshot(cached); } catch {}
   try {
-    const colRef = userCol("collections");
-    const snapshot = await getDocs(colRef);
+    applyCollectionsSnapshot(await getDocs(colRef));
+  } catch (err) {
+    console.error("Erro ao carregar progresso inicial das coleções:", err);
+  }
+}
+function applyCollectionsSnapshot(snapshot) {
+  {
     snapshot.forEach(docSnap => {
       const colId = docSnap.id;
       const data = docSnap.data() || {};
@@ -975,8 +1050,8 @@ async function loadAllUserCollectionsOnce() {
     updateGlobalProgress();
     if (state.currentView === 'pokedex') renderPokedex();
     if (state.currentView === 'trainers') renderTrainers();
-  } catch (err) {
-    console.error("Erro ao carregar progresso inicial das coleções:", err);
+    if (state.currentCollection) renderCards();
+    openPendingAlbum();
   }
 }
 
@@ -1168,10 +1243,11 @@ function renderAlbums() {
 }
 
 // Abre um álbum como "página" própria (esconde a grade de álbuns)
-function openCollection(id) {
+function openCollection(id, { push = true } = {}) {
   const col = state.collections[id];
   if (!col) return;
-  if (state.currentView !== "albums") switchView("albums");
+  if (state.currentView !== "albums") switchView("albums", { push });
+  if (push) setRoute(`albums/${id}`);
   state.currentCollection = id;
   state.searchQuery = "";
   $("#card-search").value = "";
@@ -1188,12 +1264,13 @@ function openCollection(id) {
   renderCards();
   window.scrollTo({ top: 0, behavior: "instant" });
 }
-function closeCollection() {
+function closeCollection({ push = true } = {}) {
   state.currentCollection = null;
+  if (push && state.currentView === "albums") setRoute("albums");
   $("#collection-details").classList.add("hidden");
   document.querySelector(".albums-browse")?.classList.remove("hidden");
 }
-$("#close-collection-details")?.addEventListener("click", closeCollection);
+$("#close-collection-details")?.addEventListener("click", () => closeCollection());
 document.querySelectorAll("#album-status-bar [data-status]").forEach(b => b.addEventListener("click", () => {
   state.albumStatus = b.dataset.status;
   document.querySelectorAll("#album-status-bar [data-status]").forEach(x => x.classList.toggle("is-active", x === b));
@@ -1217,9 +1294,14 @@ function renderCards() {
   const cf = state.cardFilter;
   const filtered = col.cards.filter(c => {
     if (!(String(c.Pokemon).toLowerCase().includes(state.searchQuery) || String(c.Número).toLowerCase().includes(state.searchQuery))) return false;
-    if (cf === "all") return true;
+    if (cf === "all" && state.condFilter === "all") return true;
     const id = `${c.Coleção}#${c.Número}`, has = col.owned.has(id);
-    return cf === "owned" ? has : cf === "missing" ? !has : has && (col.qty?.[id] || 1) > 1;
+    if (state.condFilter !== "all") {
+      const list = has ? (col.cond?.[id] || []) : null;
+      if (!list) return false;
+      if (state.condFilter === "none" ? list.filter(Boolean).length >= (col.qty?.[id] || 1) : !list.includes(state.condFilter)) return false;
+    }
+    return cf === "all" ? true : cf === "owned" ? has : cf === "missing" ? !has : has && (col.qty?.[id] || 1) > 1;
   });
   
   const pctCol = col.cards.length ? Math.round((col.owned.size / col.cards.length) * 100) : 0;
@@ -1242,7 +1324,7 @@ function renderCards() {
          </div>
       </div>
       <div class="flex items-center justify-between w-full px-1 mt-1">
-         <span class="text-[9px] font-mono text-slate-400">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}</span>
+         <span class="text-[9px] font-mono text-slate-400 flex items-center gap-1 min-w-0">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}${isOwned ? condBadge(col.cond?.[cardId]) : ''}</span>
          <div class="flex items-center gap-2">
             ${tcgOf(card) === DEFAULT_TCG ? `<button class="text-amber-400 hover:text-amber-300 transition text-xs" data-fav title="Favoritar"><i class="fa-solid fa-star"></i></button>` : ''}
             <div class="pokeball-toggle ${isOwned ? 'active' : ''}"></div>
@@ -1627,6 +1709,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
   // 1. Atualização Otimista imediata na memória local
   if (state.collections[colId]) {
     delete state.collections[colId].qty?.[cardId];
+    if (isOwned) delete state.collections[colId].cond?.[cardId];
     if (!isOwned) {
       state.collections[colId].owned.add(cardId);
     } else {
@@ -1638,7 +1721,8 @@ async function toggleCard(cardId, isOwned, silent = false) {
   // 2. Gravação no Firebase
   const docRef = userDoc("collections", colId);
   try {
-    await setDoc(docRef, { [cardId]: !isOwned }, { merge: true });
+    // Ao remover a carta, a condição salva dela também sai
+    await setDoc(docRef, isOwned ? { [cardId]: false, [COND_FIELD]: { [cardId]: deleteField() } } : { [cardId]: true }, { merge: true });
     showToast(!isOwned ? "Carta adicionada à coleção! ✔️" : "Carta removida da coleção.", !isOwned ? "success" : "info");
     if (!isOwned) { logRecent(cardId); checkAlbumComplete(colId); }
     
@@ -3201,7 +3285,8 @@ async function idbSet(v, data) { try { (await idbOpen()).transaction("kv", "read
 // ── Quantidade de cópias ──
 const colIdOf = (cardId) => cardId.split("#")[0].replace(/[\s/]/g, "").toLowerCase();
 function setOwned(col, data) {
-  col.owned = new Set(Object.keys(data).filter(k => data[k]));
+  col.cond = { ...(data[COND_FIELD] || {}) };
+  col.owned = new Set(Object.keys(data).filter(k => k !== COND_FIELD && data[k]));
   col.qty = {}; col.owned.forEach(k => { col.qty[k] = Number(data[k]) > 0 ? Number(data[k]) : 1; });
 }
 async function setCardQty(cardId, n) {
@@ -3212,8 +3297,16 @@ async function setCardQty(cardId, n) {
   const wasOwned = col.owned.has(cardId);
   if (n) { col.owned.add(cardId); col.qty[cardId] = n; } else { col.owned.delete(cardId); delete col.qty[cardId]; }
   if (n && !wasOwned) { logRecent(cardId); checkAlbumComplete(colId); }
+  // Menos cópias = descarta a condição das cópias que saíram
+  const update = { [cardId]: n || false };
+  const cond = col.cond?.[cardId];
+  if (cond && cond.length > n) {
+    const kept = trimConditions(cond.slice(0, n));
+    if (kept.length) col.cond[cardId] = kept; else delete col.cond[cardId];
+    update[COND_FIELD] = { [cardId]: kept.length ? kept : deleteField() };
+  }
   updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards();
-  try { await setDoc(userDoc("collections", colId), { [cardId]: n || false }, { merge: true }); }
+  try { await setDoc(userDoc("collections", colId), update, { merge: true }); }
   catch { showToast("Erro ao salvar a quantidade.", "error"); }
 }
 function renderQtyControl(cardId) {
@@ -3224,6 +3317,7 @@ function renderQtyControl(cardId) {
   const b = "w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 hover:border-sky-500 font-bold transition";
   el.innerHTML = `<span>Cópias:</span><button data-d="-1" class="${b}">−</button><b class="w-6 text-center text-white">${n}</b><button data-d="1" class="${b}">+</button>`;
   el.querySelectorAll("button").forEach(btn => btn.onclick = async () => { await setCardQty(cardId, n + Number(btn.dataset.d)); renderQtyControl(cardId); });
+  renderConditionControl(cardId);
 }
 
 // ── Lista de faltantes, exportar e importar backup ──
@@ -3239,7 +3333,7 @@ $("#btn-missing-list")?.addEventListener("click", async () => {
 });
 $("#btn-export")?.addEventListener("click", () => {
   const out = {};
-  Object.entries(state.collections).forEach(([id, c]) => { if (!c.owned.size) return; out[id] = {}; c.owned.forEach(k => { out[id][k] = c.qty?.[k] || 1; }); });
+  Object.entries(state.collections).forEach(([id, c]) => { if (!c.owned.size) return; out[id] = {}; c.owned.forEach(k => { out[id][k] = c.qty?.[k] || 1; }); if (c.cond && Object.keys(c.cond).length) out[id][COND_FIELD] = c.cond; });
   downloadFile(`backup-tcg-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify({ version: 1, exportedAt: new Date().toISOString(), collections: out }, null, 2), "application/json");
 });
 $("#import-input")?.addEventListener("change", async (e) => {
@@ -3623,7 +3717,7 @@ function buildPalette() {
   const groups = [];
   const actions = [
     { icon: "fa-house", label: "Ir para Início", run: () => switchView("home") },
-    { icon: "fa-book-open", label: "Ir para Álbuns", run: () => { switchView("albums"); closeCollection(); } },
+    { icon: "fa-book-open", label: "Ir para Álbuns", run: () => { closeCollection({ push: false }); switchView("albums"); } },
     { icon: "fa-star", label: "Ir para Minhas Coleções", run: () => switchView("custom-col") },
     { icon: "fa-circle-half-stroke", label: "Ir para Pokédex", run: () => switchView("pokedex") },
     { icon: "fa-id-badge", label: "Ir para Treinadores", run: () => switchView("trainers") },
@@ -3698,3 +3792,97 @@ document.addEventListener("keydown", (e) => {
   if ((e.key === "k" || e.key === "K") && (e.ctrlKey || e.metaKey)) { e.preventDefault(); palette.classList.contains("hidden") ? openPalette() : closePalette(); }
   else if (e.key === "/" && !typing && palette.classList.contains("hidden") && !topModal()) { e.preventDefault(); openPalette(); }
 });
+
+
+// ── Abertura rápida ──
+// As cartas começam a baixar já (não esperam o login). Se este aparelho já tem sessão,
+// o painel aparece direto na aba do endereço, sem piscar a tela de login.
+getStaticCards().then((cards) => { if (!state.cardsJson && cards.length) processTCGJson(cards); });
+if (document.documentElement.classList.contains("has-session")) applyRoute(readRoute());
+
+
+// ════════════════════════════════════════════════════════════════════════════
+// CONDIÇÃO DAS CARTAS (M, NM, SP, MP, HP, D) — uma por cópia
+// Fica no mesmo documento da coleção, no campo "__cond": { "151#006": ["NM", "SP"] }
+// (posição 0 = 1ª cópia, 1 = 2ª…; null = ainda não avaliada)
+// ════════════════════════════════════════════════════════════════════════════
+var COND_FIELD = "__cond"; // "var": usado por funções que podem rodar antes desta linha
+const CONDITIONS = [
+  { k: "M",  name: "Mint", desc: "Praticamente nova ou recém-saída do booster, sem marcas visíveis." },
+  { k: "NM", name: "Near Mint", desc: "Quase nova; pode ter detalhes mínimos de fábrica ou manuseio leve, difíceis de notar sem olhar de perto." },
+  { k: "SP", name: "Slightly Played", desc: "Pouco jogada; sinais leves de uso, como microarranhões ou pontinhos brancos nas bordas." },
+  { k: "MP", name: "Moderately Played", desc: "Desgaste moderado e visível nas bordas, superfície ou leve curvatura, mas ainda estruturalmente íntegra." },
+  { k: "HP", name: "Heavily Played", desc: "Bastante jogada; marcas nítidas, desgaste acentuado, cantos amassados ou vincos leves." },
+  { k: "D",  name: "Damaged", desc: "Danificada; rasgos, dobras fortes, amassados graves, umidade ou sujeira pesada (um único dano grave já puxa a carta para esta faixa)." },
+];
+const condInfo = (k) => CONDITIONS.find(c => c.k === k);
+// Remove buracos do fim e troca vazios por null (o Firestore não aceita undefined)
+const trimConditions = (arr) => { const a = Array.from(arr, v => v || null); while (a.length && !a[a.length - 1]) a.pop(); return a; };
+
+function condBadge(list) {
+  const set = (list || []).filter(Boolean);
+  if (!set.length) return "";
+  const distinct = [...new Set(set)];
+  const title = set.map((c, i) => `Cópia ${i + 1}: ${c} (${condInfo(c)?.name || c})`).join("\n");
+  return `<span class="cond-badge" data-c="${distinct[0]}" title="${escHTML(title)}">${distinct[0]}${distinct.length > 1 ? `<i>+${distinct.length - 1}</i>` : ""}</span>`;
+}
+
+async function setCardCondition(cardId, copy, cond) {
+  const colId = colIdOf(cardId), col = state.collections[colId];
+  if (!state.user || !col) return;
+  col.cond = col.cond || {};
+  const arr = [...(col.cond[cardId] || [])];
+  arr[copy] = arr[copy] === cond ? null : cond; // clicar de novo desmarca
+  const clean = trimConditions(arr);
+  const before = col.cond[cardId];
+  if (clean.length) col.cond[cardId] = clean; else delete col.cond[cardId];
+  renderConditionControl(cardId);
+  if (state.currentCollection === colId) renderCards();
+  try {
+    await setDoc(userDoc("collections", colId), { [COND_FIELD]: { [cardId]: clean.length ? clean : deleteField() } }, { merge: true });
+  } catch (err) {
+    console.error("Erro ao salvar a condição:", err);
+    if (before) col.cond[cardId] = before; else delete col.cond[cardId];
+    renderConditionControl(cardId);
+    if (state.currentCollection === colId) renderCards();
+    showToast("Não foi possível salvar a condição.", "error");
+  }
+}
+
+function renderConditionControl(cardId) {
+  let el = document.querySelector("#modal-cond");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "modal-cond";
+    el.className = "mb-6 -mt-2";
+    document.querySelector("#modal-qty")?.after(el);
+  }
+  const col = state.collections[colIdOf(cardId)];
+  const n = col?.owned.has(cardId) ? (col.qty?.[cardId] || 1) : 0;
+  if (!n || !state.user) { el.innerHTML = ""; el.classList.add("hidden"); return; }
+  el.classList.remove("hidden");
+  const list = col.cond?.[cardId] || [];
+  const shown = Math.min(n, 20);
+  el.innerHTML = `
+    <div class="flex items-center justify-between mb-2">
+      <span class="text-sm text-slate-300">Condição</span>
+      <button type="button" class="cond-help-btn text-[11px] text-slate-400 hover:text-white transition"><i class="fa-regular fa-circle-question mr-1"></i>O que significa?</button>
+    </div>
+    <div class="space-y-1.5">
+      ${Array.from({ length: shown }, (_, i) => `
+        <div class="flex items-center gap-2">
+          ${n > 1 ? `<span class="text-[10px] text-slate-500 w-12 shrink-0">Cópia ${i + 1}</span>` : ""}
+          <div class="cond-picker" role="radiogroup" aria-label="Condição${n > 1 ? ` da cópia ${i + 1}` : ""}">
+            ${CONDITIONS.map(c => `<button type="button" role="radio" aria-checked="${list[i] === c.k}" class="cond-chip" data-c="${c.k}" data-copy="${i}" title="${c.k} · ${c.name}: ${escHTML(c.desc)}">${c.k}</button>`).join("")}
+          </div>
+        </div>`).join("")}
+      ${n > shown ? `<p class="text-[10px] text-slate-500">Mostrando as primeiras ${shown} de ${n} cópias.</p>` : ""}
+    </div>
+    <dl class="cond-help hidden mt-3 space-y-2 rounded-xl border border-slate-800 bg-slate-950/60 p-3">
+      ${CONDITIONS.map(c => `<div class="flex gap-2.5"><dt class="w-7 shrink-0 pt-px"><span class="cond-badge" data-c="${c.k}">${c.k}</span></dt><dd class="text-[11px] text-slate-400 leading-snug"><b class="text-slate-200">${c.name}:</b> ${escHTML(c.desc)}</dd></div>`).join("")}
+    </dl>`;
+  el.querySelectorAll(".cond-chip").forEach(b => b.onclick = () => setCardCondition(cardId, +b.dataset.copy, b.dataset.c));
+  el.querySelector(".cond-help-btn").onclick = () => el.querySelector(".cond-help").classList.toggle("hidden");
+}
+
+document.querySelector("#card-cond-filter")?.addEventListener("change", (e) => { state.condFilter = e.target.value; renderCards(); });

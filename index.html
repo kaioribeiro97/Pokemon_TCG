@@ -9,9 +9,20 @@
   <meta name="theme-color" content="#07080f" />
   <link rel="apple-touch-icon" href="icon-192.png">
 
+  <!-- Já tem sessão neste aparelho? Mostra o painel direto (sem piscar o login) -->
+  <script>try { if (localStorage.getItem("pm_session_v1")) document.documentElement.classList.add("has-session"); } catch (e) {}</script>
+  <style>.has-session #login-screen { display: none !important; } .has-session #main-content { display: block !important; }</style>
+
+  <!-- Baixa o app e o Firebase em paralelo (antes só eram descobertos depois do script.js) -->
+  <link rel="modulepreload" href="script.js" />
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js" crossorigin />
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js" crossorigin />
+  <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js" crossorigin />
+  <link rel="preload" href="data/index.json" as="fetch" crossorigin />
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="tw.css" />
   <link rel="stylesheet" href="style.css" />
@@ -342,6 +353,16 @@
                 <button type="button" data-cf="missing">Faltam</button>
                 <button type="button" data-cf="dupes">Repetidas</button>
               </div>
+              <select id="card-cond-filter" aria-label="Filtrar por condição" class="px-3 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-slate-200 outline-none focus:border-sky-500 transition cursor-pointer">
+                <option value="all">Qualquer condição</option>
+                <option value="M">M · Mint</option>
+                <option value="NM">NM · Near Mint</option>
+                <option value="SP">SP · Slightly Played</option>
+                <option value="MP">MP · Moderately Played</option>
+                <option value="HP">HP · Heavily Played</option>
+                <option value="D">D · Damaged</option>
+                <option value="none">Sem condição definida</option>
+              </select>
               <div class="relative flex-1 sm:max-w-xs sm:ml-auto">
                 <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-xs"></i>
                 <input type="text" id="card-search" placeholder="Buscar carta ou nº…"
