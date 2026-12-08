@@ -47,14 +47,13 @@ body {
   display: inline-flex; align-items: center; justify-content: center;
   color: #07080f; background: var(--holo); background-size: 200% 100%;
   box-shadow: 0 8px 24px -8px rgba(139, 124, 255, .7), inset 0 1px 0 rgba(255,255,255,.5);
-  animation: holoShift 8s linear infinite;
 }
 .holo-text {
   background: var(--holo); background-size: 200% 100%;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: holoShift 8s linear infinite;
 }
-.holo-fill { background: var(--holo); background-size: 200% 100%; animation: holoShift 6s linear infinite; }
+.holo-fill { background: var(--holo); }
 @keyframes holoShift { to { background-position: 200% 0; } }
 
 .btn-holo {
@@ -207,9 +206,35 @@ body {
 .pal-item[aria-selected="true"] { background: rgba(139,124,255,.16); color: #fff; }
 .pal-item mark { background: none; color: #c9c1ff; font-weight: 700; }
 
+/* Condição da carta (M → D: do ciano ao vermelho) */
+[data-c="M"]  { --cc: #67e8f9; }
+[data-c="NM"] { --cc: #34d399; }
+[data-c="SP"] { --cc: #a3e635; }
+[data-c="MP"] { --cc: #fbbf24; }
+[data-c="HP"] { --cc: #fb923c; }
+[data-c="D"]  { --cc: #fb7185; }
+.cond-badge { display: inline-flex; align-items: center; gap: 2px; padding: 1px 5px; border-radius: 5px; font: 700 9px/1.4 'Space Grotesk', ui-monospace, monospace; color: var(--cc); background: color-mix(in srgb, var(--cc) 14%, transparent); border: 1px solid color-mix(in srgb, var(--cc) 40%, transparent); white-space: nowrap; }
+.cond-badge i { font-style: normal; opacity: .7; }
+.cond-picker { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; flex: 1; }
+.cond-chip { padding: .45rem 0; border-radius: .6rem; font: 700 11px/1 'Space Grotesk', ui-monospace, monospace; color: #8e93b3; background: #10121f; border: 1px solid #1a1d33; transition: color .15s, background .15s, border-color .15s; }
+.cond-chip:hover { color: var(--cc); border-color: color-mix(in srgb, var(--cc) 50%, transparent); }
+.cond-chip[aria-checked="true"] { color: #07080f; background: var(--cc); border-color: var(--cc); box-shadow: 0 4px 14px -6px var(--cc); }
+
 #to-top.show { opacity: 1; pointer-events: auto; }
 /* Itens de grid não podem ser forçados a crescer por listas roláveis */
 main .grid > * { min-width: 0; }
+
+/* DESEMPENHO NO CELULAR: desfoque de fundo (backdrop-filter) e animações infinitas custam
+   muita GPU/bateria em telas pequenas; lá usamos fundos sólidos e animações só onde importa. */
+@media (max-width: 1023px), (hover: none) {
+  .backdrop-blur-xl, .backdrop-blur-md, .backdrop-blur-sm, .backdrop-blur, .glass-panel,
+  #collection-details > .detail-head { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  header.sticky, #bottom-nav { background: rgba(7, 8, 15, .97) !important; }
+  .glass-panel { background: #10121f; }
+  .holo-text, .fan-card, .fan-card span::after, .album-card.is-complete::before { animation: none !important; }
+  .aurora::after { display: none; }
+  .album-card:hover, .mini-album:hover { transform: none; }
+}
 
 /* Entrada suave das telas */
 .view-enter { animation: viewIn .35s cubic-bezier(.2,.8,.2,1); }
@@ -227,7 +252,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, [tabindex]:focus-vi
 }
 
 /* DESEMPENHO: o navegador só pinta o que está na tela */
-#cards-grid > *, #pokedex-grid > *, #trainers-grid > *,
+#albums-grid > *, #cards-grid > *, #pokedex-grid > *, #trainers-grid > *,
 #thematic-albums-grid > *, #thematic-cards-grid > *, #tcgdex-results > *,
 #pokedex-cards-container > *, #trainers-cards-container > * {
   content-visibility: auto;
