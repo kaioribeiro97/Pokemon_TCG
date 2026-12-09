@@ -2818,6 +2818,7 @@ function openRenameThematicModal(colId) {
 // ================= MASTER SETS AUTOMÁTICOS =================
 let syncingMasters = false;
 const ARTIST_SYNC_TTL = 24 * 3600 * 1000;
+const artistRecoveryTried = new Set(); // master sets de artista vazios: tenta reconstruir 1x por sessão
 const thematicDoc = (colId) => userDoc("thematic_collections", colId);
 
 // Mantém os master sets por Pokémon e por artista sempre completos
@@ -2848,14 +2849,20 @@ async function syncAutoMastersets() {
       showToast(`${n} carta(s) nova(s) adicionada(s) em "${col.name}"`, "success");
     }
     for (const [colId, col] of Object.entries(state.thematicCollections)) {
-      if (!col.autoArtist || Date.now() - (col.artistSyncedAt || 0) < ARTIST_SYNC_TTL) continue;
+      if (!col.autoArtist) continue;
+      // Vazio = foi zerado pelo bug antigo (ver abaixo): reconstrói já, sem esperar as 24h
+      const isEmpty = !Object.keys(col.cards || {}).length;
+      if (isEmpty ? artistRecoveryTried.has(colId) : Date.now() - (col.artistSyncedAt || 0) < ARTIST_SYNC_TTL) continue;
+      if (isEmpty) artistRecoveryTried.add(colId);
       try {
         const { found } = await fetchArtistCards(col.autoArtist);
         const missing = {};
         Object.keys(found).forEach(id => { if (!col.cards?.[id] && !col.excluded?.[id]) missing[id] = true; });
-        await setDoc(thematicDoc(colId), { cards: missing, artistSyncedAt: Date.now() }, { merge: true });
         const n = Object.keys(missing).length;
-        if (n) showToast(`${n} carta(s) nova(s) de ${col.autoArtist} em "${col.name}"`, "success");
+        // ATENÇÃO: no Firestore, um mapa VAZIO num setDoc com merge SUBSTITUI o campo inteiro.
+        // Gravar { cards: {} } apagava todas as cartas do master set. Só envia "cards" se houver novidade.
+        await setDoc(thematicDoc(colId), n ? { cards: missing, artistSyncedAt: Date.now() } : { artistSyncedAt: Date.now() }, { merge: true });
+        if (n) showToast(isEmpty ? `"${col.name}" recuperado: ${n} carta(s) de ${col.autoArtist}.` : `${n} carta(s) nova(s) de ${col.autoArtist} em "${col.name}"`, "success");
       } catch (e) { console.warn("Sync de artista falhou:", col.autoArtist, e); }
     }
   } catch (e) {
