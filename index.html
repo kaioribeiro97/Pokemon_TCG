@@ -202,7 +202,7 @@
       <section id="view-home" class="space-y-5">
         <div>
           <p id="home-date" class="eyebrow"></p>
-          <h2 id="home-greeting" class="font-display text-3xl sm:text-4xl font-bold uppercase tracking-wide mt-1">Olá, Treinador</h2>
+          <h1 id="home-greeting" class="font-display text-3xl sm:text-4xl font-bold uppercase tracking-wide mt-1">Olá, Treinador</h1>
         </div>
 
         <div class="grid lg:grid-cols-[1.6fr_1fr] gap-5 items-start">
@@ -241,7 +241,7 @@
           <!-- Carta do dia -->
           <section class="panel p-5 flex flex-col">
             <div class="panel-head">
-              <h3><i class="fa-solid fa-wand-magic-sparkles" style="--tone:#a855f7" aria-hidden="true"></i>Carta do dia</h3>
+              <h2><i class="fa-solid fa-wand-magic-sparkles" style="--tone:#a855f7" aria-hidden="true"></i>Carta do dia</h2>
               <button type="button" id="spotlight-shuffle" class="icon-btn w-9 h-9" aria-label="Sortear outra carta" title="Sortear outra"><i class="fa-solid fa-shuffle"></i></button>
             </div>
             <div id="home-spotlight" class="flex flex-col items-center justify-center py-1"></div>
@@ -253,7 +253,7 @@
             <!-- Quase lá -->
             <section class="panel p-5">
               <div class="panel-head">
-                <h3><i class="fa-solid fa-fire" style="--tone:#f97316" aria-hidden="true"></i>Quase completos</h3>
+                <h2><i class="fa-solid fa-fire" style="--tone:#f97316" aria-hidden="true"></i>Quase completos</h2>
                 <button type="button" class="link-btn" data-goto="albums">Ver álbuns <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
               </div>
               <div id="home-close" class="grid sm:grid-cols-2 gap-3"></div>
@@ -262,7 +262,7 @@
             <!-- Atividade recente -->
             <section class="panel p-5">
               <div class="panel-head">
-                <h3><i class="fa-solid fa-clock-rotate-left" style="--tone:#3b82f6" aria-hidden="true"></i>Adicionadas recentemente</h3>
+                <h2><i class="fa-solid fa-clock-rotate-left" style="--tone:#3b82f6" aria-hidden="true"></i>Adicionadas recentemente</h2>
               </div>
               <div id="home-recent" class="flex gap-3 overflow-x-auto no-scrollbar pb-1"></div>
             </section>
@@ -270,7 +270,7 @@
             <!-- VALOR ESTIMADO DA COLEÇÃO -->
             <section id="collection-value" aria-labelledby="value-title" class="panel p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div class="min-w-0 flex-1">
-                <h3 id="value-title" class="panel-title"><i class="fa-solid fa-coins" style="--tone:#22c55e" aria-hidden="true"></i>Valor estimado da coleção</h3>
+                <h2 id="value-title" class="panel-title"><i class="fa-solid fa-coins" style="--tone:#22c55e" aria-hidden="true"></i>Valor estimado da coleção</h2>
                 <p id="value-total" class="font-display text-4xl font-bold text-emerald-400 mt-1">—</p>
                 <p id="value-detail" role="status" aria-live="polite" class="text-xs text-slate-400 mt-1">Calcule para ver quanto as cartas que você tem valem hoje (TCGplayer/Cardmarket via TCGdex, em reais).</p>
                 <div id="value-progress" role="progressbar" aria-label="Progresso do cálculo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="hidden mt-3 progress max-w-xs">
@@ -288,7 +288,7 @@
             <!-- Lançamentos -->
             <section class="panel p-5">
               <div class="panel-head">
-                <h3><i class="fa-solid fa-calendar-days" style="--tone:#22c55e" aria-hidden="true"></i>Lançamentos</h3>
+                <h2><i class="fa-solid fa-calendar-days" style="--tone:#22c55e" aria-hidden="true"></i>Lançamentos</h2>
               </div>
               <ul id="home-releases" class="space-y-1"></ul>
             </section>
@@ -296,7 +296,7 @@
             <!-- Dados & backup -->
             <section class="panel p-5 space-y-3">
               <div class="flex items-center justify-between">
-                <h3 class="panel-title"><i class="fa-solid fa-toolbox" style="--tone:#94a3b8" aria-hidden="true"></i>Dados &amp; backup</h3>
+                <h2 class="panel-title"><i class="fa-solid fa-toolbox" style="--tone:#94a3b8" aria-hidden="true"></i>Dados &amp; backup</h2>
                 <div id="global-progress" class="hidden flex items-center gap-2">
                   <div class="progress w-16"><div id="global-progress-bar" class="progress-fill" style="width:0%"></div></div>
                   <span id="global-progress-text" class="text-slate-400 text-[11px] font-mono">0%</span>
@@ -322,7 +322,7 @@
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div>
               <p class="eyebrow">Expansões oficiais</p>
-              <h2 class="page-title">Álbuns</h2>
+              <h1 class="page-title">Álbuns</h1>
               <p id="albums-summary" class="text-sm text-slate-400 mt-1">Suas expansões e coleções oficiais.</p>
             </div>
             <button id="btn-open-add-card" class="btn-gold px-4 py-2.5 text-sm shrink-0">
@@ -365,7 +365,7 @@
                 <div id="details-logo" class="hidden h-16 w-32 shrink-0 items-center justify-center"></div>
                 <div class="min-w-0">
                   <p id="details-meta" class="eyebrow"></p>
-                  <h3 id="details-title" class="font-display text-3xl font-bold uppercase tracking-wide text-white truncate"></h3>
+                  <h1 id="details-title" class="font-display text-3xl font-bold uppercase tracking-wide text-white truncate"></h1>
                   <p id="details-subtitle" class="text-sm text-slate-400 mt-0.5"></p>
                 </div>
               </div>
@@ -406,10 +406,10 @@
         <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
-              <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
+              <h1 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
                 <i class="fa-solid fa-address-book text-rose-500"></i>
                 Pokedex Nacional
-              </h2>
+              </h1>
               <p class="text-xs text-slate-400 mt-1">Registo oficial de espécies.</p>
             </div>
             <div class="relative w-full md:w-80">
@@ -452,9 +452,9 @@
         <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
-              <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
+              <h1 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
                 <i class="fa-solid fa-futbol text-emerald-500"></i> Álbum Copa 2026
-              </h2>
+              </h1>
               <p class="text-xs text-slate-400 mt-1">Controle de Repetidas e Faltantes</p>
             </div>
             
@@ -499,9 +499,9 @@
         <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
-              <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
+              <h1 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
                 <i class="fa-solid fa-folder-open text-indigo-400"></i> Coleções Temáticas
-              </h2>
+              </h1>
               <p class="text-xs text-slate-400 mt-1">Suas coleções personalizadas (ex: Coleção Pikachu).</p>
             </div>
           </div>
@@ -540,10 +540,10 @@
         <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-4 sm:p-6 flex flex-col gap-4 sm:gap-6">
           <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div>
-              <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
+              <h1 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
                 <i class="fa-solid fa-id-badge text-amber-400"></i>
                 Treinadores & Itens
-              </h2>
+              </h1>
               <p class="text-xs text-slate-400 mt-1">Galeria de Personagens, Apoiadores e Itens.</p>
             </div>
             <div class="relative w-full md:w-80">
@@ -586,9 +586,9 @@
         <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-6 flex flex-col gap-6">
           <div class="flex flex-col md:flex-row items-center justify-between gap-4">
             <div>
-              <h2 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
+              <h1 class="text-xl font-bold text-white flex items-center gap-2 tracking-tight">
                 <i class="fa-solid fa-satellite-dish text-sky-500"></i> Banco de Dados Global
-              </h2>
+              </h1>
               <p class="text-xs text-slate-400 mt-1">Combine múltiplos filtros (Nome, Coleção, Artista) para encontrar cartas específicas (PT, EN, JP).</p>
             </div>
             <button onclick="window.limparFiltrosTCGdex()" class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white border border-slate-700 rounded-xl text-xs font-bold transition flex items-center gap-1.5 self-end md:self-auto">
@@ -733,7 +733,7 @@
             </div>
           </div>
           <div class="flex-1 flex flex-col justify-center py-4">
-            <h3 id="modal-title" class="text-3xl font-black text-white mb-2 uppercase tracking-tight"></h3>
+            <h2 id="modal-title" class="text-3xl font-black text-white mb-2 uppercase tracking-tight"></h2>
             <p id="modal-number" class="text-lg text-slate-400 mb-8 font-medium"></p>
             <div class="mt-auto">
               <a id="modal-liga" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline w-full justify-center py-3 mb-2 hidden"><i class="fa-solid fa-store" aria-hidden="true"></i><span>Ver na Liga Pokémon</span><i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-60" aria-hidden="true"></i></a>

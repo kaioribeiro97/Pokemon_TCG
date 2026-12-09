@@ -17,7 +17,7 @@
   --pm-border-strong: #33456a;
   --pm-ink: #eef2fa;
   --pm-muted: #97a3bb;
-  --pm-subtle: #6f7c98;
+  --pm-subtle: #8592ad;
   /* Marca: dourado da borda das cartas + vermelho/azul clássicos */
   --pm-gold: #f2b705;
   --pm-gold-ink: #1a1300;
@@ -42,7 +42,7 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background-color .25s ease, color .25s ease;
 }
-.font-display, .page-title, .page-header h2, .kpi-value, .card-number { font-family: 'Barlow Condensed', 'Barlow', system-ui, sans-serif; }
+.font-display, .page-title, .page-header h1, .page-header h2, .kpi-value, .card-number { font-family: 'Barlow Condensed', 'Barlow', system-ui, sans-serif; }
 
 /* Fundo: feltro de mesa com padrão sutil de losangos (verso de carta) */
 .app-bg {
@@ -65,8 +65,8 @@ html[data-theme] .app-bg::after { --pm-pattern: color-mix(in srgb, var(--pm-ink)
 .eyebrow { font: 700 12px/1.2 'Barlow Condensed', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--pm-subtle); }
 .text-gold { color: var(--pm-gold-text); }
 .page-title { font-size: 2.4rem; font-weight: 700; line-height: 1; text-transform: uppercase; letter-spacing: .02em; color: var(--pm-ink); margin-top: .2rem; }
-.panel-title, .panel-head h3 { display: flex; align-items: center; gap: .55rem; font: 700 1.05rem/1.2 'Barlow Condensed', sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--pm-ink); }
-.panel-title i, .panel-head h3 i { color: var(--tone, var(--pm-gold)); font-size: .9rem; }
+.panel-title, .panel-head h2, .panel-head h3 { display: flex; align-items: center; gap: .55rem; font: 700 1.05rem/1.2 'Barlow Condensed', sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--pm-ink); }
+.panel-title i, .panel-head h2 i, .panel-head h3 i { color: var(--tone, var(--pm-gold)); font-size: .9rem; }
 .field-label { display: block; font-size: 13px; font-weight: 600; color: var(--pm-muted); margin-bottom: .4rem; }
 
 /* Marca: "carta" dourada com o raio */
@@ -135,7 +135,7 @@ select.input { padding-right: 2rem; }
 }
 .frame-panel::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; border-radius: 1.1rem 1.1rem 0 0; background: var(--pm-gold-foil); }
 .page-header { background: var(--pm-surface) !important; border-color: var(--pm-border) !important; border-radius: 1rem !important; box-shadow: var(--pm-shadow); }
-.page-header h2 { font-size: 1.9rem !important; text-transform: uppercase; letter-spacing: .02em; }
+.page-header h1, .page-header h2 { font-size: 1.9rem !important; text-transform: uppercase; letter-spacing: .02em; }
 .detail-head { border-radius: 1rem !important; border: 1px solid var(--pm-border) !important; background: var(--pm-surface) !important; }
 .toolbar { display: flex; flex-direction: column; gap: .75rem; padding: .85rem; border-radius: 1rem; border: 1px solid var(--pm-border); background: var(--pm-surface); }
 .toolbar #tcg-filter-bar:empty { display: none; }
@@ -463,7 +463,7 @@ html[data-theme="light"] {
   --pm-border-strong: #cbc2ad;
   --pm-ink: #141a2a;
   --pm-muted: #4b5468;
-  --pm-subtle: #666e80;
+  --pm-subtle: #565e70;
   --pm-gold-text: #8a6100;
   --pm-shadow: 0 1px 2px rgba(20,26,42,.06), 0 10px 24px -18px rgba(20,26,42,.25);
   --pm-pattern: rgba(20,26,42,.03);
@@ -474,7 +474,7 @@ html[data-theme="light"] {
   --color-slate-200: #222a3c;
   --color-slate-300: #343c50;
   --color-slate-400: #4b5468;
-  --color-slate-500: #666e80;
+  --color-slate-500: #565e70;
   --color-slate-600: #cbc2ad;
   --color-slate-700: #e2dccd;
   --color-slate-800: #efebe0;
@@ -516,3 +516,13 @@ html[data-theme="light"] .hover\:text-indigo-300:hover { color: #4338ca; }
 html[data-theme="light"] .hover\:text-rose-400:hover { color: #be123c; }
 html[data-theme="light"] .hover\:text-sky-300:hover { color: #8a6100; }
 html[data-theme="light"] .hover\:text-sky-400:hover { color: #8a6100; }
+
+/* ── Alvos de toque e itens "faltando" (auditoria de acessibilidade) ── */
+.pokedex-card-bg.is-missing img { opacity: .5; filter: grayscale(1); }
+#modal-close { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; top: .5rem; right: .5rem; }
+@media (pointer: coarse) {
+  .tcg-filter-btn, .pokedex-filter-btn, .seg button, .link-btn, #spotlight-shuffle,
+  .back-btn, #modal-qty button, #pokedex-search { min-height: 44px; }
+  #spotlight-shuffle, #modal-qty button { min-width: 44px; }
+  [data-fav] { min-width: 44px; min-height: 44px; margin: -14px -14px -14px 0; display: inline-flex; align-items: center; justify-content: center; }
+}
