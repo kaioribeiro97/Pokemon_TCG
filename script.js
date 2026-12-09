@@ -1055,6 +1055,7 @@ function applyCollectionsSnapshot(snapshot) {
     if (state.currentView === 'trainers') renderTrainers();
     if (state.currentCollection) renderCards();
     openPendingAlbum();
+    migrateLegacyCardIds();
   }
 }
 
@@ -3000,7 +3001,7 @@ function attachThematicListener() {
             renderThematicAlbums();
             if (state.currentThematicCollection) renderThematicCards();
         }
-        syncAutoMastersets();
+        migrateLegacyCardIds().finally(syncAutoMastersets);
     }, (err) => console.error("Erro nas coleções temáticas:", err));
 }
 
@@ -3865,6 +3866,102 @@ document.addEventListener("keydown", (e) => {
 // o painel aparece direto na aba do endereço, sem piscar a tela de login.
 getStaticCards().then((cards) => { if (!state.cardsJson && cards.length) processTCGJson(cards); });
 if (document.documentElement.classList.contains("has-session")) applyRoute(readRoute());
+
+
+// ════════════════════════════════════════════════════════════════════════════
+// MIGRAÇÃO DE IDs DE CARTA  ("151#001" → "151#001/165")
+// O ID de uma carta é "Coleção#Número". Quando um JSON da pasta data passa a trazer o
+// total impresso no número ("001" → "001/165"), o que já estava salvo no Firebase com o
+// ID antigo deixaria de bater. Isto traduz os IDs antigos para os novos, uma vez,
+// em: álbuns (quantidade + condição), coleções temáticas (cartas, excluídas, capa),
+// capas da Pokédex e dos Treinadores, e a lista "Adicionadas recentemente".
+// ════════════════════════════════════════════════════════════════════════════
+function legacyCardIdMap() {
+  const map = new Map();
+  state.allCardsMap.forEach((c, id) => {
+    const num = String(c.Número ?? ""), i = num.indexOf("/");
+    if (i <= 0) return;
+    const old = `${c.Coleção}#${num.slice(0, i).trim()}`;
+    if (!state.allCardsMap.has(old)) map.set(old, id);
+  });
+  return map;
+}
+let migratingIds = false;
+const idMigrationDone = new Set(); // o que já foi conferido nesta sessão
+async function migrateLegacyCardIds() {
+  if (migratingIds || !state.user || !state.allCardsMap.size) return;
+  const map = legacyCardIdMap();
+  if (!map.size) return;
+  migratingIds = true;
+  let moved = 0;
+  const DEL = deleteField();
+  // Move as chaves antigas de um mapa; não sobrescreve o que já existe no ID novo
+  const remap = (obj, out) => {
+    for (const [k, v] of Object.entries(obj || {})) {
+      const nk = map.get(k);
+      if (!nk) continue;
+      if (obj[nk] === undefined) out[nk] = v;
+      out[k] = DEL;
+      moved++;
+    }
+    return out;
+  };
+  const applyLocal = (obj, up) => { const o = { ...(obj || {}) }; for (const [k, v] of Object.entries(up)) { if (v === DEL) delete o[k]; else o[k] = v; } return o; };
+  try {
+    // 1) Álbuns
+    for (const colId of new Set([...map.values()].map(colIdOf))) {
+      if (idMigrationDone.has("col:" + colId)) continue;
+      const snap = await getDoc(userDoc("collections", colId));
+      idMigrationDone.add("col:" + colId);
+      if (!snap.exists()) continue;
+      const data = snap.data() || {};
+      const { [COND_FIELD]: condData, ...owned } = data;
+      const up = remap(owned, {});
+      const condUp = remap(condData, {});
+      if (!Object.keys(up).length && !Object.keys(condUp).length) continue;
+      if (Object.keys(condUp).length) up[COND_FIELD] = condUp;
+      await setDoc(userDoc("collections", colId), up, { merge: true });
+      const col = state.collections[colId];
+      if (col) {
+        const { [COND_FIELD]: _c, ...ownedUp } = up;
+        setOwned(col, { ...applyLocal(owned, ownedUp), [COND_FIELD]: applyLocal(condData, condUp) });
+      }
+    }
+    // 2) Coleções temáticas
+    for (const [tid, t] of Object.entries(state.thematicCollections || {})) {
+      const up = {};
+      const cards = remap(t.cards, {}), excluded = remap(t.excluded, {});
+      if (Object.keys(cards).length) up.cards = cards;
+      if (Object.keys(excluded).length) up.excluded = excluded;
+      if (t.cover && map.has(t.cover)) { up.cover = map.get(t.cover); moved++; }
+      if (Object.keys(up).length) await setDoc(userDoc("thematic_collections", tid), up, { merge: true });
+    }
+    // 3) Capas da Pokédex e dos Treinadores ({ nome: cardId })
+    for (const [colName, docName] of [["pokedex_prefs", "representatives"], ["trainer_prefs", "representatives"]]) {
+      if (idMigrationDone.has(colName)) continue;
+      const snap = await getDoc(userDoc(colName, docName));
+      idMigrationDone.add(colName);
+      const up = {};
+      Object.entries(snap.exists() ? snap.data() : {}).forEach(([k, v]) => { if (map.has(v)) { up[k] = map.get(v); moved++; } });
+      if (Object.keys(up).length) await setDoc(userDoc(colName, docName), up, { merge: true });
+    }
+    // 4) "Adicionadas recentemente" (só neste aparelho)
+    const recent = getRecent();
+    if (recent.some(r => map.has(r.id))) {
+      try { localStorage.setItem(recentKey(), JSON.stringify(recent.map(r => map.has(r.id) ? { ...r, id: map.get(r.id) } : r))); } catch {}
+    }
+    if (moved) {
+      console.info(`Migração de IDs: ${moved} referência(s) atualizada(s).`);
+      updateGlobalProgress(); renderAlbums();
+      if (state.currentCollection) renderCards();
+      if (state.currentView === "home") renderHome();
+    }
+  } catch (err) {
+    console.error("Erro ao migrar IDs de cartas:", err);
+  } finally {
+    migratingIds = false;
+  }
+}
 
 
 // ════════════════════════════════════════════════════════════════════════════

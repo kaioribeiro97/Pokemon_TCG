@@ -13,7 +13,7 @@
     "name": "Amigos de Jornada",
     "codigo": "JTG",
     "dataLancamento": "2025-03-28",
-    "arquivo": "amigos_de_jornada.json",
+    "arquivo": "Amigos_de_Jornada.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/sv-expansions/sv09/logo/pt-br/sv9-logo.png",
     "totalCartas": 190
   },
@@ -22,7 +22,7 @@
     "name": "Caos Ascendente",
     "codigo": "CRI",
     "dataLancamento": "2026-05-22",
-    "arquivo": "caos_ascendente.json",
+    "arquivo": "Caos_Ascendente.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/me-expansions/me04/logo/pt-br/me04-logo.png",
     "totalCartas": 122
   },
@@ -40,7 +40,7 @@
     "name": "Coroa Estelar",
     "codigo": "SCR",
     "dataLancamento": "2024-09-13",
-    "arquivo": "coroa_estelar.json",
+    "arquivo": "Coroa_Estelar.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv07.png",
     "totalCartas": 175
   },
@@ -49,7 +49,7 @@
     "name": "Destinos de Paldea",
     "codigo": "PAF",
     "dataLancamento": "2024-01-26",
-    "arquivo": "destinos_de_paldea.json",
+    "arquivo": "Destinos_de_Paldea.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv04pt5.png",
     "totalCartas": 245
   },
@@ -58,7 +58,7 @@
     "name": "Equilíbrio Perfeito",
     "codigo": "POR",
     "dataLancamento": "2026-03-27",
-    "arquivo": "equilíbrio_perfeito.json",
+    "arquivo": "Equilibrio_Perfeito.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/me-expansions/me03/logo/pt-br/me03-logo.png",
     "totalCartas": 124
   },
@@ -67,7 +67,7 @@
     "name": "Escarlate e Violeta",
     "codigo": "SV1",
     "dataLancamento": "2023-03-31",
-    "arquivo": "escarlate_e_violeta.json",
+    "arquivo": "Escarlate_e_Violeta.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv01.png",
     "totalCartas": 258
   },
@@ -85,7 +85,7 @@
     "name": "Evoluções Prismáticas",
     "codigo": "PRE",
     "dataLancamento": "2025-01-17",    
-    "arquivo": "evoluções_prismáticas.json",
+    "arquivo": "Evolucoes_Prismaticas.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv08pt5.png",
     "totalCartas": 180
   },
@@ -94,7 +94,7 @@
     "name": "Evoluções em Paldea",
     "codigo": "PAL",
     "dataLancamento": "2023-06-09",
-    "arquivo": "evoluções_em_paldea.json",
+    "arquivo": "Evolucoes_em_Paldea.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv02.png",
     "totalCartas": 279
   },
@@ -103,7 +103,7 @@
     "name": "Fagulhas Impetuosas",
     "codigo": "SSP",
     "dataLancamento": "2024-11-08",
-    "arquivo": "fagulhas_impetuosas.json",
+    "arquivo": "Fagulhas_Impetuosas.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv08.png",
     "totalCartas": 252
   },
@@ -112,7 +112,7 @@
     "name": "Fenda Paradoxal",
     "codigo": "PAR",
     "dataLancamento": "2023-11-03",
-    "arquivo": "fenda_paradoxal.json",
+    "arquivo": "Fenda_Paradoxal.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv04.png",
     "totalCartas": 266
   },
@@ -130,7 +130,7 @@
     "name": "Fogo Fantasmagórico",
     "codigo": "PFL",
     "dataLancamento": "2025-11-14",
-    "arquivo": "fogo_fantasmagórico.json",
+    "arquivo": "Fogo_Fantasmagorico.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/me-expansions/me02/logo/pt-br/me02-logo.png",
     "totalCartas": 130
   },
@@ -139,7 +139,7 @@
     "name": "Forças Temporais",
     "codigo": "TEF",
     "dataLancamento": "2024-03-22",
-    "arquivo": "forças_temporais.json",
+    "arquivo": "Forcas_Temporais.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv05.png",
     "totalCartas": 218
   },
@@ -148,7 +148,7 @@
     "name": "Fábulas Nebulosas",
     "codigo": "SFA",
     "dataLancamento": "2024-08-02",
-    "arquivo": "fábulas_nebulosas.json",
+    "arquivo": "Fabulas_Nebulosas.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv06pt5.png",
     "totalCartas": 99
   },
@@ -157,7 +157,7 @@
     "name": "Heróis Excelsos",
     "codigo": "ASC",
     "dataLancamento": "2026-01-30",
-    "arquivo": "heróis_excelsos.json",
+    "arquivo": "Herois_Excelsos.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/me02pt5.png",
     "totalCartas": 295
   },
@@ -175,7 +175,7 @@
     "name": "Megaevolução",
     "codigo": "MEG",
     "dataLancamento": "2025-09-26",
-    "arquivo": "megaevolução.json",
+    "arquivo": "Megaevolucao.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/me-expansions/me01/logo/pt-br/me01-logo.png",
     "totalCartas": 188
   },
@@ -184,7 +184,7 @@
     "name": "Máscaras do Crepúsculo",
     "codigo": "TWM",
     "dataLancamento": "2024-05-22",
-    "arquivo": "máscaras_do_crepúsculo.json",
+    "arquivo": "Mascaras_do_Crepusculo.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv06.png",
     "totalCartas": 226
   },
@@ -193,7 +193,7 @@
     "name": "Obsidiana em Chamas",
     "codigo": "OBF",
     "dataLancamento": "2023-08-11",
-    "arquivo": "obsidiana_em_chamas.json",
+    "arquivo": "Obsidiana_em_Chamas.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv03.png",
     "totalCartas": 230
   },
@@ -202,7 +202,7 @@
     "name": "Raio Preto",
     "codigo": "BLK",
     "dataLancamento": "2025-07-18",
-    "arquivo": "raio_preto.json",
+    "arquivo": "Raio_Preto.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv10pt5.png",
     "totalCartas": 172
   },
@@ -211,7 +211,7 @@
     "name": "Rivais Predestinados",
     "codigo": "DRI",
     "dataLancamento": "2025-05-30",
-    "arquivo": "rivais_predestinados.json",
+    "arquivo": "Rivais_Predestinados.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv10.png",
     "totalCartas": 244
   },

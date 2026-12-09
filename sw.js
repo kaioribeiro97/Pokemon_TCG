@@ -1,4 +1,4 @@
-const CACHE = "tcg-v13"; // troque (tcg-v8...) para forçar atualização do app
+const CACHE = "tcg-v14"; // troque (tcg-v8...) para forçar atualização do app
 const SHELL = ["./", "index.html", "tw.css", "style.css", "script.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "data/index.json"];
 // pokedex.json (~1 MB) NÃO entra no SHELL: só é baixado quando a aba Pokédex abre e, daí em diante, vem do cache.
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
