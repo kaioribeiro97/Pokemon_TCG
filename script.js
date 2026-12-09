@@ -1010,6 +1010,17 @@ function indexSpeciesCards(json) {
     const baseNameRaw = getBaseName(card.Pokemon).toLowerCase();
     let isPokemon = false;
 
+    // Nidoran: as cartas usam só "Nidoran" para os dois. Macho (♂) é o nº 32; o restante é o nº 29 (fêmea)
+    if (!excluded && /(?:^|[^a-z])nidoran/i.test(card.Pokemon)) {
+      const male = /macho|♂|\bmale\b|nidoran[\s-]?m\b|nidorand\b/i.test(card.Pokemon);
+      const sp = state.pokedexSpecies.find(x => x.id === (male ? 32 : 29));
+      if (sp) {
+        const list = state.pokedexCardsBySpecies[sp.name.english] ||= [];
+        if (!list.includes(card)) list.push(card);
+        return;
+      }
+    }
+
     // Procura todos os Pokémons incluídos no nome da carta (Ex: "Pikachu & Zekrom")
     if (!excluded) officialSpeciesKeys.forEach(speciesKey => {
       // Escapa caracteres especiais e usa verificação exata de palavra (impede que 'Pawmo' valide 'Pawmot' ou 'Mew' valide 'Mewtwo')
@@ -1417,10 +1428,10 @@ function renderPokedex() {
     card.innerHTML = `
       <div class="absolute top-2 left-2 pokedex-number-badge ${hasAny ? '' : '!bg-slate-700 !text-slate-400'}">#${String(species.id).padStart(3, '0')}</div>
       <div class="w-[137px] h-[205px] mb-3 flex items-center justify-center relative mx-auto">
-        <img referrerpolicy="no-referrer" src="${img}" alt="${name}" width="137" height="205" class="max-h-full max-w-full object-contain ${hasAny ? '' : 'brightness-0 opacity-40'}" loading="lazy" decoding="async">
+        <img referrerpolicy="no-referrer" src="${img}" alt="${speciesLabel(species)}" width="137" height="205" class="max-h-full max-w-full object-contain ${hasAny ? '' : 'brightness-0 opacity-40'}" loading="lazy" decoding="async">
         ${hasAny ? '<i class="fa-solid fa-circle-check absolute -bottom-1 -right-1 text-emerald-400 text-lg bg-slate-900 rounded-full"></i>' : '<i class="fa-solid fa-lock absolute -bottom-1 -right-1 text-slate-400 text-sm bg-slate-900 rounded-full p-1"></i>'}
       </div>
-      <p class="text-xs font-semibold text-center truncate w-full ${hasAny ? 'text-slate-100' : 'text-slate-400'}">${name}</p>
+      <p class="text-xs font-semibold text-center truncate w-full ${hasAny ? 'text-slate-100' : 'text-slate-400'}">${speciesLabel(species)}</p>
       <p class="text-[10px] ${hasAny ? 'text-slate-400' : 'text-slate-400'}">${ownedCards.length} ${ownedCards.length === 1 ? 'carta' : 'cartas'}</p>`;
     card.onclick = () => openPokedexModal(species);
     frag.appendChild(card);
@@ -1619,6 +1630,9 @@ function attachTrainerPrefsListener() {
   }, (err) => console.error("Erro nas preferências de Treinadores:", err));
 }
 
+// Nome exibido: o pokedex.json chama o nº 32 de "Nidorand" (chave interna); na tela os dois são "Nidoran"
+const speciesLabel = (species) => species.id === 32 ? "Nidoran" : species.name.english;
+
 function openPokedexModal(species) {
   const name = species.name.english;
   const metaByCol = {};
@@ -1629,7 +1643,7 @@ function openPokedexModal(species) {
     releaseOf(b).localeCompare(releaseOf(a)) ||
     String(a.Número).localeCompare(String(b.Número), undefined, { numeric: true }));
   
-  $("#pokedex-modal-name").textContent = name;
+  $("#pokedex-modal-name").textContent = speciesLabel(species);
   $("#pokedex-modal-id").textContent = `#${species.id.toString().padStart(3, '0')}`;
   
   // Ativa o botão de criar Master Set para este Pokémon
