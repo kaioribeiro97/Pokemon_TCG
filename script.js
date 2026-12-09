@@ -1,7 +1,7 @@
 // 1. IMPORTAÇÕES (Devem ser sempre a primeira coisa do arquivo)
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
 import { initializeAuth, indexedDBLocalPersistence, browserLocalPersistence, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
-import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, getFirestore, doc, setDoc, onSnapshot, collection, addDoc, getDocs, getDocsFromCache, getDoc, deleteDoc, updateDoc, arrayUnion, deleteField } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, getFirestore, doc, setDoc, onSnapshot, collection, addDoc, getDocs, getDocsFromCache, getDoc, getDocFromServer, deleteDoc, updateDoc, arrayUnion, deleteField } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
 
 // 2. CONFIGURAÇÃO
 const DATA_VERSION = "1.25"; 
@@ -65,6 +65,8 @@ const TCGS = {
   riftbound: { label: "Riftbound", icon: "fa-gem",              chip: "text-violet-300 bg-violet-500/10 border-violet-500/30" },
 };
 const tcgOf = (card) => card?.TCG || DEFAULT_TCG;
+// ID de uma carta: "Coleção#Número" (com "~Nome" quando o número se repete no set; ver processTCGJson)
+const cardIdOf = (card) => card.__id || `${card.Coleção}#${card.Número}`;
 const tcgInfoOf = (id) => TCGS[id] || { label: id, icon: "fa-layer-group", chip: "text-slate-300 bg-slate-500/10 border-slate-500/30" };
 
 const state = { 
@@ -932,8 +934,16 @@ function processTCGJson(json) {
   // Agrupa por coleção numa única passada (antes era um filter por coleção: 137 × 20 mil)
   const byCollection = new Map();
   json.forEach(card => {
-    // Guarda no mapa rápido O(1)
-    state.allCardsMap.set(`${card.Coleção}#${card.Número}`, card);
+    // Guarda no mapa rápido O(1). Números repetidos no mesmo set (ex.: "001/165" do Bulbasaur
+    // e da Energia Galaxy Holo) ganham o nome no ID, para cada carta ser marcada separadamente.
+    let id = cardIdOf(card);
+    if (state.allCardsMap.has(id)) {
+      const base = `${id}~${String(card.Pokemon ?? "").trim()}`;
+      id = base;
+      for (let k = 2; state.allCardsMap.has(id); k++) id = `${base}~${k}`;
+    }
+    Object.defineProperty(card, "__id", { value: id, writable: true, configurable: true, enumerable: false });
+    state.allCardsMap.set(id, card);
     if (!card.Coleção) return;
     let arr = byCollection.get(card.Coleção);
     if (!arr) byCollection.set(card.Coleção, (arr = []));
@@ -1299,7 +1309,7 @@ function renderCards() {
   const filtered = col.cards.filter(c => {
     if (!(String(c.Pokemon).toLowerCase().includes(state.searchQuery) || String(c.Número).toLowerCase().includes(state.searchQuery))) return false;
     if (cf === "all" && state.condFilter === "all") return true;
-    const id = `${c.Coleção}#${c.Número}`, has = col.owned.has(id);
+    const id = cardIdOf(c), has = col.owned.has(id);
     if (state.condFilter !== "all") {
       const list = has ? (col.cond?.[id] || []) : null;
       if (!list) return false;
@@ -1317,7 +1327,7 @@ function renderCards() {
   // DocumentFragment renderiza tudo de uma só vez (sem lag no DOM)
   const fragment = document.createDocumentFragment();
   filtered.forEach(card => {
-    const cardId = `${card.Coleção}#${card.Número}`;
+    const cardId = cardIdOf(card);
     const isOwned = col.owned.has(cardId);
     
     const container = document.createElement("div");
@@ -1361,7 +1371,7 @@ function renderPokedex() {
     let r = memo.get(name);
     if (!r) {
       r = (state.pokedexCardsBySpecies[name] || []).filter(c => {
-        const cardId = `${c.Coleção}#${c.Número}`;
+        const cardId = cardIdOf(c);
         const a = c.Coleção.replace(/\s/g, '').toLowerCase();
         const b = c.Coleção.replace(/[\s/]/g, '').toLowerCase();
         return state.collections[a]?.owned.has(cardId) || state.collections[b]?.owned.has(cardId);
@@ -1398,7 +1408,7 @@ function renderPokedex() {
 
     let img = `https://repositorio.sbrauble.com/arquivos/up/pokedex/${species.id}.svg`;
     if (hasAny) {
-      const fav = ownedCards.find(c => `${c.Coleção}#${c.Número}` === state.representatives[name]);
+      const fav = ownedCards.find(c => cardIdOf(c) === state.representatives[name]);
       img = (fav || ownedCards[0]).Imagem;
     }
 
@@ -1432,7 +1442,7 @@ function renderTrainers() {
     const cards = state.trainersCardsByName[name] || [];
     const hasAny = cards.some(c => {
       const colId = (c.Coleção || "").replace(/[\s/]/g, '').toLowerCase();
-      const cardId = `${c.Coleção}#${c.Número}`;
+      const cardId = cardIdOf(c);
       return state.collections[colId]?.owned.has(cardId);
     });
     if (hasAny) ownedGroupsCount++;
@@ -1454,7 +1464,7 @@ function renderTrainers() {
     const cards = state.trainersCardsByName[name] || [];
     const hasAny = cards.some(c => {
       const colId = (c.Coleção || "").replace(/[\s/]/g, '').toLowerCase();
-      const cardId = `${c.Coleção}#${c.Número}`;
+      const cardId = cardIdOf(c);
       return state.collections[colId]?.owned.has(cardId);
     });
 
@@ -1473,7 +1483,7 @@ function renderTrainers() {
     const cards = state.trainersCardsByName[name] || [];
     const ownedCards = cards.filter(c => {
       const colId = (c.Coleção || "").replace(/[\s/]/g, '').toLowerCase();
-      const cardId = `${c.Coleção}#${c.Número}`;
+      const cardId = cardIdOf(c);
       return state.collections[colId]?.owned.has(cardId);
     });
 
@@ -1483,7 +1493,7 @@ function renderTrainers() {
     let displayImage = cards[0]?.Imagem || "";
     const repId = state.trainerRepresentatives[name];
     if (repId) {
-      const favCard = cards.find(c => `${c.Coleção}#${c.Número}` === repId);
+      const favCard = cards.find(c => cardIdOf(c) === repId);
       if (favCard) displayImage = favCard.Imagem;
     } else if (hasAny) {
       displayImage = ownedCards[0].Imagem;
@@ -1519,7 +1529,7 @@ function openTrainersModal(trainerName) {
   container.innerHTML = "";
 
   cards.forEach(card => {
-    const cardId = `${card.Coleção}#${card.Número}`;
+    const cardId = cardIdOf(card);
     const colId = (card.Coleção || "").replace(/[\s/]/g, '').toLowerCase();
     let isOwned = !!state.collections[colId]?.owned.has(cardId);
     const isFav = state.trainerRepresentatives[trainerName] === cardId;
@@ -1648,7 +1658,7 @@ function openPokedexModal(species) {
   }
 
   tcgCards.forEach(card => {
-    const cardId = `${card.Coleção}#${card.Número}`;
+    const cardId = cardIdOf(card);
     const colId = card.Coleção.replace(/[\s/]/g, '').toLowerCase();
     let isOwned = state.collections[colId]?.owned.has(cardId);
     const isFav = state.representatives[name] === cardId;
@@ -1840,7 +1850,7 @@ const savePriceStore = debounce(() => { try { localStorage.setItem(PRICE_STORE_K
 const priceInflight = new Map();
 
 function getPriceRaw(card) {
-  const key = `${card.Coleção}#${card.Número}`;
+  const key = cardIdOf(card);
   const hit = priceStore[key];
   if (hit && Date.now() - hit.t < PRICE_STORE_TTL) return Promise.resolve(hit.v);
   if (priceInflight.has(key)) return priceInflight.get(key);
@@ -2221,7 +2231,7 @@ async function handleAddCustomCard(saveMode, btn) {
         const customCardsRef = userCol("custom_cards");
         await addDoc(customCardsRef, newCard);
 
-        const cardId = `${newCard.Coleção}#${newCard.Número}`;
+        const cardId = cardIdOf(newCard);
         const colId = newCard.Coleção.replace(/[\s/]/g, '').toLowerCase();
 
         // 2. Se o modo inclui marcar como obtida ('owned' ou 'fav')
@@ -2827,12 +2837,13 @@ async function syncAutoMastersets() {
   if (syncingMasters || !state.user || !state.allCardsMap.size) return;
   syncingMasters = true;
   try {
+    await migrateLegacyCardIds(); // IDs antigos primeiro, senão cartas excluídas "voltariam"
     for (const [colId, col] of Object.entries(state.thematicCollections)) {
       if (!col.autoSpecies?.length) continue;
       try { await ensureSpeciesIndex(); } catch (e) { console.warn("Pokédex indisponível para o sync de master sets:", e); continue; }
       const missing = {};
       col.autoSpecies.forEach(sp => (state.pokedexCardsBySpecies[sp] || []).forEach(c => {
-        const id = `${c.Coleção}#${c.Número}`;
+        const id = cardIdOf(c);
         if (!col.cards?.[id] && !col.excluded?.[id]) missing[id] = true;
       }));
       const n = Object.keys(missing).length;
@@ -3001,7 +3012,7 @@ function attachThematicListener() {
             renderThematicAlbums();
             if (state.currentThematicCollection) renderThematicCards();
         }
-        migrateLegacyCardIds().finally(syncAutoMastersets);
+        syncAutoMastersets();
     }, (err) => console.error("Erro nas coleções temáticas:", err));
 }
 
@@ -3309,7 +3320,7 @@ document.querySelector("#btn-save-custom-col").onclick = async () => {
         if (state.pendingMasterSetPokemon) {
             await ensureSpeciesIndex();
             const tcgCards = state.pokedexCardsBySpecies[state.pendingMasterSetPokemon] || [];
-            tcgCards.forEach(c => { cardsToAdd[`${c.Coleção}#${c.Número}`] = true; });
+            tcgCards.forEach(c => { cardsToAdd[cardIdOf(c)] = true; });
             masterSpecies = state.pendingMasterSetPokemon;
             state.pendingMasterSetPokemon = null; // Limpa após usar
         } else if (state.currentViewedCardId) {
@@ -3392,7 +3403,7 @@ function downloadFile(name, text, type = "text/plain") {
 }
 $("#btn-missing-list")?.addEventListener("click", async () => {
   const col = state.collections[state.currentCollection]; if (!col) return;
-  const miss = col.cards.filter(c => !col.owned.has(`${c.Coleção}#${c.Número}`));
+  const miss = col.cards.filter(c => !col.owned.has(cardIdOf(c)));
   const txt = `Faltam em ${col.name} (${miss.length}/${col.cards.length}):\n` + miss.map(c => `${c.Número} - ${c.Pokemon}`).join("\n");
   try { await navigator.clipboard.writeText(txt); showToast(`Lista com ${miss.length} faltantes copiada!`, "success"); }
   catch { downloadFile(`faltantes-${col.name}.txt`, txt); }
@@ -3869,87 +3880,111 @@ if (document.documentElement.classList.contains("has-session")) applyRoute(readR
 
 
 // ════════════════════════════════════════════════════════════════════════════
-// MIGRAÇÃO DE IDs DE CARTA  ("151#001" → "151#001/165")
-// O ID de uma carta é "Coleção#Número". Quando um JSON da pasta data passa a trazer o
-// total impresso no número ("001" → "001/165"), o que já estava salvo no Firebase com o
-// ID antigo deixaria de bater. Isto traduz os IDs antigos para os novos, uma vez,
-// em: álbuns (quantidade + condição), coleções temáticas (cartas, excluídas, capa),
-// capas da Pokédex e dos Treinadores, e a lista "Adicionadas recentemente".
+// MIGRAÇÃO DE IDs DE CARTA
+// O ID de uma carta é "Coleção#Número". Quando um JSON da pasta data muda a numeração,
+// o que já estava salvo no Firebase com o ID antigo deixaria de bater. Duas regras:
+//  a) número ganhou o total impresso: "151#001" → "151#001/165" (sempre seguro, idempotente)
+//  b) tabelas de correspondência (renumeração do set): aplicadas UMA vez por conta, com marca
+//     em ui_prefs/settings.idMigrations — rodar de novo desfaria trocas como 001 ↔ 001a.
+// Traduz: álbuns (quantidade + condição), coleções temáticas (cartas, excluídas, capa),
+// capas da Pokédex e dos Treinadores e "Adicionadas recentemente".
 // ════════════════════════════════════════════════════════════════════════════
-function legacyCardIdMap() {
-  const map = new Map();
-  state.allCardsMap.forEach((c, id) => {
-    const num = String(c.Número ?? ""), i = num.indexOf("/");
-    if (i <= 0) return;
-    const old = `${c.Coleção}#${num.slice(0, i).trim()}`;
-    if (!state.allCardsMap.has(old)) map.set(old, id);
-  });
-  return map;
+const CARD_ID_ALIASES = {
+  // Escarlate e Violeta Promos: arquivo antigo usava 001a/004b…; o novo repete o número
+  svpPromos2026: { prefix: "Escarlate e Violeta Promos#", map: {"001":"001~Sprigatito","001a":"001","004":"004~Mimikyu ex","004a":"004","005":"005~Quaquaval [Staff]","005a":"005","006":"006~Pawmot [Staff]","006a":"006","007":"007~Hawlucha [Staff]","007a":"007","008":"008~Revavroom [Staff]","008a":"008","012":"012~Kingdra ex","012a":"012","012b":"012~Sprigatito","013a":"013~Miraidon","014a":"014~Koraidon","018a":"018~Pikachu","019":"019~Baxcalibur [Staff]","019a":"019","001b":"001~Bulbasaur","020":"020~Tinkaton [Staff]","020a":"020","021":"021~Murkrow [Staff]","021a":"021","022":"022~Pelipper [Staff]","022a":"022","024":"024~Teal Mask Ogerpon","024a":"024","025":"025~Tinkatink","025a":"025","027a":"027~Pikachu","028":"028~Miraidon ex","028a":"028","029":"029~Koraidon ex","029a":"029","030":"030~Reshiram ex","030a":"030","031":"031~Team Rocket's Moltres ex","031a":"031~Tinkaton ex","031b":"031","034":"034~Typhlosion do Ethan","034a":"034","036":"036~Palafin [Staff]","036a":"036","037":"037~Cleffa [Staff]","037a":"037","038":"038~Togekiss [Staff]","038a":"038","039":"039~Mawile [Staff]","039a":"039","040":"040~Pawmi","040a":"040","042":"042~Houndstone","044a":"044~Charmander","048":"048~Squirtle","049a":"049~Zapdos ex","004b":"004~Charmander","004c":"004~Charmander~2","050a":"050~Quaxly","051a":"051~Snorlax","062a":"062~Zoroark","064":"064~Wellspring Mask Ogerpon ex","064a":"064","065":"065~Scream Tail","065a":"065","066a":"066~Pacote Férreo","069":"069~Mimikyu ex","069a":"069","072a":"072~Presa Grande ex","073a":"073~Trilho Férreo ex","075a":"075~Mimikyu","076":"076~Sprigatito","007b":"007~Squirtle","007c":"007~Squirtle~2","082":"082~Quaxly","086a":"086~Mabosstiff ex","087":"087~Sprigatito ex","087a":"087","096":"096~Tyranitar da Equipe Rocket","096a":"096","100a":"100~Voltorb","102":"102~Oddish","102a":"102","105a":"105~Melmetal ex","106":"106~Pikachu ex","107":"107~Mareep","107a":"107","111a":"111~Raging Bolt","114":"114~Salamence ex","114a":"114","117":"117~Hop's Snorlax","117a":"117","117b":"117~Hop's Snorlax~2","118a":"118~Tatsugiri","119a":"119~Toxel","121a":"121~Revavroom","123":"123~Teal Mask Ogerpon","123a":"123~Ogerpon Máscara Turquesa","123b":"123","129a":"129~Pecharunt","012c":"012~Victini","130":"130~Umbreon","130a":"130","130b":"130~Kingambit","132a":"132~Greninja ex","134":"134~Crabominable","134a":"134","136":"136~Hop's Dubwool","136a":"136","141a":"141~Noctowl","144":"144~Fogo Corrosão ex","150a":"150~Paradise Resort","154":"154~Lechonk","154a":"154","155a":"155~Wooper","156a":"156~Quagsire","161a":"161~Terapagos","164":"164~Serena","164a":"164","166a":"166~Ogerpon Máscara Turquesa ex","167":"167~Reshiram do N","167a":"167","170a":"170~Professor Sada's Vitality","171a":"171~Professor Turo's Scenario","173a":"173~Eevee","185a":"185~Yanma","188a":"188~Guita","188b":"188~Scrafty","189a":"189~Zorua do N","203a":"203~Wobbuffet da Equipe Rocket","208b":"208","208":"208~Victini","209a":"209~Thundurus","020b":"020~Reshiram ex","210a":"210~Tornadus","225a":"225~Pikachu","022b":"022~Sinistcha","022c":"022~Reshiram","024b":"024~Teal Mask Ogerpon~2","024c":"024~Teal Mask Ogerpon~3","028b":"028~Iron Moth","034b":"034~Zekrom ex","034c":"034~Typhlosion do Ethan  [Staff]","049b":"049~Gyarados da Misty  [Staff]","051b":"051~Archeops","066b":"066~Zekrom","087b":"087~Mimikyu da Equipe Rocket  [Staff]","096b":"096~Team Rocket's Tyranitar","096c":"096~Tyranitar da Equipe Rocket  [Staff]","107b":"107~Archaludon","107c":"107~Slither Wing","117c":"117~Hop's Snorlax~3","119b":"119~Koraidon","119c":"119~Koraidon~2","150b":"150~Paradise Resort~2","154b":"154~Lechonk~2","164b":"164~Serena~2","166b":"166~Arven"} },
+};
+let migratingIds = null, idMigrationRan = false;
+// Devolve a migração em andamento (quem chamar pode esperar por ela)
+function migrateLegacyCardIds() {
+  if (migratingIds) return migratingIds;
+  if (idMigrationRan || !state.user || !state.allCardsMap.size) return Promise.resolve();
+  return (migratingIds = runIdMigration().finally(() => { migratingIds = null; }));
 }
-let migratingIds = false;
-const idMigrationDone = new Set(); // o que já foi conferido nesta sessão
-async function migrateLegacyCardIds() {
-  if (migratingIds || !state.user || !state.allCardsMap.size) return;
-  const map = legacyCardIdMap();
-  if (!map.size) return;
-  migratingIds = true;
-  let moved = 0;
-  const DEL = deleteField();
-  // Move as chaves antigas de um mapa; não sobrescreve o que já existe no ID novo
-  const remap = (obj, out) => {
-    for (const [k, v] of Object.entries(obj || {})) {
-      const nk = map.get(k);
-      if (!nk) continue;
-      if (obj[nk] === undefined) out[nk] = v;
-      out[k] = DEL;
-      moved++;
-    }
-    return out;
-  };
-  const applyLocal = (obj, up) => { const o = { ...(obj || {}) }; for (const [k, v] of Object.entries(up)) { if (v === DEL) delete o[k]; else o[k] = v; } return o; };
+async function runIdMigration() {
+  const user = state.user;
   try {
-    // 1) Álbuns
-    for (const colId of new Set([...map.values()].map(colIdOf))) {
-      if (idMigrationDone.has("col:" + colId)) continue;
-      const snap = await getDoc(userDoc("collections", colId));
-      idMigrationDone.add("col:" + colId);
-      if (!snap.exists()) continue;
-      const data = snap.data() || {};
-      const { [COND_FIELD]: condData, ...owned } = data;
-      const up = remap(owned, {});
-      const condUp = remap(condData, {});
-      if (!Object.keys(up).length && !Object.keys(condUp).length) continue;
-      if (Object.keys(condUp).length) up[COND_FIELD] = condUp;
-      await setDoc(userDoc("collections", colId), up, { merge: true });
-      const col = state.collections[colId];
-      if (col) {
-        const { [COND_FIELD]: _c, ...ownedUp } = up;
-        setOwned(col, { ...applyLocal(owned, ownedUp), [COND_FIELD]: applyLocal(condData, condUp) });
+    const map = new Map();
+    // a) "001" → "001/165" (a 1ª carta com aquele número no arquivo)
+    state.allCardsMap.forEach((c, id) => {
+      const num = String(c.Número ?? ""), i = num.indexOf("/");
+      if (i <= 0) return;
+      const old = `${c.Coleção}#${num.slice(0, i).trim()}`;
+      if (!state.allCardsMap.has(old) && !map.has(old)) map.set(old, id);
+    });
+    // b) tabelas: só as ainda não aplicadas, e só se o JSON novo já está carregado
+    let done = {};
+    const pending = [];
+    try {
+      const snap = await getDocFromServer(userDoc("ui_prefs", "settings"));
+      done = (snap.exists() && snap.data().idMigrations) || {};
+      for (const [key, { prefix, map: tbl }] of Object.entries(CARD_ID_ALIASES)) {
+        if (done[key]) continue;
+        const pairs = Object.entries(tbl).map(([o, n]) => [prefix + o, prefix + n]);
+        if (!pairs.every(([, n]) => state.allCardsMap.has(n))) continue; // JSON antigo ainda em cache
+        pairs.forEach(([o, n]) => map.set(o, n));
+        pending.push(key);
       }
+    } catch (e) { console.warn("Migração de IDs: sem conexão para conferir as tabelas; fica para depois.", e); }
+    if (!map.size) { idMigrationRan = true; return; }
+
+    const DEL = deleteField();
+    let moved = 0;
+    // Traduz as chaves de um mapa de uma vez (trocas como 001 ↔ 001a funcionam).
+    // O que já está salvo no ID novo tem prioridade. Devolve só as mudanças.
+    const remap = (obj) => {
+      const out = {}, up = {};
+      for (const [k, v] of Object.entries(obj || {})) if (!map.has(k)) out[k] = v;
+      for (const [k, v] of Object.entries(obj || {})) {
+        if (!map.has(k)) continue;
+        const t = map.get(k);
+        if (out[t] === undefined) out[t] = v;
+        moved++;
+      }
+      for (const k of Object.keys(obj || {})) if (!(k in out)) up[k] = DEL;
+      for (const [k, v] of Object.entries(out)) if (obj[k] !== v) up[k] = v;
+      return { out, up };
+    };
+    const has = (o) => Object.keys(o).length > 0;
+
+    // 1) Álbuns
+    for (const colId of new Set([...map.keys()].map(colIdOf))) {
+      const snap = await getDoc(userDoc("collections", colId));
+      if (!snap.exists()) continue;
+      const { [COND_FIELD]: condData, ...owned } = snap.data() || {};
+      const a = remap(owned), c = remap(condData);
+      if (!has(a.up) && !has(c.up)) continue;
+      const up = { ...a.up };
+      if (has(c.up)) up[COND_FIELD] = c.up;
+      await setDoc(userDoc("collections", colId), up, { merge: true });
+      if (state.collections[colId]) setOwned(state.collections[colId], { ...a.out, [COND_FIELD]: c.out });
     }
     // 2) Coleções temáticas
-    for (const [tid, t] of Object.entries(state.thematicCollections || {})) {
-      const up = {};
-      const cards = remap(t.cards, {}), excluded = remap(t.excluded, {});
-      if (Object.keys(cards).length) up.cards = cards;
-      if (Object.keys(excluded).length) up.excluded = excluded;
+    const thematic = await getDocs(userCol("thematic_collections"));
+    for (const d of thematic.docs) {
+      const t = d.data() || {}, up = {};
+      const cards = remap(t.cards), excluded = remap(t.excluded);
+      if (has(cards.up)) up.cards = cards.up;
+      if (has(excluded.up)) up.excluded = excluded.up;
       if (t.cover && map.has(t.cover)) { up.cover = map.get(t.cover); moved++; }
-      if (Object.keys(up).length) await setDoc(userDoc("thematic_collections", tid), up, { merge: true });
+      if (has(up)) await setDoc(userDoc("thematic_collections", d.id), up, { merge: true });
     }
     // 3) Capas da Pokédex e dos Treinadores ({ nome: cardId })
-    for (const [colName, docName] of [["pokedex_prefs", "representatives"], ["trainer_prefs", "representatives"]]) {
-      if (idMigrationDone.has(colName)) continue;
-      const snap = await getDoc(userDoc(colName, docName));
-      idMigrationDone.add(colName);
+    for (const colName of ["pokedex_prefs", "trainer_prefs"]) {
+      const snap = await getDoc(userDoc(colName, "representatives"));
       const up = {};
       Object.entries(snap.exists() ? snap.data() : {}).forEach(([k, v]) => { if (map.has(v)) { up[k] = map.get(v); moved++; } });
-      if (Object.keys(up).length) await setDoc(userDoc(colName, docName), up, { merge: true });
+      if (has(up)) await setDoc(userDoc(colName, "representatives"), up, { merge: true });
     }
     // 4) "Adicionadas recentemente" (só neste aparelho)
     const recent = getRecent();
     if (recent.some(r => map.has(r.id))) {
       try { localStorage.setItem(recentKey(), JSON.stringify(recent.map(r => map.has(r.id) ? { ...r, id: map.get(r.id) } : r))); } catch {}
     }
+    // Marca as tabelas como aplicadas (não rodam de novo)
+    if (pending.length && state.user === user) {
+      await setDoc(userDoc("ui_prefs", "settings"), { idMigrations: Object.fromEntries(pending.map(k => [k, Date.now()])) }, { merge: true });
+    }
+    idMigrationRan = true;
     if (moved) {
       console.info(`Migração de IDs: ${moved} referência(s) atualizada(s).`);
       updateGlobalProgress(); renderAlbums();
@@ -3958,11 +3993,8 @@ async function migrateLegacyCardIds() {
     }
   } catch (err) {
     console.error("Erro ao migrar IDs de cartas:", err);
-  } finally {
-    migratingIds = false;
   }
 }
-
 
 // ════════════════════════════════════════════════════════════════════════════
 // CONDIÇÃO DAS CARTAS (M, NM, SP, MP, HP, D) — uma por cópia
