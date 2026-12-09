@@ -1,7 +1,9 @@
-const CACHE = "tcg-v17"; // troque (tcg-v8...) para forçar atualização do app
+const CACHE = "tcg-v18"; // troque (tcg-v8...) para forçar atualização do app
 const SHELL = ["./", "index.html", "tw.css", "style.css", "script.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "data/index.json"];
 // pokedex.json (~1 MB) NÃO entra no SHELL: só é baixado quando a aba Pokédex abre e, daí em diante, vem do cache.
-self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
+// cache: "reload" ignora o cache HTTP do navegador (o GitHub Pages manda guardar por 10 min);
+// sem isso, a versão nova podia ser instalada com o script.js antigo.
+self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" }))))); self.skipWaiting(); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => clients.claim())));
 
 // Estratégias:
@@ -21,7 +23,8 @@ self.addEventListener("fetch", e => {
 
   e.respondWith(caches.open(CACHE).then(async c => {
     const hit = await c.match(r, { ignoreSearch: mesmoSite && !dados });
-    const net = fetch(r).then(res => { if (res.ok || res.type === "opaque") c.put(r, res.clone()).catch(() => {}); return res; });
+    // Arquivos do próprio site: "no-cache" = sempre confere com o servidor (ETag), sem pegar cópia velha
+    const net = fetch(mesmoSite ? new Request(r.url, { cache: "no-cache", credentials: "same-origin" }) : r).then(res => { if (res.ok || res.type === "opaque") c.put(r, res.clone()).catch(() => {}); return res; });
 
     if (dados) {
       const timeout = new Promise(res => setTimeout(() => res(null), 2500));

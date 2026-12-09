@@ -959,6 +959,21 @@
   </div> <!-- FIM DO #main-content -->
 
   <script type="module" src="script.js"></script>
-  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      // Quando uma versão nova do app assume (troca de service worker), recarrega 1x para usá-la já
+      const hadController = !!navigator.serviceWorker.controller;
+      let reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!hadController || reloaded) return;
+        reloaded = true;
+        location.reload();
+      });
+      navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(reg => {
+        // Confere se há versão nova ao voltar para o app (ex.: celular que fica com a aba aberta)
+        document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") reg.update().catch(() => {}); });
+      });
+    }
+  </script>
 </body>
 </html>
