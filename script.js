@@ -363,7 +363,7 @@ function renderCopaTeams() {
           <span class="text-[11px] font-black ${pct === 100 ? 'text-emerald-400' : 'text-slate-200'} transition">
             ${ownedInTeam} / ${team.count}
           </span>
-          <span class="text-[9px] font-bold opacity-60 text-slate-400">${pct}%</span>
+          <span class="text-[11px] font-bold opacity-60 text-slate-400">${pct}%</span>
         </div>
       </div>
       <div class="mt-2 w-full h-1 bg-slate-700 rounded-full overflow-hidden">
@@ -1105,7 +1105,7 @@ function renderTcgFilter() {
   const total = Object.keys(state.collections).length;
   const mk = (id, label, icon, n) => {
     const active = state.tcgFilter === id;
-    return `<button type="button" data-tcg="${id}" class="tcg-filter-btn shrink-0 px-3 py-1.5 rounded-xl border text-[11px] font-semibold transition flex items-center gap-1.5 ${active ? "bg-sky-500 text-slate-950 border-sky-500" : "bg-slate-800/60 text-slate-300 border-slate-700 hover:border-sky-500"}"><i class="fa-solid ${icon}"></i>${label}<span class="opacity-60 font-mono text-[10px]">${n}</span></button>`;
+    return `<button type="button" data-tcg="${id}" class="tcg-filter-btn shrink-0 px-3 py-1.5 rounded-xl border text-[11px] font-semibold transition flex items-center gap-1.5 ${active ? "bg-sky-500 text-slate-950 border-sky-500" : "bg-slate-800/60 text-slate-300 border-slate-700 hover:border-sky-500"}"><i class="fa-solid ${icon}"></i>${label}<span class="opacity-80 font-mono text-[10px]">${n}</span></button>`;
   };
   bar.innerHTML = mk("all", "Todos", "fa-layer-group", total) +
     ids.map(id => { const t = tcgInfoOf(id); return mk(id, t.label, t.icon, counts[id]); }).join("");
@@ -1229,7 +1229,7 @@ function renderAlbums() {
       </div>
       <div class="album-body">
         <div class="flex items-start justify-between gap-2">
-          <h4 class="font-semibold text-[15px] text-white truncate" title="${escHTML(col.name)}">${escHTML(col.name)}</h4>
+          <h2 class="font-semibold text-[15px] text-white truncate" title="${escHTML(col.name)}">${escHTML(col.name)}</h2>
           <div class="flex items-center gap-1.5 shrink-0">${tcgBadge}${anoExibicao ? `<span class="text-xs text-slate-500 font-mono">${anoExibicao}</span>` : ''}</div>
         </div>
         <div class="flex items-end justify-between mt-2">
@@ -1325,11 +1325,11 @@ function renderCards() {
       <div class="card-container relative w-full aspect-[3/4] cursor-pointer transition">
          <img referrerpolicy="no-referrer" src="${card.Imagem}" alt="${escHTML(card.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
          <div class="absolute bottom-0 inset-x-0 p-2 bg-black/60 backdrop-blur-sm rounded-b-xl opacity-0 hover:opacity-100 transition text-center z-30">
-            <p class="text-[8px] font-bold truncate">${card.Pokemon}</p>
+            <p class="text-[10px] font-bold truncate">${card.Pokemon}</p>
          </div>
       </div>
       <div class="flex items-center justify-between w-full px-1 mt-1">
-         <span class="text-[9px] font-mono text-slate-400 flex items-center gap-1 min-w-0">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}${isOwned ? condBadge(col.cond?.[cardId]) : ''}</span>
+         <span class="text-[11px] font-mono text-slate-400 flex items-center gap-1 min-w-0">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}${isOwned ? condBadge(col.cond?.[cardId]) : ''}</span>
          <div class="flex items-center gap-2">
             ${tcgOf(card) === DEFAULT_TCG ? `<button class="text-amber-400 hover:text-amber-300 transition text-xs" data-fav title="Favoritar"><i class="fa-solid fa-star"></i></button>` : ''}
             <div class="pokeball-toggle ${isOwned ? 'active' : ''}"></div>
@@ -1402,7 +1402,7 @@ function renderPokedex() {
     }
 
     const card = document.createElement("button");
-    card.className = `relative flex flex-col items-center p-4 rounded-2xl border transition pokedex-card-bg ${hasAny ? 'border-slate-600' : 'opacity-70'}`;
+    card.className = `relative flex flex-col items-center p-4 rounded-2xl border transition pokedex-card-bg ${hasAny ? 'border-slate-600' : 'is-missing'}`;
     card.innerHTML = `
       <div class="absolute top-2 left-2 pokedex-number-badge ${hasAny ? '' : '!bg-slate-700 !text-slate-400'}">#${String(species.id).padStart(3, '0')}</div>
       <div class="w-[137px] h-[205px] mb-3 flex items-center justify-center relative mx-auto">
@@ -1501,7 +1501,7 @@ function renderTrainers() {
           : '<i class="fa-solid fa-lock absolute -bottom-1 -right-1 text-slate-400 text-sm bg-slate-900 rounded-full p-1"></i>'}
       </div>
       <p class="text-[11px] font-black uppercase text-center truncate w-full tracking-wider ${hasAny ? 'text-slate-100' : 'text-slate-400'}">${name}</p>
-      <p class="text-[9px] font-bold ${hasAny ? 'text-amber-400' : 'text-slate-400'}">${ownedCards.length} de ${cards.length} Cartas</p>
+      <p class="text-[11px] font-bold ${hasAny ? 'text-amber-400' : 'text-slate-400'}">${ownedCards.length} de ${cards.length} Cartas</p>
     `;
 
     cardEl.onclick = () => openTrainersModal(name);
@@ -1541,10 +1541,10 @@ function openTrainersModal(trainerName) {
          </div>
       </div>
       <div class="space-y-1">
-        <p class="text-[9px] text-slate-100 font-bold truncate" title="${card.Pokemon}">${card.Pokemon}</p>
-        <p class="text-[8px] text-amber-400 font-medium truncate uppercase tracking-wider italic opacity-80">${card.Coleção}</p>
+        <p class="text-[11px] text-slate-100 font-bold truncate" title="${card.Pokemon}">${card.Pokemon}</p>
+        <p class="text-[10px] text-amber-400 font-medium truncate uppercase tracking-wider italic opacity-80">${card.Coleção}</p>
         <div class="flex items-center justify-between pt-1">
-          <span class="text-[8px] text-slate-400 font-mono">#${card.Número}</span>
+          <span class="text-[10px] text-slate-400 font-mono">#${card.Número}</span>
           <div class="pokeball-toggle sm ${isOwned ? 'active' : ''}"></div>
         </div>
       </div>
@@ -1667,10 +1667,10 @@ function openPokedexModal(species) {
          </div>
       </div>
       <div class="space-y-1">
-        <p class="text-[9px] text-slate-100 font-bold truncate">${card.Pokemon}</p>
-        <p class="text-[8px] text-sky-400 font-medium truncate uppercase tracking-wider italic opacity-80">${card.Coleção}</p>
+        <p class="text-[11px] text-slate-100 font-bold truncate">${card.Pokemon}</p>
+        <p class="text-[10px] text-sky-400 font-medium truncate uppercase tracking-wider italic opacity-80">${card.Coleção}</p>
         <div class="flex items-center justify-between pt-1">
-          <span class="text-[8px] text-slate-400 font-mono">#${card.Número}</span>
+          <span class="text-[10px] text-slate-400 font-mono">#${card.Número}</span>
           <div class="pokeball-toggle sm ${isOwned ? 'active' : ''}"></div>
         </div>
       </div>
@@ -2698,12 +2698,12 @@ function renderizarResultadosTCGdex(todasAsCartas) {
         
         cardElement.innerHTML = `
             <div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden shadow-lg">
-                <span class="absolute top-2 right-2 px-1.5 py-0.5 text-[9px] font-black rounded backdrop-blur-md z-20 ${color}">
+                <span class="absolute top-2 right-2 px-1.5 py-0.5 text-[11px] font-black rounded backdrop-blur-md z-20 ${color}">
                     ${label}
                 </span>
 
                 ${jaCadastrada ? `
-                <span class="absolute top-2 left-2 px-1.5 py-0.5 text-[9px] font-black rounded backdrop-blur-md z-20 bg-emerald-500 text-slate-950 border border-emerald-400 flex items-center gap-1 shadow">
+                <span class="absolute top-2 left-2 px-1.5 py-0.5 text-[11px] font-black rounded backdrop-blur-md z-20 bg-emerald-500 text-slate-950 border border-emerald-400 flex items-center gap-1 shadow">
                     <i class="fa-solid fa-circle-check"></i> Cadastrada
                 </span>
                 ` : ''}
@@ -2720,9 +2720,9 @@ function renderizarResultadosTCGdex(todasAsCartas) {
             
             <div class="w-full px-1 text-center">
                 <p class="text-[10px] font-bold text-slate-200 truncate" title="${carta.name}">
-                    ${carta.name} ${carta.idiomaObj.codigo === 'ja' && nomePokemonParaImportar !== carta.name ? `<span class="text-[8px] text-slate-400 font-normal">(${nomePokemonParaImportar})</span>` : ''}
+                    ${carta.name} ${carta.idiomaObj.codigo === 'ja' && nomePokemonParaImportar !== carta.name ? `<span class="text-[10px] text-slate-400 font-normal">(${nomePokemonParaImportar})</span>` : ''}
                 </p>
-                <p class="text-[9px] font-mono text-slate-400 truncate" title="${nomeColecao}">${nomeColecao} #${carta.localId || '0'}</p>
+                <p class="text-[11px] font-mono text-slate-400 truncate" title="${nomeColecao}">${nomeColecao} #${carta.localId || '0'}</p>
             </div>
         `;
 
@@ -3134,7 +3134,7 @@ function renderThematicCards() {
             <img referrerpolicy="no-referrer" src="${cardObj.Imagem}" alt="${escHTML(cardObj.Pokemon)}" width="245" height="342" class="w-full h-full object-cover rounded-xl border ${isOwned ? 'border-indigo-500/50' : 'border-slate-800'}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
         </div>
         <div class="flex items-center justify-between w-full px-1">
-            <span class="text-[9px] font-mono text-slate-400">#${cardObj.Número}</span>
+            <span class="text-[11px] font-mono text-slate-400">#${cardObj.Número}</span>
             <div class="pokeball-toggle ${isOwned ? 'active' : ''}" title="${isOwned ? 'Tenho' : 'Não tenho'}"></div>
         </div>
         <button class="cover-thematic-btn absolute -top-2 -left-2 w-8 h-8 rounded-full shadow-lg transition flex items-center justify-center text-[12px] z-40 border-2 border-slate-900 ${cardId === coverNow ? 'bg-amber-400 text-slate-950' : 'bg-slate-700 text-slate-300 hover:bg-amber-400 hover:text-slate-950'}" title="${cardId === coverNow ? 'Capa da coleção' : 'Definir como capa'}">
@@ -3729,7 +3729,7 @@ function renderHomeNow() {
       const id = c.name.replace(/[\s/]/g, "").toLowerCase();
       return `<li><button type="button" class="w-full flex items-center gap-3 p-2 -mx-2 rounded-xl hover:bg-white/5 transition text-left" ${state.collections[id] ? `data-open-col="${escHTML(id)}"` : "disabled"}>
         <span class="w-11 h-11 rounded-xl ${up ? "bg-emerald-500/10 border-emerald-500/30 text-emerald-300" : "bg-slate-800/70 border-slate-700 text-slate-300"} border flex flex-col items-center justify-center shrink-0 font-display leading-none">
-          ${up ? `<b class="text-sm">${days}</b><span class="text-[8px] uppercase mt-0.5">dias</span>` : `<i class="fa-solid fa-box-open text-xs"></i>`}
+          ${up ? `<b class="text-sm">${days}</b><span class="text-[10px] uppercase mt-0.5">dias</span>` : `<i class="fa-solid fa-box-open text-xs"></i>`}
         </span>
         <span class="min-w-0 flex-1"><span class="block text-sm font-semibold text-slate-100 truncate">${escHTML(c.name)}</span><span class="block text-[11px] text-slate-500">${up ? "chega em " : "lançado em "}${fmt(c.dataLancamento)}${c.codigo ? ` · ${escHTML(c.codigo)}` : ""}</span></span>
       </button></li>`;
