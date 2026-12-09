@@ -2014,8 +2014,8 @@ async function ligaPrintedTotal(card) {
   } catch {}
   return (ligaTotalCache[card.Coleção] = total);
 }
-// "001" → "1" (a Liga não usa zeros à esquerda); códigos como "TG05" ficam como estão
-const ligaNum = (n) => /^\d+$/.test(n) ? String(parseInt(n, 10)) : n;
+// Mantém o número como está na carta ("001"); o total segue a mesma largura ("001/165", "005/086")
+const ligaTotal = (num, total) => /^\d+$/.test(num) ? String(total).padStart(num.length, "0") : String(total);
 
 async function ligaUrl(card) {
   const liga = TCGS[tcgOf(card)]?.liga;
@@ -2028,7 +2028,7 @@ async function ligaUrl(card) {
   if (!num) return search;
   if (!total) total = await ligaPrintedTotal(card);
   if (!total) return search;
-  const q = `${name} (${ligaNum(num)}/${ligaNum(String(total))})`;
+  const q = `${name} (${num}/${ligaTotal(num, total)})`;
   return { name: liga.name, url: `${base}card&tipo=1&card=${encodeURIComponent(q).replace(/%20/g, "+").replace(/\(/g, "%28").replace(/\)/g, "%29")}` };
 }
 async function renderLigaLink(card) {
