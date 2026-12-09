@@ -76,7 +76,7 @@
     "name": "Escarlate e violeta PROMO",
     "codigo": "SVP",
     "dataLancamento": "2023-03-31",
-    "arquivo": "escarlate_e_violeta_promo.json",
+    "arquivo": "Escarlate_e_Violeta_Promos.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/global/logos/pt-br/sv01.png",
     "totalCartas": 225
   },
@@ -169,6 +169,15 @@
     "arquivo": "mega_evolution_promos.json",
     "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/me-expansions/me01/logo/pt-br/me01-logo.png",
     "totalCartas": 153
+  },
+  {
+    "id": "Mega_Evolution_Promos_JP",
+    "name": "Mega Evolution Promos (JP)",
+    "codigo": "MEP",
+    "dataLancamento": "2025-09-01",
+    "arquivo": "Mega_Evolution_Promos_JP.json",
+    "logo": "https://d1i787aglh9bmb.cloudfront.net/assets/img/me-expansions/me01/logo/pt-br/me01-logo.png",
+    "totalCartas": 175
   },
   {
     "id": "megaevolução",
