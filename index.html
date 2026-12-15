@@ -137,6 +137,7 @@
         <button data-view="home" class="view-tab side-link"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Início</span></button>
         <button data-view="albums" class="view-tab side-link"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>Álbuns</span><span class="side-count" data-count="albums"></span></button>
         <button data-view="custom-col" class="view-tab side-link"><i class="fa-solid fa-star" aria-hidden="true"></i><span>Minhas Coleções</span><span class="side-count" data-count="thematic"></span></button>
+        <button data-view="binders" class="view-tab side-link"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>Binders</span><span class="side-count" data-count="binders"></span></button>
         <p class="nav-label">Explorar</p>
         <button data-view="pokedex" class="view-tab side-link"><i class="fa-solid fa-circle-half-stroke rotate-90" aria-hidden="true"></i><span>Pokédex</span></button>
         <button data-view="trainers" class="view-tab side-link"><i class="fa-solid fa-id-badge" aria-hidden="true"></i><span>Treinadores</span></button>
@@ -391,6 +392,10 @@
                 <option value="D">D · Damaged</option>
                 <option value="none">Sem condição definida</option>
               </select>
+              <div class="seg view-toggle" data-view-key="album" role="group" aria-label="Modo de visualização">
+                <button type="button" data-mode="grid" aria-pressed="true"><i class="fa-solid fa-table-cells" aria-hidden="true"></i>Grade</button>
+                <button type="button" data-mode="binder" aria-pressed="false"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Binder</button>
+              </div>
               <div class="relative flex-1 md:max-w-xs md:ml-auto">
                 <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-xs" aria-hidden="true"></i>
                 <input type="text" id="card-search" aria-label="Buscar carta" placeholder="Buscar carta ou nº…" class="input input-sm pl-9">
@@ -430,6 +435,11 @@
               </div>
             </div>
 
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <div class="seg view-toggle" data-view-key="pokedex" role="group" aria-label="Modo de visualização">
+                <button type="button" data-mode="grid" aria-pressed="true"><i class="fa-solid fa-table-cells" aria-hidden="true"></i>Grade</button>
+                <button type="button" data-mode="binder" aria-pressed="false"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Binder</button>
+              </div>
             <div class="flex bg-slate-800 p-1 rounded-xl">
               <button data-filter="all" class="pokedex-filter-btn px-4 py-1.5 rounded-lg text-[10px] font-bold uppercase transition bg-slate-600 text-white shadow">
                 Todos
@@ -440,6 +450,7 @@
               <button data-filter="missing" class="pokedex-filter-btn px-4 py-1.5 rounded-lg text-[10px] font-bold uppercase text-slate-400 hover:text-white transition">
                 Falta
               </button>
+            </div>
             </div>
           </div>
         </header>
@@ -527,14 +538,53 @@
               </button>
             </div>
           </header>
-          <div class="relative">
+          <div class="flex flex-col sm:flex-row gap-2">
+          <div class="seg view-toggle" data-view-key="thematic" role="group" aria-label="Modo de visualização">
+                <button type="button" data-mode="grid" aria-pressed="true"><i class="fa-solid fa-table-cells" aria-hidden="true"></i>Grade</button>
+                <button type="button" data-mode="binder" aria-pressed="false"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Binder</button>
+              </div>
+          <div class="relative flex-1">
             <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
             <input id="thematic-search" type="text" placeholder="Buscar por nome, coleção ou nº..." class="w-full bg-slate-900 border border-slate-700 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white outline-none focus:border-indigo-500 transition">
+          </div>
           </div>
           <div id="thematic-cards-grid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-4"></div>
         </section>
       </section>
   
+      <!-- VISÃO: BINDERS PERSONALIZADOS (MÉTODO MICHI) -->
+      <section id="view-binders" class="hidden space-y-5">
+        <div id="binders-home" class="space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <p class="eyebrow">Método Michi · 4×3</p>
+              <h1 class="page-title">Binders</h1>
+              <p class="text-sm text-slate-400 mt-1 max-w-xl">Monte cada página como uma vitrine: cartas, artes que ocupam vários bolsos e espaços vazios de propósito.</p>
+            </div>
+            <button id="btn-new-binder" type="button" class="btn-gold px-4 py-2.5 text-sm shrink-0"><i class="fa-solid fa-plus" aria-hidden="true"></i>Novo binder</button>
+          </div>
+          <div id="binders-list" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5"></div>
+        </div>
+        <section id="binder-detail" class="hidden space-y-4">
+          <header class="panel p-5">
+            <button id="close-binder" type="button" class="back-btn"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>Binders</button>
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mt-2">
+              <div class="min-w-0">
+                <p id="binder-meta" class="eyebrow"></p>
+                <h1 id="binder-title" class="font-display text-3xl font-bold uppercase tracking-wide text-white truncate"></h1>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <button id="btn-binder-edit" type="button" class="btn-outline" aria-pressed="false"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i><span>Editar páginas</span></button>
+                <button id="btn-binder-rename" type="button" class="btn-outline"><i class="fa-solid fa-pen" aria-hidden="true"></i>Renomear</button>
+                <button id="btn-binder-delete" type="button" class="btn-outline"><i class="fa-solid fa-trash" aria-hidden="true"></i>Excluir</button>
+              </div>
+            </div>
+            <p id="binder-edit-hint" class="hidden text-xs text-slate-400 mt-3"><i class="fa-solid fa-circle-info mr-1" aria-hidden="true"></i>Toque num bolso para colocar uma carta ou uma arte. Bolsos sem nada mostram o fundo da página (espaço vazio de propósito).</p>
+          </header>
+          <div id="binder-stage" class="binder-host"></div>
+        </section>
+      </section>
+
       <!-- VISÃO: TREINADORES & ITENS (AGRUPADOS COMO A POKEDEX) -->
       <section id="view-trainers" class="hidden space-y-6">
         <header class="page-header border border-slate-800 bg-slate-900 rounded-2xl p-4 sm:p-6 flex flex-col gap-4 sm:gap-6">
@@ -943,6 +993,7 @@
         <button id="more-btn" type="button" class="bottom-link" aria-haspopup="true" aria-expanded="false"><i class="fa-solid fa-grip"></i><span>Mais</span></button>
       </div>
       <div id="more-menu" class="hidden absolute bottom-full right-3 mb-3 w-56 rounded-2xl border border-slate-800 bg-slate-900/95 backdrop-blur-xl p-2 shadow-2xl">
+        <button data-view="binders" class="view-tab side-link"><i class="fa-solid fa-book-open"></i><span>Binders</span></button>
         <button data-view="trainers" class="view-tab side-link"><i class="fa-solid fa-id-badge"></i><span>Treinadores</span></button>
         <button data-view="tcgdex" class="view-tab side-link"><i class="fa-solid fa-globe"></i><span>TCGdex</span></button>
         <button data-view="copa" class="view-tab side-link"><i class="fa-solid fa-futbol"></i><span>Copa 2026</span></button>

@@ -100,6 +100,8 @@ const state = {
   trainerRepresentatives: {},        // <-- Guarda a carta de capa/favorita de cada Treinador
   cardsJson: [],                     // <-- Cartas já carregadas (base para indexar por espécie sob demanda)
   speciesIndexed: false,             // <-- A Pokédex (pokedex.json) já foi baixada e as cartas indexadas?
+  binders: {},                       // <-- Binders personalizados (método Michi) { id: { name, pages: [...] } }
+  currentBinder: null,               // <-- Binder aberto
 };
 
 // ── Caminhos do Firestore do usuário logado (antes repetidos em ~24 lugares) ──
@@ -641,6 +643,7 @@ onAuthStateChanged(auth, (user) => {
     attachPokedexPrefsListener();
     attachCopaListener(); 
     attachThematicListener(); 
+    attachBindersListener();
     attachTrainerPrefsListener(); // <-- Adicione esta linha
   } else {
     if (valueRun) valueRun.cancelled = true;
@@ -656,21 +659,22 @@ onAuthStateChanged(auth, (user) => {
 });
 
 // --- NAVEGAÇÃO ---
-const VIEWS = ["home", "albums", "pokedex", "trainers", "copa", "tcgdex", "custom-col"];
-const VIEW_TITLES = { home: "Início", albums: "Álbuns", pokedex: "Pokédex", trainers: "Treinadores", copa: "Copa 2026", tcgdex: "TCGdex", "custom-col": "Minhas Coleções" };
+const VIEWS = ["home", "albums", "pokedex", "trainers", "copa", "tcgdex", "custom-col", "binders"];
+const VIEW_TITLES = { home: "Início", albums: "Álbuns", pokedex: "Pokédex", trainers: "Treinadores", copa: "Copa 2026", tcgdex: "TCGdex", "custom-col": "Minhas Coleções", binders: "Binders" };
 
 // ── Rotas no endereço (#pokedex, #albums/151…): F5 e o botão "voltar" do celular mantêm a tela ──
 const SESSION_FLAG = "pm_session_v1";
 function readRoute() {
   const [view, album] = decodeURIComponent(location.hash.replace(/^#\/?/, "")).split("/");
-  return { view: VIEWS.includes(view) ? view : "home", album: view === "albums" && album ? album : null };
+  return { view: VIEWS.includes(view) ? view : "home", album: view === "albums" && album ? album : null, binder: view === "binders" && album ? album : null };
 }
 function setRoute(route) {
   const h = "#" + route;
   if (location.hash !== h) history.pushState(null, "", h);
 }
-function applyRoute({ view, album }) {
+function applyRoute({ view, album, binder }) {
   switchView(view, { push: false });
+  if (view === "binders") { if (binder) openBinder(binder, { push: false }); else closeBinder({ push: false }); return; }
   if (view !== "albums") return;
   if (album) {
     if (state.collections[album]) openCollection(album, { push: false });
@@ -688,7 +692,7 @@ window.addEventListener("popstate", () => applyRoute(readRoute()));
 function switchView(view, { push = true } = {}) {
   if (!VIEWS.includes(view)) view = "home";
   state.currentView = view;
-  if (push) setRoute(view === "albums" && state.currentCollection ? `albums/${state.currentCollection}` : view);
+  if (push) setRoute(view === "albums" && state.currentCollection ? `albums/${state.currentCollection}` : view === "binders" && state.currentBinder ? `binders/${state.currentBinder}` : view);
   window.scrollTo({ top: 0, behavior: 'instant' });
   document.querySelectorAll(".view-tab").forEach(t => {
     const on = t.dataset.view === view;
@@ -703,7 +707,7 @@ function switchView(view, { push = true } = {}) {
   const pt = $("#page-title"); if (pt) pt.textContent = VIEW_TITLES[view];
   document.title = `${VIEW_TITLES[view]} · PokeManager`;
   $("#more-menu")?.classList.add("hidden");
-  $("#more-btn")?.classList.toggle("is-active", ["trainers", "copa", "tcgdex"].includes(view));
+  $("#more-btn")?.classList.toggle("is-active", ["trainers", "copa", "tcgdex", "binders"].includes(view));
 
   if (view === "home") {
     renderHome();
@@ -715,6 +719,8 @@ function switchView(view, { push = true } = {}) {
     renderCopaTeams();
   } else if (view === "tcgdex") {
     ensurePokedex().catch(() => {}); // nomes japoneses ↔ inglês dependem da Pokédex
+  } else if (view === "binders") {
+    renderBindersView();
   } else if (view === "custom-col") {
     renderThematicAlbums();
     // A ordenação das cartas temáticas usa o nº da Pokédex: carrega em segundo plano e redesenha
@@ -1333,8 +1339,16 @@ function renderCards() {
   const meta = metaOf(state.currentCollection), dm = $("#details-meta");
   if (dm) dm.textContent = [meta.codigo, meta.dataLancamento && new Date(meta.dataLancamento + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" }), tcgInfoOf(col.tcg || DEFAULT_TCG).label].filter(Boolean).join(" · ");
   document.querySelector("#details-subtitle").textContent = `${col.owned.size} de ${col.cards.length} obtidas · ${pctCol}%${col.owned.size < col.cards.length ? ` · faltam ${col.cards.length - col.owned.size}` : " · completo! 🏆"}`;
-  if (!filtered.length) grid.innerHTML = `<div class="col-span-full py-16 text-center text-slate-400 text-sm"><i class="fa-solid fa-magnifying-glass text-3xl text-slate-600 mb-3 block"></i>Nenhuma carta com esse filtro.</div>`;
   document.querySelector("#details-progress-bar").style.width = `${(col.owned.size / col.cards.length) * 100}%`;
+  if (viewModeOf("album") === "binder") {
+    renderBinderView(grid, "album:" + state.currentCollection, filtered.map(card => {
+      const id = cardIdOf(card), has = col.owned.has(id);
+      return { img: card.Imagem, title: `${card.Pokemon} · #${card.Número}`, owned: has, tag: has ? "" : `#${card.Número}`, onClick: () => openModal(card, id, col.owned.has(id)) };
+    }), { emptyText: "Nenhuma carta com esse filtro.", sig: [state.cardFilter, state.condFilter, state.searchQuery].join("|") });
+    return;
+  }
+  showGrid(grid);
+  if (!filtered.length) grid.innerHTML = `<div class="col-span-full py-16 text-center text-slate-400 text-sm"><i class="fa-solid fa-magnifying-glass text-3xl text-slate-600 mb-3 block"></i>Nenhuma carta com esse filtro.</div>`;
   // DocumentFragment renderiza tudo de uma só vez (sem lag no DOM)
   const fragment = document.createDocumentFragment();
   filtered.forEach(card => {
@@ -1406,6 +1420,17 @@ function renderPokedex() {
     return !(state.pokedexFilter === "owned" && !has) && !(state.pokedexFilter === "missing" && has);
   });
 
+  if (viewModeOf("pokedex") === "binder") {
+    renderBinderView(grid, "pokedex", filtered.map(species => {
+      const name = species.name.english, owned = ownedOf(name), num = `#${String(species.id).padStart(3, "0")}`;
+      const fav = owned.find(c => cardIdOf(c) === state.representatives[name]);
+      return owned.length
+        ? { img: (fav || owned[0]).Imagem, title: `${num} ${speciesLabel(species)} · ${owned.length} ${owned.length === 1 ? "carta" : "cartas"}`, owned: true, onClick: () => openPokedexModal(species) }
+        : { img: `https://repositorio.sbrauble.com/arquivos/up/pokedex/${species.id}.svg`, contain: true, title: `${num} ${speciesLabel(species)}`, owned: false, tag: num, onClick: () => openPokedexModal(species) };
+    }), { emptyText: "Nenhum Pokémon encontrado com estes filtros.", sig: [state.pokedexFilter, state.pokedexSearch].join("|") });
+    return;
+  }
+  showGrid(grid);
   if (!filtered.length) {
     grid.innerHTML = `<div class="col-span-full py-10 text-center text-slate-400 text-sm">Nenhum Pokémon encontrado com estes filtros.</div>`;
     return;
@@ -1760,6 +1785,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
     if (state.currentView === 'trainers') renderTrainers();
     if (state.currentView === 'pokedex') renderPokedex();
     if (!silent && state.currentView === 'custom-col' && state.currentThematicCollection) renderThematicCards();
+    if (state.currentView === 'binders') renderBindersView();
   } catch (error) {
     // Se falhar, reverte o estado local
     if (state.collections[colId]) {
@@ -3104,6 +3130,9 @@ function renderThematicCards() {
     const grid = $("#thematic-cards-grid"); 
     if (!grid) return;
     grid.innerHTML = "";
+    const binderMode = viewModeOf("thematic") === "binder";
+    const binderSlots = [];
+    showGrid(grid); // o modo binder, se ativo, esconde a grade de novo no fim
     
     const colData = state.thematicCollections[state.currentThematicCollection];
     if (!colData || !colData.cards) return;
@@ -3159,6 +3188,11 @@ function renderThematicCards() {
         // Busca: todas as palavras digitadas precisam aparecer no nome, na coleção ou no número
         const hay = normChar(`${cardObj.Pokemon} ${cardObj.Coleção} ${cardObj.Número}`);
         if (!normChar(state.thematicSearch).split(" ").filter(Boolean).every(t => hay.includes(t))) return;
+        if (binderMode) {
+            binderSlots.push({ img: cardObj.Imagem, title: `${cardObj.Pokemon} · ${cardObj.Coleção} #${cardObj.Número}`, owned: !!isOwned, tag: isOwned ? "" : `#${cardObj.Número}`,
+                onClick: () => openModal(cardObj, cardId, !!state.collections[realColId]?.owned.has(cardId)) });
+            return;
+        }
 
         const container = document.createElement("div");
         container.className = `flex flex-col gap-2 items-center bg-slate-900/40 p-2 rounded-2xl border ${isOwned ? 'border-indigo-500/50 hover:border-indigo-400' : 'border-slate-800'} transition relative`;
@@ -3246,6 +3280,10 @@ function renderThematicCards() {
         };
         fragment.appendChild(container);
     });
+    if (binderMode) {
+        renderBinderView(grid, "thematic:" + state.currentThematicCollection, binderSlots, { emptyText: "Nenhuma carta encontrada para essa busca.", sig: state.thematicSearch });
+        return;
+    }
     if (!fragment.childNodes.length) { grid.innerHTML = `<p class="col-span-full text-center text-slate-400 py-10">Nenhuma carta encontrada para essa busca.</p>`; return; }
     grid.appendChild(fragment);
 }
@@ -3396,7 +3434,7 @@ async function setCardQty(cardId, n) {
     if (kept.length) col.cond[cardId] = kept; else delete col.cond[cardId];
     update[COND_FIELD] = { [cardId]: kept.length ? kept : deleteField() };
   }
-  updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards();
+  updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards(); if (state.currentView === "binders") renderBindersView();
   try { await setDoc(userDoc("collections", colId), update, { merge: true }); }
   catch { showToast("Erro ao salvar a quantidade.", "error"); }
 }
@@ -3610,6 +3648,8 @@ function updateSidebarCounts() {
   if (a) a.textContent = Object.keys(state.collections).length || "";
   const t = document.querySelector('[data-count="thematic"]');
   if (t) t.textContent = Object.keys(state.thematicCollections || {}).length || "";
+  const b = document.querySelector('[data-count="binders"]');
+  if (b) b.textContent = Object.keys(state.binders || {}).length || "";
 }
 
 // ── Atividade recente (guardada neste aparelho) ──
@@ -3890,7 +3930,6 @@ document.addEventListener("keydown", (e) => {
 // As cartas começam a baixar já (não esperam o login). Se este aparelho já tem sessão,
 // o painel aparece direto na aba do endereço, sem piscar a tela de login.
 getStaticCards().then((cards) => { if (!state.cardsJson && cards.length) processTCGJson(cards); });
-if (document.documentElement.classList.contains("has-session")) applyRoute(readRoute());
 
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -4158,3 +4197,644 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("[data-theme-toggle]")) setTheme(currentTheme() === "dark" ? "light" : "dark");
 });
 applyTheme(currentTheme());
+
+
+// ════════════════════════════════════════════════════════════════════════════
+// MODO BINDER 4x3 — mostra álbum, Pokédex e Minhas Coleções como um fichário
+//  • 12 bolsos por página (4 colunas × 3 linhas); 2 páginas lado a lado em telas largas
+//  • a escolha Grade/Binder fica salva por aba (localStorage "pm_view:<aba>")
+// ════════════════════════════════════════════════════════════════════════════
+const BINDER_COLS = 4, BINDER_ROWS = 3, BINDER_SLOTS = BINDER_COLS * BINDER_ROWS;
+const binderWide = matchMedia("(min-width: 1024px)");
+const binderPage = {};          // página atual por lista (ex.: "album:151") — 1ª página da dupla
+const binderRerender = {};      // como redesenhar cada aba (trocar de modo, girar o celular…)
+
+const viewModeOf = (key) => { try { return localStorage.getItem("pm_view:" + key) === "binder" ? "binder" : "grid"; } catch { return "grid"; } };
+function setViewMode(key, mode) {
+  try { localStorage.setItem("pm_view:" + key, mode); } catch {}
+  paintViewToggles();
+  binderRerender[key]?.();
+}
+function paintViewToggles() {
+  document.querySelectorAll(".view-toggle").forEach(t => {
+    const mode = viewModeOf(t.dataset.viewKey);
+    t.querySelectorAll("button").forEach(b => {
+      const on = b.dataset.mode === mode;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+  });
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest(".view-toggle button");
+  if (b) setViewMode(b.closest(".view-toggle").dataset.viewKey, b.dataset.mode);
+});
+
+// Volta a grade normal (esconde o binder que estiver ao lado dela)
+function showGrid(grid) {
+  grid.classList.remove("hidden");
+  const host = grid.nextElementSibling;
+  if (host?.classList.contains("binder-host")) host.classList.add("hidden");
+}
+function binderHostFor(grid) {
+  let host = grid.nextElementSibling;
+  if (!host?.classList.contains("binder-host")) {
+    host = document.createElement("div");
+    host.className = "binder-host";
+    grid.after(host);
+    attachBinderSwipe(host);
+  }
+  grid.classList.add("hidden");
+  host.classList.remove("hidden");
+  return host;
+}
+
+// Navegação: setas e seletor de página; devolve o HTML da barra
+function binderNavHTML(first, pages, perSpread) {
+  const last = Math.min(pages, first + perSpread);
+  const label = perSpread > 1 && last > first + 1 ? `Páginas ${first + 1}–${last}` : `Página ${first + 1}`;
+  const opts = [];
+  for (let p = 0; p < pages; p += perSpread) opts.push(`<option value="${p}" ${p === first ? "selected" : ""}>${perSpread > 1 && p + 1 < pages ? `${p + 1}–${p + 2}` : p + 1}</option>`);
+  return `<div class="binder-nav">
+    <button type="button" class="icon-btn" data-turn="-1" aria-label="Página anterior" ${first <= 0 ? "disabled" : ""}><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <label class="text-sm text-slate-300 flex items-center gap-2"><span class="sr-only">${label}</span>
+      <select class="input input-sm" data-goto-page aria-label="Ir para a página">${opts.join("")}</select>
+      <span class="text-slate-400">de ${pages}</span></label>
+    <button type="button" class="icon-btn" data-turn="1" aria-label="Próxima página" ${first + perSpread >= pages ? "disabled" : ""}><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+  </div>`;
+}
+
+/**
+ * Desenha uma lista como binder.
+ * slots: [{ img, title, owned (true/false/undefined), tag, onClick }]
+ * key: identifica a lista (guarda a página); viewKey: a aba (para redesenhar)
+ */
+const binderSig = {};
+function renderBinderView(grid, key, slots, { emptyText = "Nada para mostrar.", sig = "" } = {}) {
+  const host = binderHostFor(grid);
+  if (binderSig[key] !== sig) { binderSig[key] = sig; binderPage[key] = 0; }
+  const perSpread = binderWide.matches ? 2 : 1;
+  const pages = Math.max(1, Math.ceil(slots.length / BINDER_SLOTS));
+  let first = Math.min(binderPage[key] || 0, pages - 1);
+  first -= first % perSpread;
+  binderPage[key] = first;
+
+  if (!slots.length) { host.innerHTML = `<div class="py-16 text-center text-slate-400 text-sm">${emptyText}</div>`; return; }
+
+  const pageHTML = (p, side) => {
+    if (p >= pages) return `<div class="binder-page is-${side} is-blank" aria-hidden="true"></div>`;
+    const cells = [];
+    for (let i = 0; i < BINDER_SLOTS; i++) {
+      const s = slots[p * BINDER_SLOTS + i];
+      if (!s) { cells.push(`<div class="pocket is-nocard" aria-hidden="true"></div>`); continue; }
+      const idx = p * BINDER_SLOTS + i;
+      cells.push(`<button type="button" class="pocket${s.owned === false ? " is-missing" : ""}" data-click="${idx}" title="${escHTML(s.title)}" aria-label="${escHTML(s.title)}${s.owned === false ? " (não tenho)" : ""}">
+        ${s.tag ? `<span class="pocket-tag">${escHTML(s.tag)}</span>` : ""}
+        <img referrerpolicy="no-referrer" src="${escHTML(s.img)}" alt=""${s.contain ? ' class="pocket-contain"' : ""} loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+        ${s.owned === true && s.check ? `<i class="fa-solid fa-circle-check pocket-check" aria-hidden="true"></i>` : ""}
+      </button>`);
+    }
+    return `<section class="binder-page is-${side}" aria-label="Página ${p + 1}"><div class="binder-grid">${cells.join("")}</div></section>`;
+  };
+  const turnFrom = host.dataset.turn || "0";
+  host.dataset.turn = "0";
+  host.innerHTML = `
+    <div class="binder binder-turn" style="--turn-from:${turnFrom}px">
+      ${pageHTML(first, perSpread > 1 ? "left" : "single")}
+      ${perSpread > 1 ? `<div class="binder-spine" aria-hidden="true"></div>${pageHTML(first + 1, "right")}` : ""}
+    </div>
+    ${pages > perSpread ? binderNavHTML(first, pages, perSpread) : ""}`;
+
+  const go = (to, dir = 0) => {
+    const max = (pages - 1) - ((pages - 1) % perSpread);
+    const next = Math.max(0, Math.min(max, to));
+    if (next === binderPage[key]) return;
+    binderPage[key] = next;
+    host.dataset.turn = String(dir * 24);
+    renderBinderView(grid, key, slots, { emptyText, sig });
+  };
+  host._turn = (dir) => go(binderPage[key] + dir * perSpread, dir);
+  host.querySelectorAll("[data-turn]").forEach(b => b.onclick = () => host._turn(+b.dataset.turn));
+  host.querySelector("[data-goto-page]")?.addEventListener("change", (e) => go(+e.target.value));
+  host.querySelectorAll("[data-click]").forEach(b => b.onclick = () => slots[+b.dataset.click]?.onClick?.());
+}
+
+// Deslizar o dedo vira a página
+function attachBinderSwipe(host) {
+  let x0 = null, y0 = 0;
+  host.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  host.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    x0 = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) host._turn?.(dx < 0 ? 1 : -1);
+  }, { passive: true });
+}
+// Setas do teclado viram a página do binder visível
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+  if (e.target.closest?.("input, textarea, select, [contenteditable]") || document.querySelector('[role="dialog"].flex')) return;
+  const host = [...document.querySelectorAll(".binder-host:not(.hidden)")].find(h => h.offsetParent);
+  if (host?._turn) { e.preventDefault(); host._turn(e.key === "ArrowRight" ? 1 : -1); }
+});
+// Mudou de 1 para 2 páginas (girou o celular, redimensionou): redesenha a aba aberta
+binderWide.addEventListener("change", () => {
+  const key = { albums: "album", pokedex: "pokedex", "custom-col": "thematic", binders: "binders" }[state.currentView];
+  binderRerender[key]?.();
+});
+
+binderRerender.album = () => { if (state.currentCollection) renderCards(); };
+binderRerender.pokedex = () => renderPokedex();
+binderRerender.thematic = () => { if (state.currentThematicCollection) renderThematicCards(); };
+paintViewToggles();
+
+
+// ════════════════════════════════════════════════════════════════════════════
+// BINDERS PERSONALIZADOS — método Michi
+// Cada página tem 12 bolsos (4×3). Um bolso pode ter:
+//   • uma carta                       { t: "card", s: bolso, id: cardId }
+//   • um pedaço de uma arte           { t: "art",  s: bolso (canto sup. esq.), w: colunas, h: linhas, url }
+//   • nada (espaço vazio de propósito, mostra o fundo da página)
+// Firestore: users/<uid>/binders/<id> = { name, pages: [{ bg, items: [...] }], updatedAt }
+// ════════════════════════════════════════════════════════════════════════════
+let binderEditing = false;
+let pendingBinder = null;
+
+function attachBindersListener() {
+  if (!state.user) return;
+  state.unsubscribeMap["binders"]?.();
+  state.unsubscribeMap["binders"] = onSnapshot(userCol("binders"), (snap) => {
+    state.binders = {};
+    snap.forEach(d => { state.binders[d.id] = { id: d.id, ...d.data() }; });
+    updateSidebarCounts();
+    if (pendingBinder && state.binders[pendingBinder]) { const id = pendingBinder; pendingBinder = null; if (state.currentView === "binders") openBinder(id, { push: false }); }
+    if (state.currentView === "binders") renderBindersView();
+  }, (err) => console.error("Erro nos binders:", err));
+}
+
+const binderPages = (b) => (Array.isArray(b?.pages) && b.pages.length ? b.pages : [{ bg: "", items: [] }]);
+const ownedCardId = (id) => !!state.collections[colIdOf(id)]?.owned.has(id);
+
+// Ocupação dos 12 bolsos de uma página: [{ kind: "card"|"art", item, dx, dy }]
+function pageCells(page) {
+  const cells = Array(BINDER_SLOTS).fill(null);
+  (page?.items || []).forEach((it, idx) => {
+    if (it.t === "card" && it.s >= 0 && it.s < BINDER_SLOTS) cells[it.s] = { kind: "card", item: it, idx };
+    if (it.t === "art") {
+      const c0 = it.s % BINDER_COLS, r0 = Math.floor(it.s / BINDER_COLS);
+      for (let dy = 0; dy < it.h; dy++) for (let dx = 0; dx < it.w; dx++) {
+        const c = c0 + dx, r = r0 + dy;
+        if (c < BINDER_COLS && r < BINDER_ROWS) cells[r * BINDER_COLS + c] = { kind: "art", item: it, idx, dx, dy };
+      }
+    }
+  });
+  return cells;
+}
+
+// HTML de uma página personalizada (também usado na miniatura da lista)
+function customPageHTML(page, { side = "single", pageNo = 0, interactive = false, mini = false } = {}) {
+  const cells = pageCells(page);
+  const tag = interactive ? "button" : "span";
+  const g = mini ? "3px" : "var(--binder-gap)";
+  const html = cells.map((cell, slot) => {
+    const attrs = interactive ? ` type="button" data-slot="${slot}"` : "";
+    if (!cell) return `<${tag} class="pocket is-nocard"${attrs}${interactive ? ` aria-label="Bolso ${slot + 1} vazio"` : ""}></${tag}>`;
+    if (cell.kind === "card") {
+      const card = state.allCardsMap.get(cell.item.id);
+      const owned = ownedCardId(cell.item.id);
+      const name = card ? `${card.Pokemon} · ${card.Coleção} #${card.Número}` : "Carta não encontrada";
+      return `<${tag} class="pocket${owned ? "" : " is-missing"}"${attrs} title="${escHTML(name)}"${interactive ? ` aria-label="${escHTML(name)}${owned ? "" : " (não tenho)"}"` : ""}>
+        <img referrerpolicy="no-referrer" src="${escHTML(card?.Imagem || PLACEHOLDER_IMG)}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'"></${tag}>`;
+    }
+    const { w, h, url } = cell.item, { dx, dy } = cell;
+    // cada bolso mostra só o seu pedaço da arte (como uma arte impressa e cortada nos bolsos)
+    const style = `width:calc(${w} * 100% + ${w - 1} * ${g});height:calc(${h} * 100% + ${h - 1} * ${g});left:calc(${-dx} * (100% + ${g}));top:calc(${-dy} * (100% + ${g}))`;
+    return `<${tag} class="pocket pocket-art"${attrs}${interactive ? ` aria-label="Arte (bolso ${slot + 1})"` : ""}><span class="art-slice" style="${style}"><img referrerpolicy="no-referrer" src="${escHTML(url)}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility='hidden'"></span></${tag}>`;
+  }).join("");
+  const bg = page?.bg ? ` style="background-image:url('${escHTML(page.bg).replace(/'/g, "%27")}')"` : "";
+  if (mini) return `<div class="binder-thumb"${bg}>${html}</div>`;
+  return `<section class="binder-page is-${side}"${bg} aria-label="Página ${pageNo + 1}"><div class="binder-grid">${html}</div></section>`;
+}
+
+function renderBindersView() {
+  const home = $("#binders-home"), detail = $("#binder-detail");
+  if (!home || !detail) return;
+  const b = state.currentBinder && state.binders[state.currentBinder];
+  if (state.currentBinder && !b) state.currentBinder = null;
+  home.classList.toggle("hidden", !!b);
+  detail.classList.toggle("hidden", !b);
+  if (b) return renderCustomBinder();
+
+  const list = $("#binders-list");
+  const all = Object.values(state.binders).sort((x, y) => (y.updatedAt || 0) - (x.updatedAt || 0));
+  if (!all.length) {
+    list.innerHTML = `<div class="col-span-full panel p-8 text-center">
+      <i class="fa-solid fa-book-open text-3xl text-slate-500 mb-3" aria-hidden="true"></i>
+      <p class="text-white font-semibold">Nenhum binder ainda</p>
+      <p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">Crie um binder vazio para montar no estilo Michi, ou comece com as cartas de um álbum ou de Minhas Coleções e reorganize depois.</p>
+    </div>`;
+    return;
+  }
+  list.innerHTML = all.map(b => {
+    const pages = binderPages(b);
+    const cards = pages.reduce((n, p) => n + (p.items || []).filter(i => i.t === "card").length, 0);
+    const have = pages.reduce((n, p) => n + (p.items || []).filter(i => i.t === "card" && ownedCardId(i.id)).length, 0);
+    return `<button type="button" class="panel p-4 text-left hover:border-[var(--pm-gold)] transition group" data-open-binder="${escHTML(b.id)}">
+      ${customPageHTML(pages[0], { mini: true })}
+      <p class="font-semibold text-white mt-3 truncate">${escHTML(b.name || "Binder")}</p>
+      <p class="text-xs text-slate-400 mt-0.5">${pages.length} ${pages.length === 1 ? "página" : "páginas"} · ${cards} ${cards === 1 ? "carta" : "cartas"}${cards ? ` · tenho ${have}` : ""}</p>
+    </button>`;
+  }).join("");
+  list.querySelectorAll("[data-open-binder]").forEach(el => el.onclick = () => openBinder(el.dataset.openBinder));
+}
+
+function openBinder(id, { push = true } = {}) {
+  if (!state.binders[id]) { pendingBinder = id; return; }
+  state.currentBinder = id;
+  binderEditing = false;
+  if (push) setRoute(`binders/${id}`);
+  renderBindersView();
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+function closeBinder({ push = true } = {}) {
+  state.currentBinder = null;
+  binderEditing = false;
+  if (push) setRoute("binders");
+  renderBindersView();
+}
+
+function renderCustomBinder() {
+  const b = state.binders[state.currentBinder];
+  const host = $("#binder-stage");
+  if (!b || !host) return;
+  const pages = binderPages(b);
+  const cardsTotal = pages.reduce((n, p) => n + (p.items || []).filter(i => i.t === "card").length, 0);
+  const have = pages.reduce((n, p) => n + (p.items || []).filter(i => i.t === "card" && ownedCardId(i.id)).length, 0);
+  $("#binder-title").textContent = b.name || "Binder";
+  $("#binder-meta").textContent = `${pages.length} ${pages.length === 1 ? "página" : "páginas"} · ${cardsTotal} ${cardsTotal === 1 ? "carta" : "cartas"} · tenho ${have}`;
+  const eb = $("#btn-binder-edit");
+  eb.setAttribute("aria-pressed", String(binderEditing));
+  eb.classList.toggle("is-active", binderEditing);
+  eb.querySelector("span").textContent = binderEditing ? "Concluir edição" : "Editar páginas";
+  eb.querySelector("i").className = `fa-solid ${binderEditing ? "fa-check" : "fa-pen-ruler"}`;
+  $("#binder-edit-hint").classList.toggle("hidden", !binderEditing);
+
+  const key = "custom:" + b.id;
+  const perSpread = binderWide.matches ? 2 : 1;
+  let first = Math.min(binderPage[key] || 0, pages.length - 1);
+  first -= first % perSpread;
+  binderPage[key] = first;
+  const shown = perSpread > 1 ? [first, first + 1] : [first];
+
+  const pageTools = (p) => `<div class="page-tools" role="group" aria-label="Página ${p + 1}">
+      <span class="text-xs text-slate-400 self-center mr-1">Pág. ${p + 1}</span>
+      <button type="button" class="chip-btn" data-ptool="bg" data-page="${p}"><i class="fa-solid fa-image" aria-hidden="true"></i>Fundo</button>
+      <button type="button" class="chip-btn" data-ptool="left" data-page="${p}" ${p === 0 ? "disabled" : ""} aria-label="Mover página para trás"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+      <button type="button" class="chip-btn" data-ptool="right" data-page="${p}" ${p >= pages.length - 1 ? "disabled" : ""} aria-label="Mover página para frente"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      <button type="button" class="chip-btn" data-ptool="add" data-page="${p}"><i class="fa-solid fa-plus" aria-hidden="true"></i>Página depois</button>
+      <button type="button" class="chip-btn" data-ptool="del" data-page="${p}"><i class="fa-solid fa-trash" aria-hidden="true"></i>Excluir</button>
+    </div>`;
+
+  const turnFrom = host.dataset.turn || "0";
+  host.dataset.turn = "0";
+  const pageAt = (p, side) => p < pages.length ? customPageHTML(pages[p], { side, pageNo: p, interactive: true }) : `<div class="binder-page is-${side} is-blank" aria-hidden="true"></div>`;
+  host.innerHTML = `
+    <div class="binder binder-turn${binderEditing ? " is-editing" : ""}" style="--turn-from:${turnFrom}px">
+      ${pageAt(first, perSpread > 1 ? "left" : "single")}
+      ${perSpread > 1 ? `<div class="binder-spine" aria-hidden="true"></div>${pageAt(first + 1, "right")}` : ""}
+    </div>
+    ${binderEditing ? `<div class="flex flex-col md:flex-row gap-2 justify-center w-full">${shown.filter(p => p < pages.length).map(pageTools).join("")}</div>` : ""}
+    ${pages.length > perSpread ? binderNavHTML(first, pages.length, perSpread) : ""}`;
+
+  const go = (to, dir = 0) => {
+    const max = (pages.length - 1) - ((pages.length - 1) % perSpread);
+    const next = Math.max(0, Math.min(max, to));
+    if (next === binderPage[key]) return;
+    binderPage[key] = next; host.dataset.turn = String(dir * 24);
+    renderCustomBinder();
+  };
+  host._turn = (dir) => go(binderPage[key] + dir * perSpread, dir);
+  host.querySelectorAll("[data-turn]").forEach(btn => btn.onclick = () => host._turn(+btn.dataset.turn));
+  host.querySelector("[data-goto-page]")?.addEventListener("change", (e) => go(+e.target.value));
+
+  host.querySelectorAll(".binder-page").forEach((pageEl, i) => {
+    const p = shown[i];
+    pageEl.querySelectorAll("[data-slot]").forEach(btn => btn.onclick = () => {
+      const slot = +btn.dataset.slot, cell = pageCells(pages[p])[slot];
+      if (binderEditing) return openPocketMenu(p, slot);
+      if (cell?.kind === "card") { const card = state.allCardsMap.get(cell.item.id); if (card) openModal(card, cell.item.id, ownedCardId(cell.item.id)); }
+    });
+    // fora da edição, bolsos sem carta não são clicáveis
+    if (!binderEditing) pageEl.querySelectorAll(".pocket.is-nocard, .pocket-art").forEach(el => { el.disabled = true; el.tabIndex = -1; });
+  });
+  host.querySelectorAll("[data-ptool]").forEach(btn => btn.onclick = () => pageTool(btn.dataset.ptool, +btn.dataset.page));
+}
+
+// ── Salvar ──
+async function saveBinder(id, patch) {
+  const b = state.binders[id];
+  if (!b || !state.user) return;
+  const before = JSON.stringify({ name: b.name, pages: b.pages });
+  Object.assign(b, patch, { updatedAt: Date.now() });
+  renderBindersView();
+  try {
+    await setDoc(userDoc("binders", id), { name: b.name || "Binder", pages: binderPages(b), updatedAt: b.updatedAt });
+  } catch (err) {
+    console.error("Erro ao salvar o binder:", err);
+    Object.assign(b, JSON.parse(before));
+    renderBindersView();
+    showToast("Não foi possível salvar o binder.", "error");
+  }
+}
+const clonePages = (b) => JSON.parse(JSON.stringify(binderPages(b)));
+
+// Coloca um item num bolso; tira o que estiver no caminho
+function placeItem(p, item) {
+  const b = state.binders[state.currentBinder];
+  const pages = clonePages(b);
+  const page = pages[p];
+  const covered = new Set();
+  if (item.t === "art") {
+    const c0 = item.s % BINDER_COLS, r0 = Math.floor(item.s / BINDER_COLS);
+    for (let dy = 0; dy < item.h; dy++) for (let dx = 0; dx < item.w; dx++) covered.add((r0 + dy) * BINDER_COLS + c0 + dx);
+  } else covered.add(item.s);
+  const cells = pageCells(page);
+  const drop = new Set([...covered].map(s => cells[s]?.idx).filter(i => i !== undefined));
+  if (item._replace !== undefined) drop.add(item._replace);
+  delete item._replace;
+  page.items = (page.items || []).filter((_, i) => !drop.has(i));
+  page.items.push(item);
+  saveBinder(b.id, { pages });
+  return drop.size;
+}
+function removeItem(p, idx) {
+  const b = state.binders[state.currentBinder];
+  const pages = clonePages(b);
+  pages[p].items.splice(idx, 1);
+  saveBinder(b.id, { pages });
+}
+
+async function pageTool(tool, p) {
+  const b = state.binders[state.currentBinder];
+  const pages = clonePages(b);
+  const key = "custom:" + b.id;
+  if (tool === "add") {
+    pages.splice(p + 1, 0, { bg: "", items: [] });
+    binderPage[key] = p + 1;
+  } else if (tool === "del") {
+    if (pages.length === 1 && !(pages[0].items || []).length && !pages[0].bg) return showToast("O binder precisa de pelo menos uma página.", "info");
+    if ((pages[p].items || []).length || pages[p].bg) {
+      const ok = await showConfirmModal({ title: "Excluir página", message: `A página ${p + 1} tem conteúdo. Excluir mesmo assim?`, confirmText: "Excluir", type: "danger" });
+      if (!ok) return;
+    }
+    pages.splice(p, 1);
+    if (!pages.length) pages.push({ bg: "", items: [] });
+  } else if (tool === "left" || tool === "right") {
+    const q = tool === "left" ? p - 1 : p + 1;
+    if (q < 0 || q >= pages.length) return;
+    [pages[p], pages[q]] = [pages[q], pages[p]];
+    binderPage[key] = q;
+  } else if (tool === "bg") {
+    return openArtDialog({ mode: "bg", page: p, url: pages[p].bg || "" });
+  }
+  saveBinder(b.id, { pages });
+}
+
+// ── Diálogos ──
+function makeDialog(id, inner, { wide = false } = {}) {
+  let dlg = document.getElementById(id);
+  if (dlg) return dlg;
+  dlg = document.createElement("div");
+  dlg.id = id;
+  dlg.setAttribute("role", "dialog"); dlg.setAttribute("aria-modal", "true"); dlg.setAttribute("aria-labelledby", id + "-title"); dlg.tabIndex = -1;
+  dlg.className = "fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4";
+  dlg.innerHTML = `<div class="w-full ${wide ? "max-w-3xl" : "max-w-md"} max-h-[90vh] overflow-y-auto bg-slate-900 border border-slate-700 rounded-2xl p-6">${inner}</div>`;
+  document.body.appendChild(dlg);
+  registerModal(dlg);
+  dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest("[data-close]")) closeDialog(dlg); });
+  return dlg;
+}
+const openDialog = (dlg) => { dlg.classList.remove("hidden"); dlg.classList.add("flex"); setTimeout(() => dlg.querySelector("input, select, button:not([data-close])")?.focus(), 30); };
+const closeDialog = (dlg) => { dlg.classList.add("hidden"); dlg.classList.remove("flex"); };
+
+// Pergunta um texto (nome do binder)
+function askText(title, value = "", { placeholder = "", confirm = "Salvar" } = {}) {
+  const dlg = makeDialog("ask-text", `
+    <h3 id="ask-text-title" class="text-lg font-bold text-white mb-4"></h3>
+    <input id="ask-text-input" type="text" maxlength="60" class="input w-full">
+    <div class="flex justify-end gap-2 mt-5"><button type="button" class="btn-outline" data-close>Cancelar</button><button type="button" id="ask-text-ok" class="btn-gold px-4"></button></div>`);
+  dlg.querySelector("#ask-text-title").textContent = title;
+  const input = dlg.querySelector("#ask-text-input");
+  input.value = value; input.placeholder = placeholder;
+  dlg.querySelector("#ask-text-ok").textContent = confirm;
+  openDialog(dlg);
+  return new Promise(resolve => {
+    const done = (v) => { closeDialog(dlg); resolve(v); };
+    dlg.querySelector("#ask-text-ok").onclick = () => input.value.trim() && done(input.value.trim());
+    input.onkeydown = (e) => { if (e.key === "Enter" && input.value.trim()) done(input.value.trim()); };
+    dlg.querySelectorAll("[data-close]").forEach(x => x.onclick = () => done(null));
+  });
+}
+
+// Menu de um bolso (modo edição)
+function openPocketMenu(p, slot) {
+  const b = state.binders[state.currentBinder];
+  const page = binderPages(b)[p];
+  const cell = pageCells(page)[slot];
+  const dlg = makeDialog("pocket-menu", `
+    <h3 id="pocket-menu-title" class="text-lg font-bold text-white mb-1"></h3>
+    <p id="pocket-menu-sub" class="text-sm text-slate-400 mb-4"></p>
+    <div id="pocket-menu-actions" class="grid gap-2"></div>
+    <div class="flex justify-end mt-4"><button type="button" class="btn-outline" data-close>Fechar</button></div>`);
+  dlg.querySelector("#pocket-menu-title").textContent = `Página ${p + 1} · bolso ${slot + 1}`;
+  const card = cell?.kind === "card" ? state.allCardsMap.get(cell.item.id) : null;
+  dlg.querySelector("#pocket-menu-sub").textContent = !cell ? "Bolso vazio: deixe assim para um espaço vazio de propósito, ou coloque algo." : cell.kind === "card" ? (card ? `${card.Pokemon} · ${card.Coleção} #${card.Número}` : "Carta não encontrada") : `Arte de ${cell.item.w}×${cell.item.h} bolsos`;
+  const act = (icon, label, fn, danger = false) => { const btn = document.createElement("button"); btn.type = "button"; btn.className = `btn-outline justify-start w-full${danger ? " text-rose-400" : ""}`; btn.innerHTML = `<i class="fa-solid ${icon}" aria-hidden="true"></i>${label}`; btn.onclick = () => { closeDialog(dlg); fn(); }; return btn; };
+  const box = dlg.querySelector("#pocket-menu-actions");
+  box.replaceChildren();
+  if (!cell) {
+    box.append(
+      act("fa-clone", "Colocar uma carta", () => openCardPicker(id => placeItem(p, { t: "card", s: slot, id }))),
+      act("fa-panorama", "Colocar uma arte (ocupa vários bolsos)", () => openArtDialog({ mode: "art", page: p, slot })));
+  } else if (cell.kind === "card") {
+    box.append(
+      act("fa-arrows-rotate", "Trocar a carta", () => openCardPicker(id => placeItem(p, { t: "card", s: slot, id, _replace: cell.idx }))),
+      ...(card ? [act("fa-circle-info", "Ver a carta", () => openModal(card, cell.item.id, ownedCardId(cell.item.id)))] : []),
+      act("fa-panorama", "Trocar por uma arte", () => openArtDialog({ mode: "art", page: p, slot })),
+      act("fa-xmark", "Tirar do bolso (deixar vazio)", () => removeItem(p, cell.idx), true));
+  } else {
+    box.append(
+      act("fa-pen", "Editar a arte", () => openArtDialog({ mode: "art", page: p, slot: cell.item.s, item: cell.item, idx: cell.idx })),
+      act("fa-xmark", "Remover a arte", () => removeItem(p, cell.idx), true));
+  }
+  openDialog(dlg);
+}
+
+// Escolher uma carta da sua base
+function openCardPicker(onPick) {
+  const dlg = makeDialog("card-picker", `
+    <h3 id="card-picker-title" class="text-lg font-bold text-white mb-3">Escolher carta</h3>
+    <div class="flex flex-col sm:flex-row gap-2 mb-3">
+      <input id="card-picker-q" type="search" class="input flex-1" placeholder="Nome, coleção ou número (ex.: pikachu 151)">
+      <label class="flex items-center gap-2 text-sm text-slate-300 shrink-0"><input id="card-picker-owned" type="checkbox"> Só as que tenho</label>
+    </div>
+    <p id="card-picker-info" class="text-xs text-slate-400 mb-3" role="status"></p>
+    <div id="card-picker-results" class="pick-grid"></div>
+    <div class="flex justify-end mt-4"><button type="button" class="btn-outline" data-close>Cancelar</button></div>`, { wide: true });
+  const q = dlg.querySelector("#card-picker-q"), onlyOwned = dlg.querySelector("#card-picker-owned");
+  const results = dlg.querySelector("#card-picker-results"), info = dlg.querySelector("#card-picker-info");
+  const draw = () => {
+    const terms = normChar(q.value).split(" ").filter(Boolean);
+    const out = [];
+    if (!terms.length) {
+      getRecent().forEach(r => { const c = state.allCardsMap.get(r.id); if (c) out.push([r.id, c]); });
+    } else {
+      for (const [id, c] of state.allCardsMap) {
+        const hay = normChar(`${c.Pokemon} ${c.Coleção} ${c.Número}`);
+        if (terms.every(t => hay.includes(t))) { out.push([id, c]); if (out.length > 600) break; }
+      }
+    }
+    const list = out.filter(([id]) => !onlyOwned.checked || ownedCardId(id));
+    info.textContent = !terms.length ? (list.length ? "Adicionadas recentemente. Digite para buscar em todas as cartas." : "Digite para buscar em todas as cartas.") : `${list.length > 60 ? "Mostrando 60 de " : ""}${list.length} ${list.length === 1 ? "carta" : "cartas"}`;
+    results.innerHTML = list.slice(0, 60).map(([id, c]) => `<button type="button" data-pick="${escHTML(id)}" title="${escHTML(`${c.Pokemon} · ${c.Coleção} #${c.Número}`)}">
+      <img referrerpolicy="no-referrer" src="${escHTML(c.Imagem)}" alt="" loading="lazy" decoding="async" class="${ownedCardId(id) ? "" : "opacity-50 grayscale"}" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+      <span class="block text-[11px] text-white truncate mt-1">${escHTML(c.Pokemon)}</span>
+      <span class="block text-[10px] text-slate-400 truncate">${escHTML(c.Coleção)} #${escHTML(c.Número)}</span></button>`).join("");
+    results.querySelectorAll("[data-pick]").forEach(btn => btn.onclick = () => { closeDialog(dlg); onPick(btn.dataset.pick); });
+  };
+  q.oninput = debounce(draw, 180);
+  onlyOwned.onchange = draw;
+  q.value = "";
+  draw();
+  openDialog(dlg);
+}
+
+// Arte que ocupa vários bolsos, ou o fundo de uma página
+function openArtDialog({ mode, page: p, slot = 0, item = null, idx, url = "" }) {
+  const dlg = makeDialog("art-dialog", `
+    <h3 id="art-dialog-title" class="text-lg font-bold text-white mb-1"></h3>
+    <p id="art-dialog-sub" class="text-sm text-slate-400 mb-4"></p>
+    <label class="text-sm text-slate-300" for="art-url">Endereço da imagem (link)</label>
+    <input id="art-url" type="url" class="input w-full mt-1" placeholder="https://…">
+    <div id="art-size" class="grid grid-cols-2 gap-3 mt-4">
+      <label class="text-sm text-slate-300">Largura (bolsos)<select id="art-w" class="input w-full mt-1"></select></label>
+      <label class="text-sm text-slate-300">Altura (bolsos)<select id="art-h" class="input w-full mt-1"></select></label>
+    </div>
+    <div class="mt-4 rounded-xl overflow-hidden border border-slate-700 bg-slate-950 aspect-[4/3] flex items-center justify-center"><img id="art-preview" alt="Prévia" class="max-w-full max-h-full object-contain hidden"><span id="art-preview-empty" class="text-xs text-slate-500">Prévia</span></div>
+    <p id="art-warn" class="text-xs text-amber-400 mt-3 min-h-[1rem]" role="status"></p>
+    <div class="flex justify-between gap-2 mt-3">
+      <button type="button" id="art-clear" class="btn-outline text-rose-400">Remover fundo</button>
+      <div class="flex gap-2 ml-auto"><button type="button" class="btn-outline" data-close>Cancelar</button><button type="button" id="art-ok" class="btn-gold px-4">Salvar</button></div>
+    </div>`);
+  const isBg = mode === "bg";
+  const c0 = slot % BINDER_COLS, r0 = Math.floor(slot / BINDER_COLS);
+  dlg.querySelector("#art-dialog-title").textContent = isBg ? `Fundo da página ${p + 1}` : item ? "Editar arte" : "Colocar arte";
+  dlg.querySelector("#art-dialog-sub").textContent = isBg ? "Aparece atrás dos bolsos. Bolsos vazios deixam o fundo à mostra." : `Começa no bolso ${slot + 1} e se estende para a direita e para baixo. Cada bolso mostra o seu pedaço da imagem.`;
+  dlg.querySelector("#art-size").classList.toggle("hidden", isBg);
+  dlg.querySelector("#art-clear").classList.toggle("hidden", !isBg || !url);
+  const urlIn = dlg.querySelector("#art-url"), wSel = dlg.querySelector("#art-w"), hSel = dlg.querySelector("#art-h");
+  const prev = dlg.querySelector("#art-preview"), prevEmpty = dlg.querySelector("#art-preview-empty"), warn = dlg.querySelector("#art-warn");
+  wSel.innerHTML = Array.from({ length: BINDER_COLS - c0 }, (_, i) => `<option value="${i + 1}">${i + 1}</option>`).join("");
+  hSel.innerHTML = Array.from({ length: BINDER_ROWS - r0 }, (_, i) => `<option value="${i + 1}">${i + 1}</option>`).join("");
+  wSel.value = String(Math.min(item?.w || 2, BINDER_COLS - c0));
+  hSel.value = String(Math.min(item?.h || 2, BINDER_ROWS - r0));
+  urlIn.value = isBg ? url : (item?.url || "");
+  const b = state.binders[state.currentBinder];
+  const showPrev = () => {
+    const u = urlIn.value.trim();
+    prev.classList.toggle("hidden", !u); prevEmpty.classList.toggle("hidden", !!u);
+    if (u) prev.src = u;
+    if (isBg) { warn.textContent = ""; return; }
+    // avisa o que vai sair do caminho
+    const cells = pageCells(binderPages(b)[p]);
+    const hit = new Set();
+    for (let dy = 0; dy < +hSel.value; dy++) for (let dx = 0; dx < +wSel.value; dx++) { const c = cells[(r0 + dy) * BINDER_COLS + c0 + dx]; if (c && c.idx !== idx) hit.add(c.idx); }
+    warn.textContent = hit.size ? `Vai tirar ${hit.size} ${hit.size === 1 ? "item" : "itens"} dos bolsos que a arte cobre.` : "";
+  };
+  prev.onerror = () => { prev.classList.add("hidden"); prevEmpty.classList.remove("hidden"); prevEmpty.textContent = "Não foi possível carregar essa imagem."; };
+  prev.onload = () => { prevEmpty.textContent = "Prévia"; };
+  urlIn.oninput = debounce(showPrev, 250); wSel.onchange = showPrev; hSel.onchange = showPrev;
+  showPrev();
+  dlg.querySelector("#art-clear").onclick = () => { closeDialog(dlg); const pages = clonePages(b); pages[p].bg = ""; saveBinder(b.id, { pages }); };
+  dlg.querySelector("#art-ok").onclick = () => {
+    const u = urlIn.value.trim();
+    if (!/^https?:\/\//i.test(u)) { warn.textContent = "Cole um link de imagem começando com https://"; urlIn.focus(); return; }
+    closeDialog(dlg);
+    if (isBg) { const pages = clonePages(b); pages[p].bg = u; saveBinder(b.id, { pages }); return; }
+    placeItem(p, { t: "art", s: slot, w: +wSel.value, h: +hSel.value, url: u, ...(idx !== undefined ? { _replace: idx } : {}) });
+  };
+  openDialog(dlg);
+}
+
+// Novo binder: vazio, ou com as cartas de um álbum / de Minhas Coleções
+function openNewBinderDialog() {
+  const dlg = makeDialog("new-binder", `
+    <h3 id="new-binder-title" class="text-lg font-bold text-white mb-4">Novo binder</h3>
+    <label class="text-sm text-slate-300" for="nb-name">Nome</label>
+    <input id="nb-name" type="text" maxlength="60" class="input w-full mt-1" placeholder="Ex.: Eevee & amigos">
+    <label class="text-sm text-slate-300 block mt-4" for="nb-source">Começar com</label>
+    <select id="nb-source" class="input w-full mt-1"></select>
+    <label id="nb-owned-row" class="flex items-center gap-2 text-sm text-slate-300 mt-3"><input id="nb-owned" type="checkbox"> Só as cartas que tenho</label>
+    <p class="text-xs text-slate-400 mt-3">As cartas entram em ordem, 12 por página. Depois é só editar: mover, trocar, colocar artes e deixar espaços vazios.</p>
+    <p id="nb-status" class="text-xs text-rose-400 mt-2 min-h-[1rem]" role="status"></p>
+    <div class="flex justify-end gap-2 mt-3"><button type="button" class="btn-outline" data-close>Cancelar</button><button type="button" id="nb-ok" class="btn-gold px-4">Criar</button></div>`);
+  const sel = dlg.querySelector("#nb-source");
+  const albums = Object.entries(state.collections).sort((a, b) => a[1].name.localeCompare(b[1].name));
+  const thematic = Object.values(state.thematicCollections || {}).sort((a, b) => String(a.name).localeCompare(String(b.name)));
+  sel.innerHTML = `<option value="empty">Uma página vazia (montar do zero)</option>
+    ${thematic.length ? `<optgroup label="Minhas Coleções">${thematic.map(t => `<option value="t:${escHTML(t.id)}">${escHTML(t.name)}</option>`).join("")}</optgroup>` : ""}
+    <optgroup label="Álbuns">${albums.map(([id, c]) => `<option value="a:${escHTML(id)}">${escHTML(c.name)}</option>`).join("")}</optgroup>`;
+  const ownedRow = dlg.querySelector("#nb-owned-row");
+  sel.onchange = () => ownedRow.classList.toggle("hidden", sel.value === "empty");
+  dlg.querySelector("#nb-name").value = ""; dlg.querySelector("#nb-owned").checked = false; dlg.querySelector("#nb-status").textContent = "";
+  sel.value = "empty"; sel.onchange();
+  dlg.querySelector("#nb-ok").onclick = async () => {
+    const nameIn = dlg.querySelector("#nb-name"), status = dlg.querySelector("#nb-status");
+    let ids = [];
+    if (sel.value.startsWith("a:")) ids = (state.collections[sel.value.slice(2)]?.cards || []).map(cardIdOf);
+    else if (sel.value.startsWith("t:")) ids = Object.keys(state.thematicCollections[sel.value.slice(2)]?.cards || {}).filter(id => state.allCardsMap.has(id));
+    if (dlg.querySelector("#nb-owned").checked) ids = ids.filter(ownedCardId);
+    if (sel.value !== "empty" && !ids.length) { status.textContent = "Nenhuma carta para colocar com essa escolha."; return; }
+    const name = nameIn.value.trim() || (sel.value === "empty" ? "Meu binder" : sel.selectedOptions[0].textContent);
+    const pages = [];
+    ids.forEach((id, i) => { const p = Math.floor(i / BINDER_SLOTS); (pages[p] ||= { bg: "", items: [] }).items.push({ t: "card", s: i % BINDER_SLOTS, id }); });
+    if (!pages.length) pages.push({ bg: "", items: [] });
+    const id = "b" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    const data = { name, pages, updatedAt: Date.now() };
+    try {
+      await setDoc(userDoc("binders", id), data);
+      state.binders[id] = { id, ...data };
+      closeDialog(dlg);
+      openBinder(id);
+      if (sel.value === "empty") { binderEditing = true; renderCustomBinder(); }
+      showToast(`Binder "${name}" criado.`, "success");
+    } catch (err) {
+      console.error("Erro ao criar binder:", err);
+      status.textContent = "Não foi possível salvar agora. Tente de novo.";
+    }
+  };
+  openDialog(dlg);
+}
+
+// ── Botões da tela ──
+$("#btn-new-binder")?.addEventListener("click", openNewBinderDialog);
+$("#close-binder")?.addEventListener("click", () => closeBinder());
+$("#btn-binder-edit")?.addEventListener("click", () => { binderEditing = !binderEditing; renderCustomBinder(); });
+$("#btn-binder-rename")?.addEventListener("click", async () => {
+  const b = state.binders[state.currentBinder]; if (!b) return;
+  const name = await askText("Renomear binder", b.name || "");
+  if (name && name !== b.name) saveBinder(b.id, { name });
+});
+$("#btn-binder-delete")?.addEventListener("click", async () => {
+  const b = state.binders[state.currentBinder]; if (!b) return;
+  const ok = await showConfirmModal({ title: "Excluir binder", message: `Excluir o binder "${b.name}"? As cartas da sua coleção não são afetadas.`, confirmText: "Excluir", type: "danger" });
+  if (!ok) return;
+  try { await deleteDoc(userDoc("binders", b.id)); delete state.binders[b.id]; closeBinder(); showToast("Binder excluído.", "info"); }
+  catch (err) { console.error(err); showToast("Não foi possível excluir o binder.", "error"); }
+});
+const binderStage = $("#binder-stage");
+if (binderStage) attachBinderSwipe(binderStage);
+binderRerender.binders = () => renderBindersView();
+
+// Abertura rápida: só depois de todo o módulo estar inicializado (binders etc.).
+if (document.documentElement.classList.contains("has-session")) applyRoute(readRoute());
