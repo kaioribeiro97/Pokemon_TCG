@@ -526,3 +526,96 @@ html[data-theme="light"] .hover\:text-sky-400:hover { color: #8a6100; }
   #spotlight-shuffle, #modal-qty button { min-width: 44px; }
   [data-fav] { min-width: 44px; min-height: 44px; margin: -14px -14px -14px 0; display: inline-flex; align-items: center; justify-content: center; }
 }
+
+/* ════════════════════════════════════════════════════════════════════════
+   BINDER 4x3 (modo de visualização + binders personalizados / método Michi)
+   ════════════════════════════════════════════════════════════════════════ */
+:root {
+  --binder-cover: #1b2438;          /* capa/couro do fichário */
+  --binder-page: #0f1729;           /* folha */
+  --binder-pocket: rgba(255,255,255,.035);
+  --binder-pocket-line: rgba(255,255,255,.09);
+  --binder-gap: clamp(5px, 1vw, 10px);
+}
+html[data-theme="light"] {
+  --binder-cover: #3a2f25;
+  --binder-page: #efe9dc;
+  --binder-pocket: rgba(255,255,255,.55);
+  --binder-pocket-line: rgba(60,45,25,.16);
+}
+.view-toggle button { display: inline-flex; align-items: center; gap: .4rem; }
+.binder-host { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.binder {
+  display: flex; justify-content: center; width: 100%; max-width: 1180px;
+  padding: clamp(8px, 1.6vw, 18px); border-radius: 18px;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--binder-cover) 88%, #fff 12%), var(--binder-cover));
+  box-shadow: 0 18px 40px -18px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08);
+  touch-action: pan-y;
+}
+.binder-page {
+  position: relative; flex: 1 1 0; min-width: 0; max-width: 560px;
+  padding: clamp(8px, 1.4vw, 16px); border-radius: 10px;
+  background: var(--binder-page) center / cover no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.04), 0 2px 6px rgba(0,0,0,.25);
+}
+.binder-page.is-left { border-radius: 10px 4px 4px 10px; }
+.binder-page.is-right { border-radius: 4px 10px 10px 4px; }
+.binder-page.is-blank { visibility: hidden; }
+.binder-spine {
+  flex: 0 0 clamp(14px, 2vw, 26px); align-self: stretch; margin: 0 2px;
+  background: repeating-linear-gradient(to bottom, transparent 0 14%, rgba(0,0,0,.35) 14% 15.5%, transparent 15.5% 28.5%),
+              linear-gradient(90deg, rgba(0,0,0,.35), rgba(255,255,255,.06) 50%, rgba(0,0,0,.35));
+  border-radius: 3px;
+}
+.binder-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--binder-gap); }
+.pocket {
+  position: relative; aspect-ratio: 63 / 88; border-radius: 5px; overflow: hidden;
+  background: var(--binder-pocket); box-shadow: inset 0 0 0 1px var(--binder-pocket-line);
+  padding: 0; border: 0; display: block; width: 100%; cursor: default; color: inherit;
+}
+.pocket[data-click] { cursor: pointer; }
+.pocket > img, .pocket .art-slice img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pocket > img { border-radius: 4px; transition: transform .2s ease, filter .2s ease, opacity .2s ease; }
+.pocket[data-click]:hover > img { transform: scale(1.03); }
+/* plástico da folha: reflexo por cima de tudo */
+.pocket::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: 5px;
+  background: linear-gradient(125deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 28%, rgba(255,255,255,0) 70%, rgba(255,255,255,.07) 100%);
+}
+.pocket.is-missing > img { filter: grayscale(1); opacity: .32; }
+.pocket.is-nocard { background: transparent; box-shadow: inset 0 0 0 1px var(--binder-pocket-line); }
+.binder-page[style*="background-image"] .pocket.is-nocard { background: rgba(255,255,255,.04); }
+.pocket-tag {
+  position: absolute; left: 4px; top: 4px; z-index: 2; padding: 1px 5px; border-radius: 4px;
+  font: 700 10px/1.4 'Barlow Condensed', sans-serif; letter-spacing: .03em;
+  background: rgba(0,0,0,.62); color: #fff;
+}
+.pocket.is-missing .pocket-tag { background: rgba(0,0,0,.4); color: rgba(255,255,255,.75); }
+.pocket-check { position: absolute; right: 4px; bottom: 4px; z-index: 2; font-size: 12px; color: #20a464; filter: drop-shadow(0 1px 1px rgba(0,0,0,.6)); }
+/* arte que ocupa vários bolsos: cada bolso mostra o seu pedaço */
+.art-slice { position: absolute; }
+.binder-nav { display: flex; align-items: center; justify-content: center; gap: .6rem; flex-wrap: wrap; }
+.binder-nav select { width: auto; }
+.binder-turn { animation: binderTurn .28s ease; }
+@keyframes binderTurn { from { opacity: .3; transform: translateX(var(--turn-from, 0)); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .binder-turn { animation: none; } }
+
+/* edição (binders personalizados) */
+.binder.is-editing .pocket { cursor: pointer; }
+.binder.is-editing .pocket.is-nocard { box-shadow: inset 0 0 0 1.5px var(--pm-gold); background: color-mix(in srgb, var(--pm-gold) 7%, transparent); }
+.binder.is-editing .pocket.is-nocard::before {
+  content: "+"; position: absolute; inset: 0; display: grid; place-items: center; z-index: 1;
+  font: 600 22px/1 'Barlow', sans-serif; color: var(--pm-gold-text); opacity: .75;
+}
+.binder.is-editing .pocket:focus-visible, .pocket[data-click]:focus-visible { outline: 2px solid var(--pm-gold); outline-offset: 2px; }
+.page-tools { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin-top: .5rem; }
+.binder-thumb { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; padding: 8px; border-radius: 10px; background: var(--binder-page) center / cover no-repeat; }
+.binder-thumb > span { aspect-ratio: 63/88; border-radius: 2px; background: var(--binder-pocket); box-shadow: inset 0 0 0 1px var(--binder-pocket-line); overflow: hidden; position: relative; }
+.binder-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: .6rem; }
+.pick-grid button { text-align: left; border-radius: 8px; padding: 4px; border: 1px solid transparent; }
+.pick-grid button:hover, .pick-grid button:focus-visible { border-color: var(--pm-gold); }
+.pick-grid img { width: 100%; aspect-ratio: 63/88; object-fit: cover; border-radius: 5px; display: block; }
+.pocket > img.pocket-contain { object-fit: contain; padding: 12%; }
+/* duas páginas cabem inteiras na altura da tela (página ≈ 1,05 × a largura) */
+@media (min-width: 1024px) { .binder { max-width: min(1180px, calc((100vh - 190px) * 1.92)); } }
