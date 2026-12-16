@@ -1291,5 +1291,662 @@
   "arquivo": "Shining_Synergy.json",
   "logo": "",
   "totalCartas": 193
+},
+{
+  "id": "Wizards_Black_Star_Promos",
+  "name": "Wizards Black Star Promos",
+  "codigo": "BASEP",
+  "dataLancamento": "1999-07-01",
+  "arquivo": "Wizards_Black_Star_Promos.json",
+  "logo": "https://assets.tcgdex.net/en/base/basep/logo.png",
+  "totalCartas": 53
+},
+{
+  "id": "Base_Set_2",
+  "name": "Base Set 2",
+  "codigo": "B2",
+  "dataLancamento": "2000-02-24",
+  "arquivo": "Base_Set_2.json",
+  "logo": "https://assets.tcgdex.net/en/base/base4/logo.png",
+  "totalCartas": 130
+},
+{
+  "id": "Gym_Challenge",
+  "name": "Gym Challenge",
+  "codigo": "G2",
+  "dataLancamento": "2000-10-16",
+  "arquivo": "Gym_Challenge.json",
+  "logo": "https://assets.tcgdex.net/en/gym/gym2/logo.png",
+  "totalCartas": 132
+},
+{
+  "id": "Neo_Discovery",
+  "name": "Neo Discovery",
+  "codigo": "N2",
+  "dataLancamento": "2001-06-01",
+  "arquivo": "Neo_Discovery.json",
+  "logo": "https://assets.tcgdex.net/en/neo/neo2/logo.png",
+  "totalCartas": 75
+},
+{
+  "id": "Southern_Islands",
+  "name": "Southern Islands",
+  "codigo": "SI",
+  "dataLancamento": "2001-07-31",
+  "arquivo": "Southern_Islands.json",
+  "logo": "https://assets.tcgdex.net/en/neo/si1/logo.png",
+  "totalCartas": 18
+},
+{
+  "id": "Neo_Destiny",
+  "name": "Neo Destiny",
+  "codigo": "N4",
+  "dataLancamento": "2002-02-28",
+  "arquivo": "Neo_Destiny.json",
+  "logo": "https://assets.tcgdex.net/en/neo/neo4/logo.png",
+  "totalCartas": 113
+},
+{
+  "id": "Legendary_Collection",
+  "name": "Legendary Collection",
+  "codigo": "LC",
+  "dataLancamento": "2002-05-24",
+  "arquivo": "Legendary_Collection.json",
+  "logo": "https://assets.tcgdex.net/en/lc/lc/logo.png",
+  "totalCartas": 110
+},
+{
+  "id": "Best_of_game",
+  "name": "Best of game",
+  "codigo": "BOG",
+  "dataLancamento": "2002-12-01",
+  "arquivo": "Best_of_game.json",
+  "logo": "",
+  "totalCartas": 9
+},
+{
+  "id": "Aquapolis",
+  "name": "Aquapolis",
+  "codigo": "AQ",
+  "dataLancamento": "2003-01-15",
+  "arquivo": "Aquapolis.json",
+  "logo": "https://assets.tcgdex.net/en/ecard/ecard2/logo.png",
+  "totalCartas": 186
+},
+{
+  "id": "Skyridge",
+  "name": "Skyridge",
+  "codigo": "SK",
+  "dataLancamento": "2003-05-12",
+  "arquivo": "Skyridge.json",
+  "logo": "https://assets.tcgdex.net/en/ecard/ecard3/logo.png",
+  "totalCartas": 182
+},
+{
+  "id": "Sandstorm",
+  "name": "Sandstorm",
+  "codigo": "SS",
+  "dataLancamento": "2003-09-18",
+  "arquivo": "Sandstorm.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex2/logo.png",
+  "totalCartas": 100
+},
+{
+  "id": "Nintendo_Black_Star_Promos",
+  "name": "Nintendo Black Star Promos",
+  "codigo": "NP",
+  "dataLancamento": "2003-10-01",
+  "arquivo": "Nintendo_Black_Star_Promos.json",
+  "logo": "https://assets.tcgdex.net/en/pop/np/logo.png",
+  "totalCartas": 40
+},
+{
+  "id": "Dragon",
+  "name": "Dragon",
+  "codigo": "DR",
+  "dataLancamento": "2003-11-24",
+  "arquivo": "Dragon.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex3/logo.png",
+  "totalCartas": 100
+},
+{
+  "id": "Team_Magma_vs_Team_Aqua",
+  "name": "Team Magma vs Team Aqua",
+  "codigo": "MA",
+  "dataLancamento": "2004-03-01",
+  "arquivo": "Team_Magma_vs_Team_Aqua.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex4/logo.png",
+  "totalCartas": 97
+},
+{
+  "id": "Hidden_Legends",
+  "name": "Hidden Legends",
+  "codigo": "HL",
+  "dataLancamento": "2004-06-01",
+  "arquivo": "Hidden_Legends.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex5/logo.png",
+  "totalCartas": 102
+},
+{
+  "id": "EX_trainer_Kit_Latias",
+  "name": "EX trainer Kit (Latias)",
+  "codigo": "TK1A",
+  "dataLancamento": "2004-07-01",
+  "arquivo": "EX_trainer_Kit_Latias.json",
+  "logo": "",
+  "totalCartas": 10
+},
+{
+  "id": "EX_trainer_Kit_Latios",
+  "name": "EX trainer Kit (Latios)",
+  "codigo": "TK1O",
+  "dataLancamento": "2004-07-01",
+  "arquivo": "EX_trainer_Kit_Latios.json",
+  "logo": "",
+  "totalCartas": 10
+},
+{
+  "id": "FireRed_LeafGreen",
+  "name": "FireRed & LeafGreen",
+  "codigo": "RG",
+  "dataLancamento": "2004-09-01",
+  "arquivo": "FireRed_LeafGreen.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex6/logo.png",
+  "totalCartas": 116
+},
+{
+  "id": "POP_Series_1",
+  "name": "POP Series 1",
+  "codigo": "P1",
+  "dataLancamento": "2004-09-01",
+  "arquivo": "POP_Series_1.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop1/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "EX_O_Retorno_da_Equipe_Rocket",
+  "name": "EX O Retorno da Equipe Rocket",
+  "codigo": "TR",
+  "dataLancamento": "2004-11-01",
+  "arquivo": "EX_O_Retorno_da_Equipe_Rocket.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex7/logo.png",
+  "totalCartas": 111
+},
+{
+  "id": "EX_Deoxys",
+  "name": "EX Deoxys",
+  "codigo": "DX",
+  "dataLancamento": "2005-02-01",
+  "arquivo": "EX_Deoxys.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex8/logo.png",
+  "totalCartas": 108
+},
+{
+  "id": "EX_Esmeralda",
+  "name": "EX Esmeralda",
+  "codigo": "EM",
+  "dataLancamento": "2005-05-09",
+  "arquivo": "EX_Esmeralda.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex9/logo.png",
+  "totalCartas": 107
+},
+{
+  "id": "POP_Series_2",
+  "name": "POP Series 2",
+  "codigo": "P2",
+  "dataLancamento": "2005-08-01",
+  "arquivo": "POP_Series_2.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop2/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Delta_Species",
+  "name": "Delta Species",
+  "codigo": "DS",
+  "dataLancamento": "2005-10-31",
+  "arquivo": "Delta_Species.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex11/logo.png",
+  "totalCartas": 114
+},
+{
+  "id": "Legend_Maker",
+  "name": "Legend Maker",
+  "codigo": "LM",
+  "dataLancamento": "2006-02-13",
+  "arquivo": "Legend_Maker.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex12/logo.png",
+  "totalCartas": 93
+},
+{
+  "id": "EX_trainer_Kit_2_Minun",
+  "name": "EX trainer Kit 2 (Minun)",
+  "codigo": "TK2M",
+  "dataLancamento": "2006-03-01",
+  "arquivo": "EX_trainer_Kit_2_Minun.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "EX_trainer_Kit_2_Plusle",
+  "name": "EX trainer Kit 2 (Plusle)",
+  "codigo": "TK2P",
+  "dataLancamento": "2006-03-01",
+  "arquivo": "EX_trainer_Kit_2_Plusle.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "POP_Series_3",
+  "name": "POP Series 3",
+  "codigo": "P3",
+  "dataLancamento": "2006-04-01",
+  "arquivo": "POP_Series_3.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop3/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Holon_Phantoms",
+  "name": "Holon Phantoms",
+  "codigo": "HP",
+  "dataLancamento": "2006-05-03",
+  "arquivo": "Holon_Phantoms.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex13/logo.png",
+  "totalCartas": 111
+},
+{
+  "id": "POP_Series_4",
+  "name": "POP Series 4",
+  "codigo": "P4",
+  "dataLancamento": "2006-08-01",
+  "arquivo": "POP_Series_4.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop4/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Crystal_Guardians",
+  "name": "Crystal Guardians",
+  "codigo": "CG",
+  "dataLancamento": "2006-08-30",
+  "arquivo": "Crystal_Guardians.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex14/logo.png",
+  "totalCartas": 100
+},
+{
+  "id": "Dragon_Frontiers",
+  "name": "Dragon Frontiers",
+  "codigo": "DF",
+  "dataLancamento": "2006-11-08",
+  "arquivo": "Dragon_Frontiers.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex15/logo.png",
+  "totalCartas": 101
+},
+{
+  "id": "Power_Keepers",
+  "name": "Power Keepers",
+  "codigo": "PK",
+  "dataLancamento": "2007-02-17",
+  "arquivo": "Power_Keepers.json",
+  "logo": "https://assets.tcgdex.net/en/ex/ex16/logo.png",
+  "totalCartas": 108
+},
+{
+  "id": "POP_Series_5",
+  "name": "POP Series 5",
+  "codigo": "P5",
+  "dataLancamento": "2007-03-01",
+  "arquivo": "POP_Series_5.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop5/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Diamante_Perola",
+  "name": "Diamante & Pérola",
+  "codigo": "DP",
+  "dataLancamento": "2007-05-01",
+  "arquivo": "Diamante_Perola.json",
+  "logo": "https://assets.tcgdex.net/en/dp/dp1/logo.png",
+  "totalCartas": 130
+},
+{
+  "id": "DP_Black_Star_Promos",
+  "name": "DP Black Star Promos",
+  "codigo": "DPP",
+  "dataLancamento": "2007-05-01",
+  "arquivo": "DP_Black_Star_Promos.json",
+  "logo": "https://assets.tcgdex.net/en/dp/dpp/logo.png",
+  "totalCartas": 56
+},
+{
+  "id": "Tesouros_Misteriosos",
+  "name": "Tesouros Misteriosos",
+  "codigo": "MT",
+  "dataLancamento": "2007-08-01",
+  "arquivo": "Tesouros_Misteriosos.json",
+  "logo": "https://assets.tcgdex.net/en/dp/dp2/logo.png",
+  "totalCartas": 124
+},
+{
+  "id": "POP_Series_6",
+  "name": "POP Series 6",
+  "codigo": "P6",
+  "dataLancamento": "2007-09-01",
+  "arquivo": "POP_Series_6.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop6/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Great_Encounters",
+  "name": "Great Encounters",
+  "codigo": "GE",
+  "dataLancamento": "2008-02-01",
+  "arquivo": "Great_Encounters.json",
+  "logo": "https://assets.tcgdex.net/en/dp/dp4/logo.png",
+  "totalCartas": 106
+},
+{
+  "id": "POP_Series_7",
+  "name": "POP Series 7",
+  "codigo": "P7",
+  "dataLancamento": "2008-03-01",
+  "arquivo": "POP_Series_7.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop7/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Majestic_Dawn",
+  "name": "Majestic Dawn",
+  "codigo": "MD",
+  "dataLancamento": "2008-05-01",
+  "arquivo": "Majestic_Dawn.json",
+  "logo": "https://assets.tcgdex.net/en/dp/dp5/logo.png",
+  "totalCartas": 100
+},
+{
+  "id": "Legends_Awakened",
+  "name": "Legends Awakened",
+  "codigo": "LA",
+  "dataLancamento": "2008-08-01",
+  "arquivo": "Legends_Awakened.json",
+  "logo": "https://assets.tcgdex.net/en/dp/dp6/logo.png",
+  "totalCartas": 146
+},
+{
+  "id": "POP_Series_8",
+  "name": "POP Series 8",
+  "codigo": "P8",
+  "dataLancamento": "2008-09-01",
+  "arquivo": "POP_Series_8.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop8/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Platinum",
+  "name": "Platinum",
+  "codigo": "PL",
+  "dataLancamento": "2009-02-11",
+  "arquivo": "Platinum.json",
+  "logo": "https://assets.tcgdex.net/en/pl/pl1/logo.png",
+  "totalCartas": 133
+},
+{
+  "id": "POP_Series_9",
+  "name": "POP Series 9",
+  "codigo": "P9",
+  "dataLancamento": "2009-03-01",
+  "arquivo": "POP_Series_9.json",
+  "logo": "https://assets.tcgdex.net/en/pop/pop9/logo.png",
+  "totalCartas": 17
+},
+{
+  "id": "Rising_Rivals",
+  "name": "Rising Rivals",
+  "codigo": "RR",
+  "dataLancamento": "2009-05-16",
+  "arquivo": "Rising_Rivals.json",
+  "logo": "https://assets.tcgdex.net/en/pl/pl2/logo.png",
+  "totalCartas": 120
+},
+{
+  "id": "Pokemon_Rumble",
+  "name": "Pokémon Rumble",
+  "codigo": "RM",
+  "dataLancamento": "2009-12-02",
+  "arquivo": "Pokemon_Rumble.json",
+  "logo": "https://assets.tcgdex.net/en/pl/ru1/logo.png",
+  "totalCartas": 16
+},
+{
+  "id": "HGSS_Black_Star_Promos",
+  "name": "HGSS Black Star Promos",
+  "codigo": "HGSSP",
+  "dataLancamento": "2010-02-11",
+  "arquivo": "HGSS_Black_Star_Promos.json",
+  "logo": "https://assets.tcgdex.net/en/hgss/hgssp/logo.png",
+  "totalCartas": 25
+},
+{
+  "id": "Destemido",
+  "name": "Destemido",
+  "codigo": "UND",
+  "dataLancamento": "2010-08-18",
+  "arquivo": "Destemido.json",
+  "logo": "https://assets.tcgdex.net/en/hgss/hgss3/logo.png",
+  "totalCartas": 91
+},
+{
+  "id": "Triunfante",
+  "name": "Triunfante",
+  "codigo": "TRI",
+  "dataLancamento": "2010-11-03",
+  "arquivo": "Triunfante.json",
+  "logo": "https://assets.tcgdex.net/en/hgss/hgss4/logo.png",
+  "totalCartas": 103
+},
+{
+  "id": "Chamado_das_Lendas",
+  "name": "Chamado das Lendas",
+  "codigo": "COL",
+  "dataLancamento": "2011-02-09",
+  "arquivo": "Chamado_das_Lendas.json",
+  "logo": "https://assets.tcgdex.net/en/col/col1/logo.png",
+  "totalCartas": 106
+},
+{
+  "id": "McDonald_s_Collection_2011",
+  "name": "McDonald's Collection 2011",
+  "codigo": "MCD11",
+  "dataLancamento": "2011-06-17",
+  "arquivo": "McDonald_s_Collection_2011.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "McDonald_s_Collection_2012",
+  "name": "McDonald's Collection 2012",
+  "codigo": "MCD12",
+  "dataLancamento": "2012-06-15",
+  "arquivo": "McDonald_s_Collection_2012.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "Cofre_do_Dragao",
+  "name": "Cofre do Dragão",
+  "codigo": "DRV",
+  "dataLancamento": "2012-10-05",
+  "arquivo": "Cofre_do_Dragao.json",
+  "logo": "https://assets.tcgdex.net/en/bw/dv1/logo.png",
+  "totalCartas": 21
+},
+{
+  "id": "McDonald_s_Collection_2014",
+  "name": "McDonald's Collection 2014",
+  "codigo": "MCD14",
+  "dataLancamento": "2014-05-23",
+  "arquivo": "McDonald_s_Collection_2014.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "McDonald_s_Collection_2015",
+  "name": "McDonald's Collection 2015",
+  "codigo": "MCD15",
+  "dataLancamento": "2015-11-27",
+  "arquivo": "McDonald_s_Collection_2015.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "McDonald_s_Collection_2016",
+  "name": "McDonald's Collection 2016",
+  "codigo": "MCD16",
+  "dataLancamento": "2016-08-20",
+  "arquivo": "McDonald_s_Collection_2016.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "McDonald_s_Collection_2017",
+  "name": "McDonald's Collection 2017",
+  "codigo": "MCD17",
+  "dataLancamento": "2017-08-03",
+  "arquivo": "McDonald_s_Collection_2017.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "McDonald_s_Collection_2018",
+  "name": "McDonald's Collection 2018",
+  "codigo": "MCD18",
+  "dataLancamento": "2018-10-19",
+  "arquivo": "McDonald_s_Collection_2018.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "Detetive_Pikachu",
+  "name": "Detetive Pikachu",
+  "codigo": "DET",
+  "dataLancamento": "2019-03-29",
+  "arquivo": "Detetive_Pikachu.json",
+  "logo": "https://assets.tcgdex.net/en/sm/det1/logo.png",
+  "totalCartas": 18
+},
+{
+  "id": "Destinos_Ocultos",
+  "name": "Destinos Ocultos",
+  "codigo": "HIF",
+  "dataLancamento": "2019-08-23",
+  "arquivo": "Destinos_Ocultos.json",
+  "logo": "https://assets.tcgdex.net/en/sm/sm115/logo.png",
+  "totalCartas": 69
+},
+{
+  "id": "Destinos_Ocultos_Cofre_Brilhante",
+  "name": "Destinos Ocultos Cofre Brilhante",
+  "codigo": "SMA",
+  "dataLancamento": "2019-08-23",
+  "arquivo": "Destinos_Ocultos_Cofre_Brilhante.json",
+  "logo": "",
+  "totalCartas": 94
+},
+{
+  "id": "McDonald_s_Collection_2019",
+  "name": "McDonald's Collection 2019",
+  "codigo": "MCD19",
+  "dataLancamento": "2019-10-15",
+  "arquivo": "McDonald_s_Collection_2019.json",
+  "logo": "",
+  "totalCartas": 12
+},
+{
+  "id": "Pokemon_Futsal_2020",
+  "name": "Pokémon Futsal 2020",
+  "codigo": "FUT20",
+  "dataLancamento": "2020-09-11",
+  "arquivo": "Pokemon_Futsal_2020.json",
+  "logo": "https://assets.tcgdex.net/en/swsh/fut2020/logo.png",
+  "totalCartas": 5
+},
+{
+  "id": "Voltagem_Vivida",
+  "name": "Voltagem Vívida",
+  "codigo": "VIV",
+  "dataLancamento": "2020-11-13",
+  "arquivo": "Voltagem_Vivida.json",
+  "logo": "https://assets.tcgdex.net/pt/swsh/swsh4/logo.png",
+  "totalCartas": 203
+},
+{
+  "id": "Destinos_Brilhantes_Cofre_Brilhante",
+  "name": "Destinos Brilhantes Cofre Brilhante",
+  "codigo": "SHF:SV",
+  "dataLancamento": "2021-02-19",
+  "arquivo": "Destinos_Brilhantes_Cofre_Brilhante.json",
+  "logo": "",
+  "totalCartas": 122
+},
+{
+  "id": "Celebracoes_Colecao_Classica",
+  "name": "Celebrações Coleção Clássica",
+  "codigo": "CEL:CC",
+  "dataLancamento": "2021-10-08",
+  "arquivo": "Celebracoes_Colecao_Classica.json",
+  "logo": "",
+  "totalCartas": 25
+},
+{
+  "id": "Astros_Cintilantes_Galeria_de_Treinador",
+  "name": "Astros Cintilantes Galeria de Treinador",
+  "codigo": "BRS:TG",
+  "dataLancamento": "2022-02-25",
+  "arquivo": "Astros_Cintilantes_Galeria_de_Treinador.json",
+  "logo": "",
+  "totalCartas": 30
+},
+{
+  "id": "Estrelas_Radiantes_Galeria_de_Treinador",
+  "name": "Estrelas Radiantes Galeria de Treinador",
+  "codigo": "ASR:TG",
+  "dataLancamento": "2022-05-27",
+  "arquivo": "Estrelas_Radiantes_Galeria_de_Treinador.json",
+  "logo": "",
+  "totalCartas": 30
+},
+{
+  "id": "McDonald_s_Collection_2022",
+  "name": "McDonald's Collection 2022",
+  "codigo": "MCD22",
+  "dataLancamento": "2022-08-03",
+  "arquivo": "McDonald_s_Collection_2022.json",
+  "logo": "",
+  "totalCartas": 15
+},
+{
+  "id": "Tempestade_Prateada_Galeria_de_Treinador",
+  "name": "Tempestade Prateada Galeria de Treinador",
+  "codigo": "SIT:TG",
+  "dataLancamento": "2022-11-11",
+  "arquivo": "Tempestade_Prateada_Galeria_de_Treinador.json",
+  "logo": "",
+  "totalCartas": 30
+},
+{
+  "id": "Escarlate_e_Violeta_Energia",
+  "name": "Escarlate e Violeta Energia",
+  "codigo": "SVE",
+  "dataLancamento": "2023-03-31",
+  "arquivo": "Escarlate_e_Violeta_Energia.json",
+  "logo": "",
+  "totalCartas": 24
+},
+{
+  "id": "Colecao_Classica_de_30_Anos",
+  "name": "Coleção Clássica de 30 Anos",
+  "codigo": "30C",
+  "dataLancamento": "2026-09-16",
+  "arquivo": "Colecao_Classica_de_30_Anos.json",
+  "logo": "",
+  "totalCartas": 30
 }
 ]

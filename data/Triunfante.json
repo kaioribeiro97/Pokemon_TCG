@@ -1,0 +1,620 @@
+[
+  {
+    "Pokemon": "Aggron",
+    "Coleção": "Triunfante",
+    "Número": "1/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/1/high.webp"
+  },
+  {
+    "Pokemon": "Altaria",
+    "Coleção": "Triunfante",
+    "Número": "2/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/2/high.webp"
+  },
+  {
+    "Pokemon": "Celebi",
+    "Coleção": "Triunfante",
+    "Número": "3/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/3/high.webp"
+  },
+  {
+    "Pokemon": "Drapion",
+    "Coleção": "Triunfante",
+    "Número": "4/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/4/high.webp"
+  },
+  {
+    "Pokemon": "Mamoswine",
+    "Coleção": "Triunfante",
+    "Número": "5/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/5/high.webp"
+  },
+  {
+    "Pokemon": "Nidoking",
+    "Coleção": "Triunfante",
+    "Número": "6/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/6/high.webp"
+  },
+  {
+    "Pokemon": "Porygon-Z",
+    "Coleção": "Triunfante",
+    "Número": "7/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/7/high.webp"
+  },
+  {
+    "Pokemon": "Rapidash",
+    "Coleção": "Triunfante",
+    "Número": "8/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/8/high.webp"
+  },
+  {
+    "Pokemon": "Solrock",
+    "Coleção": "Triunfante",
+    "Número": "9/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/9/high.webp"
+  },
+  {
+    "Pokemon": "Spiritomb",
+    "Coleção": "Triunfante",
+    "Número": "10/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/10/high.webp"
+  },
+  {
+    "Pokemon": "Venomoth",
+    "Coleção": "Triunfante",
+    "Número": "11/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/11/high.webp"
+  },
+  {
+    "Pokemon": "Victreebel",
+    "Coleção": "Triunfante",
+    "Número": "12/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/12/high.webp"
+  },
+  {
+    "Pokemon": "Ambipom",
+    "Coleção": "Triunfante",
+    "Número": "13/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/13/high.webp"
+  },
+  {
+    "Pokemon": "Banette",
+    "Coleção": "Triunfante",
+    "Número": "14/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/14/high.webp"
+  },
+  {
+    "Pokemon": "Bronzong",
+    "Coleção": "Triunfante",
+    "Número": "15/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/15/high.webp"
+  },
+  {
+    "Pokemon": "Carnivine",
+    "Coleção": "Triunfante",
+    "Número": "16/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/16/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Triunfante",
+    "Número": "17/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/17/high.webp"
+  },
+  {
+    "Pokemon": "Dragonite",
+    "Coleção": "Triunfante",
+    "Número": "18/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/18/high.webp"
+  },
+  {
+    "Pokemon": "Dugtrio",
+    "Coleção": "Triunfante",
+    "Número": "19/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/19/high.webp"
+  },
+  {
+    "Pokemon": "Electivire",
+    "Coleção": "Triunfante",
+    "Número": "20/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/20/high.webp"
+  },
+  {
+    "Pokemon": "Elekid",
+    "Coleção": "Triunfante",
+    "Número": "21/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/21/high.webp"
+  },
+  {
+    "Pokemon": "Golduck",
+    "Coleção": "Triunfante",
+    "Número": "22/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/22/high.webp"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "Triunfante",
+    "Número": "23/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/23/high.webp"
+  },
+  {
+    "Pokemon": "Kricketune",
+    "Coleção": "Triunfante",
+    "Número": "24/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/24/high.webp"
+  },
+  {
+    "Pokemon": "Lunatone",
+    "Coleção": "Triunfante",
+    "Número": "25/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/25/high.webp"
+  },
+  {
+    "Pokemon": "Machamp",
+    "Coleção": "Triunfante",
+    "Número": "26/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/26/high.webp"
+  },
+  {
+    "Pokemon": "Magmortar",
+    "Coleção": "Triunfante",
+    "Número": "27/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/27/high.webp"
+  },
+  {
+    "Pokemon": "Nidoqueen",
+    "Coleção": "Triunfante",
+    "Número": "28/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/28/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeot",
+    "Coleção": "Triunfante",
+    "Número": "29/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/29/high.webp"
+  },
+  {
+    "Pokemon": "Sharpedo",
+    "Coleção": "Triunfante",
+    "Número": "30/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/30/high.webp"
+  },
+  {
+    "Pokemon": "Wailord",
+    "Coleção": "Triunfante",
+    "Número": "31/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/31/high.webp"
+  },
+  {
+    "Pokemon": "Dragonair",
+    "Coleção": "Triunfante",
+    "Número": "32/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/32/high.webp"
+  },
+  {
+    "Pokemon": "Electabuzz",
+    "Coleção": "Triunfante",
+    "Número": "33/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/33/high.webp"
+  },
+  {
+    "Pokemon": "Electrode",
+    "Coleção": "Triunfante",
+    "Número": "34/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/34/high.webp"
+  },
+  {
+    "Pokemon": "Haunter",
+    "Coleção": "Triunfante",
+    "Número": "35/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/35/high.webp"
+  },
+  {
+    "Pokemon": "Kangaskhan",
+    "Coleção": "Triunfante",
+    "Número": "36/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/36/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Triunfante",
+    "Número": "37/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/37/high.webp"
+  },
+  {
+    "Pokemon": "Lickilicky",
+    "Coleção": "Triunfante",
+    "Número": "38/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/38/high.webp"
+  },
+  {
+    "Pokemon": "Luvdisc",
+    "Coleção": "Triunfante",
+    "Número": "39/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/39/high.webp"
+  },
+  {
+    "Pokemon": "Machoke",
+    "Coleção": "Triunfante",
+    "Número": "40/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/40/high.webp"
+  },
+  {
+    "Pokemon": "Magby",
+    "Coleção": "Triunfante",
+    "Número": "41/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/41/high.webp"
+  },
+  {
+    "Pokemon": "Magmar",
+    "Coleção": "Triunfante",
+    "Número": "42/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/42/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Triunfante",
+    "Número": "43/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/43/high.webp"
+  },
+  {
+    "Pokemon": "Marowak",
+    "Coleção": "Triunfante",
+    "Número": "44/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/44/high.webp"
+  },
+  {
+    "Pokemon": "Nidorina",
+    "Coleção": "Triunfante",
+    "Número": "45/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/45/high.webp"
+  },
+  {
+    "Pokemon": "Nidorino",
+    "Coleção": "Triunfante",
+    "Número": "46/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/46/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeotto",
+    "Coleção": "Triunfante",
+    "Número": "47/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/47/high.webp"
+  },
+  {
+    "Pokemon": "Piloswine",
+    "Coleção": "Triunfante",
+    "Número": "48/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/48/high.webp"
+  },
+  {
+    "Pokemon": "Porygon2",
+    "Coleção": "Triunfante",
+    "Número": "49/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/49/high.webp"
+  },
+  {
+    "Pokemon": "Tentacruel",
+    "Coleção": "Triunfante",
+    "Número": "50/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/50/high.webp"
+  },
+  {
+    "Pokemon": "Unown",
+    "Coleção": "Triunfante",
+    "Número": "51/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/51/high.webp"
+  },
+  {
+    "Pokemon": "Wailmer",
+    "Coleção": "Triunfante",
+    "Número": "52/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/52/high.webp"
+  },
+  {
+    "Pokemon": "Weepinbell",
+    "Coleção": "Triunfante",
+    "Número": "53/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/53/high.webp"
+  },
+  {
+    "Pokemon": "Yanmega",
+    "Coleção": "Triunfante",
+    "Número": "54/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/54/high.webp"
+  },
+  {
+    "Pokemon": "Aipom",
+    "Coleção": "Triunfante",
+    "Número": "55/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/55/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Triunfante",
+    "Número": "56/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/56/high.webp"
+  },
+  {
+    "Pokemon": "Bellsprout",
+    "Coleção": "Triunfante",
+    "Número": "57/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/57/high.webp"
+  },
+  {
+    "Pokemon": "Bronzor",
+    "Coleção": "Triunfante",
+    "Número": "58/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/58/high.webp"
+  },
+  {
+    "Pokemon": "Carvanha",
+    "Coleção": "Triunfante",
+    "Número": "59/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/59/high.webp"
+  },
+  {
+    "Pokemon": "Cubone",
+    "Coleção": "Triunfante",
+    "Número": "60/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/60/high.webp"
+  },
+  {
+    "Pokemon": "Diglett",
+    "Coleção": "Triunfante",
+    "Número": "61/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/61/high.webp"
+  },
+  {
+    "Pokemon": "Dratini",
+    "Coleção": "Triunfante",
+    "Número": "62/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/62/high.webp"
+  },
+  {
+    "Pokemon": "Gastly",
+    "Coleção": "Triunfante",
+    "Número": "63/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/63/high.webp"
+  },
+  {
+    "Pokemon": "Illumise",
+    "Coleção": "Triunfante",
+    "Número": "64/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/64/high.webp"
+  },
+  {
+    "Pokemon": "Kricketot",
+    "Coleção": "Triunfante",
+    "Número": "65/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/65/high.webp"
+  },
+  {
+    "Pokemon": "Lickitung",
+    "Coleção": "Triunfante",
+    "Número": "66/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/66/high.webp"
+  },
+  {
+    "Pokemon": "Machop",
+    "Coleção": "Triunfante",
+    "Número": "67/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/67/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Triunfante",
+    "Número": "68/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/68/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran ♀",
+    "Coleção": "Triunfante",
+    "Número": "69/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/69/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran ♂",
+    "Coleção": "Triunfante",
+    "Número": "70/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/70/high.webp"
+  },
+  {
+    "Pokemon": "Pidgey",
+    "Coleção": "Triunfante",
+    "Número": "71/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/71/high.webp"
+  },
+  {
+    "Pokemon": "Ponyta",
+    "Coleção": "Triunfante",
+    "Número": "72/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/72/high.webp"
+  },
+  {
+    "Pokemon": "Porygon",
+    "Coleção": "Triunfante",
+    "Número": "73/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/73/high.webp"
+  },
+  {
+    "Pokemon": "Psyduck",
+    "Coleção": "Triunfante",
+    "Número": "74/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/74/high.webp"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Triunfante",
+    "Número": "75/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/75/high.webp"
+  },
+  {
+    "Pokemon": "Skorupi",
+    "Coleção": "Triunfante",
+    "Número": "76/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/76/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "Triunfante",
+    "Número": "77/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/77/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Triunfante",
+    "Número": "78/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/78/high.webp"
+  },
+  {
+    "Pokemon": "Swinub",
+    "Coleção": "Triunfante",
+    "Número": "79/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/79/high.webp"
+  },
+  {
+    "Pokemon": "Tentacool",
+    "Coleção": "Triunfante",
+    "Número": "80/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/80/high.webp"
+  },
+  {
+    "Pokemon": "Venonat",
+    "Coleção": "Triunfante",
+    "Número": "81/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/81/high.webp"
+  },
+  {
+    "Pokemon": "Volbeat",
+    "Coleção": "Triunfante",
+    "Número": "82/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/82/high.webp"
+  },
+  {
+    "Pokemon": "Voltorb",
+    "Coleção": "Triunfante",
+    "Número": "83/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/83/high.webp"
+  },
+  {
+    "Pokemon": "Yanma",
+    "Coleção": "Triunfante",
+    "Número": "84/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/84/high.webp"
+  },
+  {
+    "Pokemon": "Black Belt",
+    "Coleção": "Triunfante",
+    "Número": "85/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/85/high.webp"
+  },
+  {
+    "Pokemon": "Indigo Plateau",
+    "Coleção": "Triunfante",
+    "Número": "86/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/86/high.webp"
+  },
+  {
+    "Pokemon": "Junk Arm",
+    "Coleção": "Triunfante",
+    "Número": "87/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/87/high.webp"
+  },
+  {
+    "Pokemon": "Seeker",
+    "Coleção": "Triunfante",
+    "Número": "88/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/88/high.webp"
+  },
+  {
+    "Pokemon": "Twins",
+    "Coleção": "Triunfante",
+    "Número": "89/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/89/high.webp"
+  },
+  {
+    "Pokemon": "Rescue Energy",
+    "Coleção": "Triunfante",
+    "Número": "90/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/90/high.webp"
+  },
+  {
+    "Pokemon": "Absol",
+    "Coleção": "Triunfante",
+    "Número": "91/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/91/high.webp"
+  },
+  {
+    "Pokemon": "Celebi",
+    "Coleção": "Triunfante",
+    "Número": "92/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/92/high.webp"
+  },
+  {
+    "Pokemon": "Electrode",
+    "Coleção": "Triunfante",
+    "Número": "93/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/93/high.webp"
+  },
+  {
+    "Pokemon": "Gengar",
+    "Coleção": "Triunfante",
+    "Número": "94/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/94/high.webp"
+  },
+  {
+    "Pokemon": "Machamp",
+    "Coleção": "Triunfante",
+    "Número": "95/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/95/high.webp"
+  },
+  {
+    "Pokemon": "Magnezone",
+    "Coleção": "Triunfante",
+    "Número": "96/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/96/high.webp"
+  },
+  {
+    "Pokemon": "Mew",
+    "Coleção": "Triunfante",
+    "Número": "97/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/97/high.webp"
+  },
+  {
+    "Pokemon": "Yanmega",
+    "Coleção": "Triunfante",
+    "Número": "98/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/98/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai e Cresselia-LEGEND",
+    "Coleção": "Triunfante",
+    "Número": "99/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/99/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai e Cresselia-LEGEND",
+    "Coleção": "Triunfante",
+    "Número": "100/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/100/high.webp"
+  },
+  {
+    "Pokemon": "Palkia e Dialga-LEGEND",
+    "Coleção": "Triunfante",
+    "Número": "101/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/101/high.webp"
+  },
+  {
+    "Pokemon": "Palkia e Dialga-LEGEND",
+    "Coleção": "Triunfante",
+    "Número": "102/102",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/102/high.webp"
+  },
+  {
+    "Pokemon": "Alph Lithograph",
+    "Coleção": "Triunfante",
+    "Número": "FOUR",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss4/FOUR/high.webp"
+  }
+]

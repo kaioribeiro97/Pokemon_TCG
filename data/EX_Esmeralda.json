@@ -1,0 +1,644 @@
+[
+  {
+    "Pokemon": "Blaziken",
+    "Coleção": "EX Esmeralda",
+    "Número": "1/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/1/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "EX Esmeralda",
+    "Número": "2/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/2/high.webp"
+  },
+  {
+    "Pokemon": "Exploud",
+    "Coleção": "EX Esmeralda",
+    "Número": "3/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/3/high.webp"
+  },
+  {
+    "Pokemon": "Gardevoir",
+    "Coleção": "EX Esmeralda",
+    "Número": "4/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/4/high.webp"
+  },
+  {
+    "Pokemon": "Groudon",
+    "Coleção": "EX Esmeralda",
+    "Número": "5/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/5/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre",
+    "Coleção": "EX Esmeralda",
+    "Número": "6/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/6/high.webp"
+  },
+  {
+    "Pokemon": "Manectric",
+    "Coleção": "EX Esmeralda",
+    "Número": "7/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/7/high.webp"
+  },
+  {
+    "Pokemon": "Milotic",
+    "Coleção": "EX Esmeralda",
+    "Número": "8/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/8/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza",
+    "Coleção": "EX Esmeralda",
+    "Número": "9/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/9/high.webp"
+  },
+  {
+    "Pokemon": "Sceptile",
+    "Coleção": "EX Esmeralda",
+    "Número": "10/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/10/high.webp"
+  },
+  {
+    "Pokemon": "Swampert",
+    "Coleção": "EX Esmeralda",
+    "Número": "11/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/11/high.webp"
+  },
+  {
+    "Pokemon": "Chimecho",
+    "Coleção": "EX Esmeralda",
+    "Número": "12/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/12/high.webp"
+  },
+  {
+    "Pokemon": "Glalie",
+    "Coleção": "EX Esmeralda",
+    "Número": "13/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/13/high.webp"
+  },
+  {
+    "Pokemon": "Groudon",
+    "Coleção": "EX Esmeralda",
+    "Número": "14/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/14/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre",
+    "Coleção": "EX Esmeralda",
+    "Número": "15/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/15/high.webp"
+  },
+  {
+    "Pokemon": "Manectric",
+    "Coleção": "EX Esmeralda",
+    "Número": "16/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/16/high.webp"
+  },
+  {
+    "Pokemon": "Nosepass",
+    "Coleção": "EX Esmeralda",
+    "Número": "17/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/17/high.webp"
+  },
+  {
+    "Pokemon": "Relicanth",
+    "Coleção": "EX Esmeralda",
+    "Número": "18/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/18/high.webp"
+  },
+  {
+    "Pokemon": "Rhydon",
+    "Coleção": "EX Esmeralda",
+    "Número": "19/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/19/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "EX Esmeralda",
+    "Número": "20/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/20/high.webp"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "EX Esmeralda",
+    "Número": "21/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/21/high.webp"
+  },
+  {
+    "Pokemon": "Breloom",
+    "Coleção": "EX Esmeralda",
+    "Número": "22/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/22/high.webp"
+  },
+  {
+    "Pokemon": "Camerupt",
+    "Coleção": "EX Esmeralda",
+    "Número": "23/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/23/high.webp"
+  },
+  {
+    "Pokemon": "Claydol",
+    "Coleção": "EX Esmeralda",
+    "Número": "24/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/24/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "EX Esmeralda",
+    "Número": "25/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/25/high.webp"
+  },
+  {
+    "Pokemon": "Dodrio",
+    "Coleção": "EX Esmeralda",
+    "Número": "26/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/26/high.webp"
+  },
+  {
+    "Pokemon": "Electrode",
+    "Coleção": "EX Esmeralda",
+    "Número": "27/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/27/high.webp"
+  },
+  {
+    "Pokemon": "Grovyle",
+    "Coleção": "EX Esmeralda",
+    "Número": "28/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/28/high.webp"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "EX Esmeralda",
+    "Número": "29/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/29/high.webp"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "EX Esmeralda",
+    "Número": "30/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/30/high.webp"
+  },
+  {
+    "Pokemon": "Hariyama",
+    "Coleção": "EX Esmeralda",
+    "Número": "31/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/31/high.webp"
+  },
+  {
+    "Pokemon": "Illumise",
+    "Coleção": "EX Esmeralda",
+    "Número": "32/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/32/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "EX Esmeralda",
+    "Número": "33/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/33/high.webp"
+  },
+  {
+    "Pokemon": "Linoone",
+    "Coleção": "EX Esmeralda",
+    "Número": "34/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/34/high.webp"
+  },
+  {
+    "Pokemon": "Loudred",
+    "Coleção": "EX Esmeralda",
+    "Número": "35/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/35/high.webp"
+  },
+  {
+    "Pokemon": "Marshtomp",
+    "Coleção": "EX Esmeralda",
+    "Número": "36/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/36/high.webp"
+  },
+  {
+    "Pokemon": "Minun",
+    "Coleção": "EX Esmeralda",
+    "Número": "37/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/37/high.webp"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "EX Esmeralda",
+    "Número": "38/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/38/high.webp"
+  },
+  {
+    "Pokemon": "Plusle",
+    "Coleção": "EX Esmeralda",
+    "Número": "39/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/39/high.webp"
+  },
+  {
+    "Pokemon": "Swalot",
+    "Coleção": "EX Esmeralda",
+    "Número": "40/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/40/high.webp"
+  },
+  {
+    "Pokemon": "Swellow",
+    "Coleção": "EX Esmeralda",
+    "Número": "41/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/41/high.webp"
+  },
+  {
+    "Pokemon": "Volbeat",
+    "Coleção": "EX Esmeralda",
+    "Número": "42/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/42/high.webp"
+  },
+  {
+    "Pokemon": "Baltoy",
+    "Coleção": "EX Esmeralda",
+    "Número": "43/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/43/high.webp"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "EX Esmeralda",
+    "Número": "44/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/44/high.webp"
+  },
+  {
+    "Pokemon": "Doduo",
+    "Coleção": "EX Esmeralda",
+    "Número": "45/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/45/high.webp"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "EX Esmeralda",
+    "Número": "46/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/46/high.webp"
+  },
+  {
+    "Pokemon": "Electrike",
+    "Coleção": "EX Esmeralda",
+    "Número": "47/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/47/high.webp"
+  },
+  {
+    "Pokemon": "Electrike",
+    "Coleção": "EX Esmeralda",
+    "Número": "48/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/48/high.webp"
+  },
+  {
+    "Pokemon": "Feebas",
+    "Coleção": "EX Esmeralda",
+    "Número": "49/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/49/high.webp"
+  },
+  {
+    "Pokemon": "Feebas",
+    "Coleção": "EX Esmeralda",
+    "Número": "50/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/50/high.webp"
+  },
+  {
+    "Pokemon": "Gulpin",
+    "Coleção": "EX Esmeralda",
+    "Número": "51/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/51/high.webp"
+  },
+  {
+    "Pokemon": "Larvitar",
+    "Coleção": "EX Esmeralda",
+    "Número": "52/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/52/high.webp"
+  },
+  {
+    "Pokemon": "Luvdisc",
+    "Coleção": "EX Esmeralda",
+    "Número": "53/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/53/high.webp"
+  },
+  {
+    "Pokemon": "Makuhita",
+    "Coleção": "EX Esmeralda",
+    "Número": "54/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/54/high.webp"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "EX Esmeralda",
+    "Número": "55/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/55/high.webp"
+  },
+  {
+    "Pokemon": "Mudkip",
+    "Coleção": "EX Esmeralda",
+    "Número": "56/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/56/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "EX Esmeralda",
+    "Número": "57/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/57/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "EX Esmeralda",
+    "Número": "58/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/58/high.webp"
+  },
+  {
+    "Pokemon": "Pichu",
+    "Coleção": "EX Esmeralda",
+    "Número": "59/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/59/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu",
+    "Coleção": "EX Esmeralda",
+    "Número": "60/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/60/high.webp"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "EX Esmeralda",
+    "Número": "61/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/61/high.webp"
+  },
+  {
+    "Pokemon": "Rhyhorn",
+    "Coleção": "EX Esmeralda",
+    "Número": "62/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/62/high.webp"
+  },
+  {
+    "Pokemon": "Shroomish",
+    "Coleção": "EX Esmeralda",
+    "Número": "63/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/63/high.webp"
+  },
+  {
+    "Pokemon": "Snorunt",
+    "Coleção": "EX Esmeralda",
+    "Número": "64/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/64/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "EX Esmeralda",
+    "Número": "65/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/65/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "EX Esmeralda",
+    "Número": "66/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/66/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "EX Esmeralda",
+    "Número": "67/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/67/high.webp"
+  },
+  {
+    "Pokemon": "Taillow",
+    "Coleção": "EX Esmeralda",
+    "Número": "68/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/68/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "EX Esmeralda",
+    "Número": "69/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/69/high.webp"
+  },
+  {
+    "Pokemon": "Treecko",
+    "Coleção": "EX Esmeralda",
+    "Número": "70/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/70/high.webp"
+  },
+  {
+    "Pokemon": "Voltorb",
+    "Coleção": "EX Esmeralda",
+    "Número": "71/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/71/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "EX Esmeralda",
+    "Número": "72/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/72/high.webp"
+  },
+  {
+    "Pokemon": "Whismur",
+    "Coleção": "EX Esmeralda",
+    "Número": "73/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/73/high.webp"
+  },
+  {
+    "Pokemon": "Zigzagoon",
+    "Coleção": "EX Esmeralda",
+    "Número": "74/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/74/high.webp"
+  },
+  {
+    "Pokemon": "Battle Frontier",
+    "Coleção": "EX Esmeralda",
+    "Número": "75/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/75/high.webp"
+  },
+  {
+    "Pokemon": "Double Full Heal",
+    "Coleção": "EX Esmeralda",
+    "Número": "76/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/76/high.webp"
+  },
+  {
+    "Pokemon": "Lanette's Net Search",
+    "Coleção": "EX Esmeralda",
+    "Número": "77/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/77/high.webp"
+  },
+  {
+    "Pokemon": "Fruta Lum",
+    "Coleção": "EX Esmeralda",
+    "Número": "78/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/78/high.webp"
+  },
+  {
+    "Pokemon": "Mr. Stone's Project",
+    "Coleção": "EX Esmeralda",
+    "Número": "79/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/79/high.webp"
+  },
+  {
+    "Pokemon": "Oran Berry",
+    "Coleção": "EX Esmeralda",
+    "Número": "80/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/80/high.webp"
+  },
+  {
+    "Pokemon": "PokéNav",
+    "Coleção": "EX Esmeralda",
+    "Número": "81/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/81/high.webp"
+  },
+  {
+    "Pokemon": "Professor Birch",
+    "Coleção": "EX Esmeralda",
+    "Número": "82/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/82/high.webp"
+  },
+  {
+    "Pokemon": "Doce Raro",
+    "Coleção": "EX Esmeralda",
+    "Número": "83/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/83/high.webp"
+  },
+  {
+    "Pokemon": "Scott",
+    "Coleção": "EX Esmeralda",
+    "Número": "84/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/84/high.webp"
+  },
+  {
+    "Pokemon": "Wally's Training",
+    "Coleção": "EX Esmeralda",
+    "Número": "85/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/85/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "EX Esmeralda",
+    "Número": "86/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/86/high.webp"
+  },
+  {
+    "Pokemon": "Double Rainbow Energy",
+    "Coleção": "EX Esmeralda",
+    "Número": "87/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/87/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "EX Esmeralda",
+    "Número": "88/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/88/high.webp"
+  },
+  {
+    "Pokemon": "Multi Energy",
+    "Coleção": "EX Esmeralda",
+    "Número": "89/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/89/high.webp"
+  },
+  {
+    "Pokemon": "Altaria ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "90/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/90/high.webp"
+  },
+  {
+    "Pokemon": "Cacturne ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "91/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/91/high.webp"
+  },
+  {
+    "Pokemon": "Camerupt ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "92/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/92/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "93/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/93/high.webp"
+  },
+  {
+    "Pokemon": "Dusclops ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "94/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/94/high.webp"
+  },
+  {
+    "Pokemon": "Medicham ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "95/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/95/high.webp"
+  },
+  {
+    "Pokemon": "Milotic ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "96/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/96/high.webp"
+  },
+  {
+    "Pokemon": "Raichu ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "97/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/97/high.webp"
+  },
+  {
+    "Pokemon": "Regice ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "98/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/98/high.webp"
+  },
+  {
+    "Pokemon": "Regirock ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "99/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/99/high.webp"
+  },
+  {
+    "Pokemon": "Registeel ex",
+    "Coleção": "EX Esmeralda",
+    "Número": "100/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/100/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Grama",
+    "Coleção": "EX Esmeralda",
+    "Número": "101/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/101/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Fogo",
+    "Coleção": "EX Esmeralda",
+    "Número": "102/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/102/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Água",
+    "Coleção": "EX Esmeralda",
+    "Número": "103/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/103/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Raio",
+    "Coleção": "EX Esmeralda",
+    "Número": "104/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/104/high.webp"
+  },
+  {
+    "Pokemon": "Energia Psíquica",
+    "Coleção": "EX Esmeralda",
+    "Número": "105/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/105/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Luta",
+    "Coleção": "EX Esmeralda",
+    "Número": "106/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/106/high.webp"
+  },
+  {
+    "Pokemon": "Farfetch'd",
+    "Coleção": "EX Esmeralda",
+    "Número": "107/106",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex9/107/high.webp"
+  }
+]

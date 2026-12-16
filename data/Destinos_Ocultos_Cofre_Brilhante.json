@@ -1,0 +1,566 @@
+[
+  {
+    "Pokemon": "Scyther",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV1",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV1/high.webp"
+  },
+  {
+    "Pokemon": "Quagsire",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV10",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV10/high.webp"
+  },
+  {
+    "Pokemon": "Froakie",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV11",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV11/high.webp"
+  },
+  {
+    "Pokemon": "Frogadier",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV12",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV12/high.webp"
+  },
+  {
+    "Pokemon": "Voltorb",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV13",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV13/high.webp"
+  },
+  {
+    "Pokemon": "Xurkitree",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV14",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV14/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV15",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV15/high.webp"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV16",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV16/high.webp"
+  },
+  {
+    "Pokemon": "Inkay",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV17",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV17/high.webp"
+  },
+  {
+    "Pokemon": "Malamar",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV18",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV18/high.webp"
+  },
+  {
+    "Pokemon": "Poipole",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV19",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV19/high.webp"
+  },
+  {
+    "Pokemon": "Rowlet",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV2",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV2/high.webp"
+  },
+  {
+    "Pokemon": "Sudowoodo",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV20",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV20/high.webp"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV21",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV21/high.webp"
+  },
+  {
+    "Pokemon": "Lucario",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV22",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV22/high.webp"
+  },
+  {
+    "Pokemon": "Rockruff",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV23",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV23/high.webp"
+  },
+  {
+    "Pokemon": "Buzzwole",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV24",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV24/high.webp"
+  },
+  {
+    "Pokemon": "Zorua",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV25",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV25/high.webp"
+  },
+  {
+    "Pokemon": "Guzzlord",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV26",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV26/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV27",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV27/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV28",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV28/high.webp"
+  },
+  {
+    "Pokemon": "Magnezone",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV29",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV29/high.webp"
+  },
+  {
+    "Pokemon": "Dartrix",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV3",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV3/high.webp"
+  },
+  {
+    "Pokemon": "Beldum",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV30",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV30/high.webp"
+  },
+  {
+    "Pokemon": "Metang",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV31",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV31/high.webp"
+  },
+  {
+    "Pokemon": "Celesteela",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV32",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV32/high.webp"
+  },
+  {
+    "Pokemon": "Kartana",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV33",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV33/high.webp"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV34",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV34/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV35",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV35/high.webp"
+  },
+  {
+    "Pokemon": "Diancie",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV36",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV36/high.webp"
+  },
+  {
+    "Pokemon": "Altaria",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV37",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV37/high.webp"
+  },
+  {
+    "Pokemon": "Gible",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV38",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV38/high.webp"
+  },
+  {
+    "Pokemon": "Gabite",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV39",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV39/high.webp"
+  },
+  {
+    "Pokemon": "Wimpod",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV4",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV4/high.webp"
+  },
+  {
+    "Pokemon": "Garchomp",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV40",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV40/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV41",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV41/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV42",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV42/high.webp"
+  },
+  {
+    "Pokemon": "Noibat",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV43",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV43/high.webp"
+  },
+  {
+    "Pokemon": "Oranguru",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV44",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV44/high.webp"
+  },
+  {
+    "Pokemon": "Tipo Nulo",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV45",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV45/high.webp"
+  },
+  {
+    "Pokemon": "Leafeon-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV46",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV46/high.webp"
+  },
+  {
+    "Pokemon": "Decidueye-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV47",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV47/high.webp"
+  },
+  {
+    "Pokemon": "Golisopod-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV48",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV48/high.webp"
+  },
+  {
+    "Pokemon": "Charizard-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV49",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV49/high.webp"
+  },
+  {
+    "Pokemon": "Pheromosa",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV5",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV5/high.webp"
+  },
+  {
+    "Pokemon": "Ho-Oh-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV50",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV50/high.webp"
+  },
+  {
+    "Pokemon": "Reshiram-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV51",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV51/high.webp"
+  },
+  {
+    "Pokemon": "Turtonator-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV52",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV52/high.webp"
+  },
+  {
+    "Pokemon": "Alolan Ninetales-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV53",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV53/high.webp"
+  },
+  {
+    "Pokemon": "Articuno-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV54",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV54/high.webp"
+  },
+  {
+    "Pokemon": "Glaceon-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV55",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV55/high.webp"
+  },
+  {
+    "Pokemon": "Greninja-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV56",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV56/high.webp"
+  },
+  {
+    "Pokemon": "Electrode-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV57",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV57/high.webp"
+  },
+  {
+    "Pokemon": "Xurkitree-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV58",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV58/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV59",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV59/high.webp"
+  },
+  {
+    "Pokemon": "Charmander",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV6",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV6/high.webp"
+  },
+  {
+    "Pokemon": "Espeon-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV60",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV60/high.webp"
+  },
+  {
+    "Pokemon": "Banette-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV61",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV61/high.webp"
+  },
+  {
+    "Pokemon": "Nihilego-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV62",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV62/high.webp"
+  },
+  {
+    "Pokemon": "Naganadel-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV63",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV63/high.webp"
+  },
+  {
+    "Pokemon": "Lucario-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV64",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV64/high.webp"
+  },
+  {
+    "Pokemon": "Zygarde-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV65",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV65/high.webp"
+  },
+  {
+    "Pokemon": "Lycanroc-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV66",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV66/high.webp"
+  },
+  {
+    "Pokemon": "Lycanroc-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV67",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV67/high.webp"
+  },
+  {
+    "Pokemon": "Buzzwole-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV68",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV68/high.webp"
+  },
+  {
+    "Pokemon": "Umbreon-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV69",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV69/high.webp"
+  },
+  {
+    "Pokemon": "Charmeleon",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV7",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV7/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV70",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV70/high.webp"
+  },
+  {
+    "Pokemon": "Guzzlord-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV71",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV71/high.webp"
+  },
+  {
+    "Pokemon": "Scizor-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV72",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV72/high.webp"
+  },
+  {
+    "Pokemon": "Kartana-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV73",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV73/high.webp"
+  },
+  {
+    "Pokemon": "Stakataka-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV74",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV74/high.webp"
+  },
+  {
+    "Pokemon": "Gardevoir-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV75",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV75/high.webp"
+  },
+  {
+    "Pokemon": "Sylveon-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV76",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV76/high.webp"
+  },
+  {
+    "Pokemon": "Altaria-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV77",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV77/high.webp"
+  },
+  {
+    "Pokemon": "Noivern-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV78",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV78/high.webp"
+  },
+  {
+    "Pokemon": "Silvally-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV79",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV79/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix de Alola",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV8",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV8/high.webp"
+  },
+  {
+    "Pokemon": "Drampa-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV80",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV80/high.webp"
+  },
+  {
+    "Pokemon": "Funcionários da Aether",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV81",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV81/high.webp"
+  },
+  {
+    "Pokemon": "Cíntia",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV82",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV82/high.webp"
+  },
+  {
+    "Pokemon": "Pescador",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV83",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV83/high.webp"
+  },
+  {
+    "Pokemon": "Guzma",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV84",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV84/high.webp"
+  },
+  {
+    "Pokemon": "Montanhista",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV85",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV85/high.webp"
+  },
+  {
+    "Pokemon": "Dama",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV86",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV86/high.webp"
+  },
+  {
+    "Pokemon": "Reserva Paraíso Aether",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV87",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV87/high.webp"
+  },
+  {
+    "Pokemon": "Ladeira Brooklet",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV88",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV88/high.webp"
+  },
+  {
+    "Pokemon": "Monte Coronet",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV89",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV89/high.webp"
+  },
+  {
+    "Pokemon": "Wooper",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV9",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV9/high.webp"
+  },
+  {
+    "Pokemon": "Santuário da Punição",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV90",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV90/high.webp"
+  },
+  {
+    "Pokemon": "Tapu Bulu-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV91",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV91/high.webp"
+  },
+  {
+    "Pokemon": "Tapu Fini-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV92",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV92/high.webp"
+  },
+  {
+    "Pokemon": "Tapu Koko-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV93",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV93/high.webp"
+  },
+  {
+    "Pokemon": "Tapu Lele-GX",
+    "Coleção": "Destinos Ocultos Cofre Brilhante",
+    "Número": "SV94",
+    "Imagem": "https://assets.tcgdex.net/en/sm/sma/SV94/high.webp"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "Pokemon": "Armaldo",
+    "Coleção": "Sandstorm",
+    "Número": "1/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/1/high.webp"
+  },
+  {
+    "Pokemon": "Cacturne",
+    "Coleção": "Sandstorm",
+    "Número": "2/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/2/high.webp"
+  },
+  {
+    "Pokemon": "Cradily",
+    "Coleção": "Sandstorm",
+    "Número": "3/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/3/high.webp"
+  },
+  {
+    "Pokemon": "Dusclops",
+    "Coleção": "Sandstorm",
+    "Número": "4/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/4/high.webp"
+  },
+  {
+    "Pokemon": "Flareon",
+    "Coleção": "Sandstorm",
+    "Número": "5/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/5/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon",
+    "Coleção": "Sandstorm",
+    "Número": "6/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/6/high.webp"
+  },
+  {
+    "Pokemon": "Ludicolo",
+    "Coleção": "Sandstorm",
+    "Número": "7/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/7/high.webp"
+  },
+  {
+    "Pokemon": "Lunatone",
+    "Coleção": "Sandstorm",
+    "Número": "8/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/8/high.webp"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Sandstorm",
+    "Número": "9/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/9/high.webp"
+  },
+  {
+    "Pokemon": "Sableye",
+    "Coleção": "Sandstorm",
+    "Número": "10/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/10/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Sandstorm",
+    "Número": "11/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/11/high.webp"
+  },
+  {
+    "Pokemon": "Shiftry",
+    "Coleção": "Sandstorm",
+    "Número": "12/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/12/high.webp"
+  },
+  {
+    "Pokemon": "Solrock",
+    "Coleção": "Sandstorm",
+    "Número": "13/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/13/high.webp"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Sandstorm",
+    "Número": "14/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/14/high.webp"
+  },
+  {
+    "Pokemon": "Arcanine",
+    "Coleção": "Sandstorm",
+    "Número": "15/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/15/high.webp"
+  },
+  {
+    "Pokemon": "Espeon",
+    "Coleção": "Sandstorm",
+    "Número": "16/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/16/high.webp"
+  },
+  {
+    "Pokemon": "Golduck",
+    "Coleção": "Sandstorm",
+    "Número": "17/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/17/high.webp"
+  },
+  {
+    "Pokemon": "Kecleon",
+    "Coleção": "Sandstorm",
+    "Número": "18/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/18/high.webp"
+  },
+  {
+    "Pokemon": "Omastar",
+    "Coleção": "Sandstorm",
+    "Número": "19/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/19/high.webp"
+  },
+  {
+    "Pokemon": "Pichu",
+    "Coleção": "Sandstorm",
+    "Número": "20/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/20/high.webp"
+  },
+  {
+    "Pokemon": "Sandslash",
+    "Coleção": "Sandstorm",
+    "Número": "21/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/21/high.webp"
+  },
+  {
+    "Pokemon": "Shiftry",
+    "Coleção": "Sandstorm",
+    "Número": "22/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/22/high.webp"
+  },
+  {
+    "Pokemon": "Steelix",
+    "Coleção": "Sandstorm",
+    "Número": "23/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/23/high.webp"
+  },
+  {
+    "Pokemon": "Umbreon",
+    "Coleção": "Sandstorm",
+    "Número": "24/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/24/high.webp"
+  },
+  {
+    "Pokemon": "Vaporeon",
+    "Coleção": "Sandstorm",
+    "Número": "25/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/25/high.webp"
+  },
+  {
+    "Pokemon": "Wobbuffet",
+    "Coleção": "Sandstorm",
+    "Número": "26/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/26/high.webp"
+  },
+  {
+    "Pokemon": "Anorith",
+    "Coleção": "Sandstorm",
+    "Número": "27/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/27/high.webp"
+  },
+  {
+    "Pokemon": "Anorith",
+    "Coleção": "Sandstorm",
+    "Número": "28/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/28/high.webp"
+  },
+  {
+    "Pokemon": "Arbok",
+    "Coleção": "Sandstorm",
+    "Número": "29/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/29/high.webp"
+  },
+  {
+    "Pokemon": "Azumarill",
+    "Coleção": "Sandstorm",
+    "Número": "30/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/30/high.webp"
+  },
+  {
+    "Pokemon": "Azurill",
+    "Coleção": "Sandstorm",
+    "Número": "31/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/31/high.webp"
+  },
+  {
+    "Pokemon": "Baltoy",
+    "Coleção": "Sandstorm",
+    "Número": "32/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/32/high.webp"
+  },
+  {
+    "Pokemon": "Breloom",
+    "Coleção": "Sandstorm",
+    "Número": "33/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/33/high.webp"
+  },
+  {
+    "Pokemon": "Delcatty",
+    "Coleção": "Sandstorm",
+    "Número": "34/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/34/high.webp"
+  },
+  {
+    "Pokemon": "Electabuzz",
+    "Coleção": "Sandstorm",
+    "Número": "35/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/35/high.webp"
+  },
+  {
+    "Pokemon": "Elekid",
+    "Coleção": "Sandstorm",
+    "Número": "36/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/36/high.webp"
+  },
+  {
+    "Pokemon": "Fearow",
+    "Coleção": "Sandstorm",
+    "Número": "37/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/37/high.webp"
+  },
+  {
+    "Pokemon": "Illumise",
+    "Coleção": "Sandstorm",
+    "Número": "38/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/38/high.webp"
+  },
+  {
+    "Pokemon": "Kabuto",
+    "Coleção": "Sandstorm",
+    "Número": "39/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/39/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Sandstorm",
+    "Número": "40/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/40/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Sandstorm",
+    "Número": "41/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/41/high.webp"
+  },
+  {
+    "Pokemon": "Lileep",
+    "Coleção": "Sandstorm",
+    "Número": "42/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/42/high.webp"
+  },
+  {
+    "Pokemon": "Lileep",
+    "Coleção": "Sandstorm",
+    "Número": "43/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/43/high.webp"
+  },
+  {
+    "Pokemon": "Linoone",
+    "Coleção": "Sandstorm",
+    "Número": "44/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/44/high.webp"
+  },
+  {
+    "Pokemon": "Lombre",
+    "Coleção": "Sandstorm",
+    "Número": "45/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/45/high.webp"
+  },
+  {
+    "Pokemon": "Lombre",
+    "Coleção": "Sandstorm",
+    "Número": "46/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/46/high.webp"
+  },
+  {
+    "Pokemon": "Murkrow",
+    "Coleção": "Sandstorm",
+    "Número": "47/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/47/high.webp"
+  },
+  {
+    "Pokemon": "Nuzleaf",
+    "Coleção": "Sandstorm",
+    "Número": "48/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/48/high.webp"
+  },
+  {
+    "Pokemon": "Nuzleaf",
+    "Coleção": "Sandstorm",
+    "Número": "49/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/49/high.webp"
+  },
+  {
+    "Pokemon": "Pelipper",
+    "Coleção": "Sandstorm",
+    "Número": "50/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/50/high.webp"
+  },
+  {
+    "Pokemon": "Quilava",
+    "Coleção": "Sandstorm",
+    "Número": "51/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/51/high.webp"
+  },
+  {
+    "Pokemon": "Vigoroth",
+    "Coleção": "Sandstorm",
+    "Número": "52/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/52/high.webp"
+  },
+  {
+    "Pokemon": "Volbeat",
+    "Coleção": "Sandstorm",
+    "Número": "53/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/53/high.webp"
+  },
+  {
+    "Pokemon": "Wynaut",
+    "Coleção": "Sandstorm",
+    "Número": "54/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/54/high.webp"
+  },
+  {
+    "Pokemon": "Xatu",
+    "Coleção": "Sandstorm",
+    "Número": "55/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/55/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Sandstorm",
+    "Número": "56/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/56/high.webp"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "Sandstorm",
+    "Número": "57/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/57/high.webp"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "Sandstorm",
+    "Número": "58/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/58/high.webp"
+  },
+  {
+    "Pokemon": "Cyndaquil",
+    "Coleção": "Sandstorm",
+    "Número": "59/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/59/high.webp"
+  },
+  {
+    "Pokemon": "Dunsparce",
+    "Coleção": "Sandstorm",
+    "Número": "60/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/60/high.webp"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "Sandstorm",
+    "Número": "61/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/61/high.webp"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "Sandstorm",
+    "Número": "62/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/62/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Sandstorm",
+    "Número": "63/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/63/high.webp"
+  },
+  {
+    "Pokemon": "Ekans",
+    "Coleção": "Sandstorm",
+    "Número": "64/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/64/high.webp"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Sandstorm",
+    "Número": "65/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/65/high.webp"
+  },
+  {
+    "Pokemon": "Lotad",
+    "Coleção": "Sandstorm",
+    "Número": "66/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/66/high.webp"
+  },
+  {
+    "Pokemon": "Lotad",
+    "Coleção": "Sandstorm",
+    "Número": "67/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/67/high.webp"
+  },
+  {
+    "Pokemon": "Marill",
+    "Coleção": "Sandstorm",
+    "Número": "68/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/68/high.webp"
+  },
+  {
+    "Pokemon": "Natu",
+    "Coleção": "Sandstorm",
+    "Número": "69/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/69/high.webp"
+  },
+  {
+    "Pokemon": "Omanyte",
+    "Coleção": "Sandstorm",
+    "Número": "70/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/70/high.webp"
+  },
+  {
+    "Pokemon": "Onix",
+    "Coleção": "Sandstorm",
+    "Número": "71/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/71/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu",
+    "Coleção": "Sandstorm",
+    "Número": "72/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/72/high.webp"
+  },
+  {
+    "Pokemon": "Psyduck",
+    "Coleção": "Sandstorm",
+    "Número": "73/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/73/high.webp"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Sandstorm",
+    "Número": "74/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/74/high.webp"
+  },
+  {
+    "Pokemon": "Sandshrew",
+    "Coleção": "Sandstorm",
+    "Número": "75/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/75/high.webp"
+  },
+  {
+    "Pokemon": "Seedot",
+    "Coleção": "Sandstorm",
+    "Número": "76/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/76/high.webp"
+  },
+  {
+    "Pokemon": "Seedot",
+    "Coleção": "Sandstorm",
+    "Número": "77/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/77/high.webp"
+  },
+  {
+    "Pokemon": "Shroomish",
+    "Coleção": "Sandstorm",
+    "Número": "78/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/78/high.webp"
+  },
+  {
+    "Pokemon": "Skitty",
+    "Coleção": "Sandstorm",
+    "Número": "79/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/79/high.webp"
+  },
+  {
+    "Pokemon": "Slakoth",
+    "Coleção": "Sandstorm",
+    "Número": "80/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/80/high.webp"
+  },
+  {
+    "Pokemon": "Spearow",
+    "Coleção": "Sandstorm",
+    "Número": "81/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/81/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch",
+    "Coleção": "Sandstorm",
+    "Número": "82/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/82/high.webp"
+  },
+  {
+    "Pokemon": "Wailmer",
+    "Coleção": "Sandstorm",
+    "Número": "83/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/83/high.webp"
+  },
+  {
+    "Pokemon": "Wingull",
+    "Coleção": "Sandstorm",
+    "Número": "84/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/84/high.webp"
+  },
+  {
+    "Pokemon": "Zigzagoon",
+    "Coleção": "Sandstorm",
+    "Número": "85/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/85/high.webp"
+  },
+  {
+    "Pokemon": "Double Full Heal",
+    "Coleção": "Sandstorm",
+    "Número": "86/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/86/high.webp"
+  },
+  {
+    "Pokemon": "Lanette's Net Search",
+    "Coleção": "Sandstorm",
+    "Número": "87/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/87/high.webp"
+  },
+  {
+    "Pokemon": "Doce Raro",
+    "Coleção": "Sandstorm",
+    "Número": "88/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/88/high.webp"
+  },
+  {
+    "Pokemon": "Wally's Training",
+    "Coleção": "Sandstorm",
+    "Número": "89/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/89/high.webp"
+  },
+  {
+    "Pokemon": "Claw Fossil",
+    "Coleção": "Sandstorm",
+    "Número": "90/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/90/high.webp"
+  },
+  {
+    "Pokemon": "Mysterious Fossil",
+    "Coleção": "Sandstorm",
+    "Número": "91/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/91/high.webp"
+  },
+  {
+    "Pokemon": "Root Fossil",
+    "Coleção": "Sandstorm",
+    "Número": "92/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/92/high.webp"
+  },
+  {
+    "Pokemon": "Multi Energy",
+    "Coleção": "Sandstorm",
+    "Número": "93/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/93/high.webp"
+  },
+  {
+    "Pokemon": "Aerodactyl ex",
+    "Coleção": "Sandstorm",
+    "Número": "94/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/94/high.webp"
+  },
+  {
+    "Pokemon": "Aggron ex",
+    "Coleção": "Sandstorm",
+    "Número": "95/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/95/high.webp"
+  },
+  {
+    "Pokemon": "Gardevoir ex",
+    "Coleção": "Sandstorm",
+    "Número": "96/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/96/high.webp"
+  },
+  {
+    "Pokemon": "Kabutops ex",
+    "Coleção": "Sandstorm",
+    "Número": "97/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/97/high.webp"
+  },
+  {
+    "Pokemon": "Raichu ex",
+    "Coleção": "Sandstorm",
+    "Número": "98/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/98/high.webp"
+  },
+  {
+    "Pokemon": "Typhlosion ex",
+    "Coleção": "Sandstorm",
+    "Número": "99/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/99/high.webp"
+  },
+  {
+    "Pokemon": "Wailord ex",
+    "Coleção": "Sandstorm",
+    "Número": "100/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex2/100/high.webp"
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Diamante & Pérola",
+    "Número": "1/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/1/high.webp"
+  },
+  {
+    "Pokemon": "Dusknoir",
+    "Coleção": "Diamante & Pérola",
+    "Número": "2/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/2/high.webp"
+  },
+  {
+    "Pokemon": "Electivire",
+    "Coleção": "Diamante & Pérola",
+    "Número": "3/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/3/high.webp"
+  },
+  {
+    "Pokemon": "Empoleon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "4/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/4/high.webp"
+  },
+  {
+    "Pokemon": "Infernape",
+    "Coleção": "Diamante & Pérola",
+    "Número": "5/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/5/high.webp"
+  },
+  {
+    "Pokemon": "Lucario",
+    "Coleção": "Diamante & Pérola",
+    "Número": "6/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/6/high.webp"
+  },
+  {
+    "Pokemon": "Luxray",
+    "Coleção": "Diamante & Pérola",
+    "Número": "7/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/7/high.webp"
+  },
+  {
+    "Pokemon": "Magnezone",
+    "Coleção": "Diamante & Pérola",
+    "Número": "8/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/8/high.webp"
+  },
+  {
+    "Pokemon": "Manaphy",
+    "Coleção": "Diamante & Pérola",
+    "Número": "9/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/9/high.webp"
+  },
+  {
+    "Pokemon": "Mismagius",
+    "Coleção": "Diamante & Pérola",
+    "Número": "10/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/10/high.webp"
+  },
+  {
+    "Pokemon": "Palkia",
+    "Coleção": "Diamante & Pérola",
+    "Número": "11/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/11/high.webp"
+  },
+  {
+    "Pokemon": "Rhyperior",
+    "Coleção": "Diamante & Pérola",
+    "Número": "12/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/12/high.webp"
+  },
+  {
+    "Pokemon": "Roserade",
+    "Coleção": "Diamante & Pérola",
+    "Número": "13/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/13/high.webp"
+  },
+  {
+    "Pokemon": "Shiftry",
+    "Coleção": "Diamante & Pérola",
+    "Número": "14/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/14/high.webp"
+  },
+  {
+    "Pokemon": "Skuntank",
+    "Coleção": "Diamante & Pérola",
+    "Número": "15/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/15/high.webp"
+  },
+  {
+    "Pokemon": "Staraptor",
+    "Coleção": "Diamante & Pérola",
+    "Número": "16/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/16/high.webp"
+  },
+  {
+    "Pokemon": "Torterra",
+    "Coleção": "Diamante & Pérola",
+    "Número": "17/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/17/high.webp"
+  },
+  {
+    "Pokemon": "Azumarill",
+    "Coleção": "Diamante & Pérola",
+    "Número": "18/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/18/high.webp"
+  },
+  {
+    "Pokemon": "Beautifly",
+    "Coleção": "Diamante & Pérola",
+    "Número": "19/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/19/high.webp"
+  },
+  {
+    "Pokemon": "Bibarel",
+    "Coleção": "Diamante & Pérola",
+    "Número": "20/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/20/high.webp"
+  },
+  {
+    "Pokemon": "Carnivine",
+    "Coleção": "Diamante & Pérola",
+    "Número": "21/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/21/high.webp"
+  },
+  {
+    "Pokemon": "Clefable",
+    "Coleção": "Diamante & Pérola",
+    "Número": "22/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/22/high.webp"
+  },
+  {
+    "Pokemon": "Drapion",
+    "Coleção": "Diamante & Pérola",
+    "Número": "23/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/23/high.webp"
+  },
+  {
+    "Pokemon": "Drifblim",
+    "Coleção": "Diamante & Pérola",
+    "Número": "24/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/24/high.webp"
+  },
+  {
+    "Pokemon": "Dustox",
+    "Coleção": "Diamante & Pérola",
+    "Número": "25/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/25/high.webp"
+  },
+  {
+    "Pokemon": "Floatzel",
+    "Coleção": "Diamante & Pérola",
+    "Número": "26/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/26/high.webp"
+  },
+  {
+    "Pokemon": "Gengar",
+    "Coleção": "Diamante & Pérola",
+    "Número": "27/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/27/high.webp"
+  },
+  {
+    "Pokemon": "Heracross",
+    "Coleção": "Diamante & Pérola",
+    "Número": "28/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/28/high.webp"
+  },
+  {
+    "Pokemon": "Hippowdon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "29/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/29/high.webp"
+  },
+  {
+    "Pokemon": "Lopunny",
+    "Coleção": "Diamante & Pérola",
+    "Número": "30/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/30/high.webp"
+  },
+  {
+    "Pokemon": "Machamp",
+    "Coleção": "Diamante & Pérola",
+    "Número": "31/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/31/high.webp"
+  },
+  {
+    "Pokemon": "Medicham",
+    "Coleção": "Diamante & Pérola",
+    "Número": "32/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/32/high.webp"
+  },
+  {
+    "Pokemon": "Munchlax",
+    "Coleção": "Diamante & Pérola",
+    "Número": "33/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/33/high.webp"
+  },
+  {
+    "Pokemon": "Noctowl",
+    "Coleção": "Diamante & Pérola",
+    "Número": "34/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/34/high.webp"
+  },
+  {
+    "Pokemon": "Pachirisu",
+    "Coleção": "Diamante & Pérola",
+    "Número": "35/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/35/high.webp"
+  },
+  {
+    "Pokemon": "Purugly",
+    "Coleção": "Diamante & Pérola",
+    "Número": "36/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/36/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax",
+    "Coleção": "Diamante & Pérola",
+    "Número": "37/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/37/high.webp"
+  },
+  {
+    "Pokemon": "Steelix",
+    "Coleção": "Diamante & Pérola",
+    "Número": "38/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/38/high.webp"
+  },
+  {
+    "Pokemon": "Vespiquen",
+    "Coleção": "Diamante & Pérola",
+    "Número": "39/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/39/high.webp"
+  },
+  {
+    "Pokemon": "Weavile",
+    "Coleção": "Diamante & Pérola",
+    "Número": "40/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/40/high.webp"
+  },
+  {
+    "Pokemon": "Wobbuffet",
+    "Coleção": "Diamante & Pérola",
+    "Número": "41/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/41/high.webp"
+  },
+  {
+    "Pokemon": "Wynaut",
+    "Coleção": "Diamante & Pérola",
+    "Número": "42/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/42/high.webp"
+  },
+  {
+    "Pokemon": "Budew",
+    "Coleção": "Diamante & Pérola",
+    "Número": "43/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/43/high.webp"
+  },
+  {
+    "Pokemon": "Cascoon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "44/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/44/high.webp"
+  },
+  {
+    "Pokemon": "Cherrim",
+    "Coleção": "Diamante & Pérola",
+    "Número": "45/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/45/high.webp"
+  },
+  {
+    "Pokemon": "Drifloon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "46/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/46/high.webp"
+  },
+  {
+    "Pokemon": "Dusclops",
+    "Coleção": "Diamante & Pérola",
+    "Número": "47/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/47/high.webp"
+  },
+  {
+    "Pokemon": "Elekid",
+    "Coleção": "Diamante & Pérola",
+    "Número": "48/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/48/high.webp"
+  },
+  {
+    "Pokemon": "Grotle",
+    "Coleção": "Diamante & Pérola",
+    "Número": "49/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/49/high.webp"
+  },
+  {
+    "Pokemon": "Haunter",
+    "Coleção": "Diamante & Pérola",
+    "Número": "50/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/50/high.webp"
+  },
+  {
+    "Pokemon": "Hippopotas",
+    "Coleção": "Diamante & Pérola",
+    "Número": "51/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/51/high.webp"
+  },
+  {
+    "Pokemon": "Luxio",
+    "Coleção": "Diamante & Pérola",
+    "Número": "52/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/52/high.webp"
+  },
+  {
+    "Pokemon": "Machoke",
+    "Coleção": "Diamante & Pérola",
+    "Número": "53/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/53/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Diamante & Pérola",
+    "Número": "54/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/54/high.webp"
+  },
+  {
+    "Pokemon": "Mantyke",
+    "Coleção": "Diamante & Pérola",
+    "Número": "55/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/55/high.webp"
+  },
+  {
+    "Pokemon": "Monferno",
+    "Coleção": "Diamante & Pérola",
+    "Número": "56/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/56/high.webp"
+  },
+  {
+    "Pokemon": "Nuzleaf",
+    "Coleção": "Diamante & Pérola",
+    "Número": "57/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/57/high.webp"
+  },
+  {
+    "Pokemon": "Prinplup",
+    "Coleção": "Diamante & Pérola",
+    "Número": "58/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/58/high.webp"
+  },
+  {
+    "Pokemon": "Rapidash",
+    "Coleção": "Diamante & Pérola",
+    "Número": "59/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/59/high.webp"
+  },
+  {
+    "Pokemon": "Rhydon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "60/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/60/high.webp"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Diamante & Pérola",
+    "Número": "61/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/61/high.webp"
+  },
+  {
+    "Pokemon": "Seaking",
+    "Coleção": "Diamante & Pérola",
+    "Número": "62/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/62/high.webp"
+  },
+  {
+    "Pokemon": "Silcoon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "63/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/63/high.webp"
+  },
+  {
+    "Pokemon": "Staravia",
+    "Coleção": "Diamante & Pérola",
+    "Número": "64/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/64/high.webp"
+  },
+  {
+    "Pokemon": "Unown A",
+    "Coleção": "Diamante & Pérola",
+    "Número": "65/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/65/high.webp"
+  },
+  {
+    "Pokemon": "Unown B",
+    "Coleção": "Diamante & Pérola",
+    "Número": "66/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/66/high.webp"
+  },
+  {
+    "Pokemon": "Unown C",
+    "Coleção": "Diamante & Pérola",
+    "Número": "67/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/67/high.webp"
+  },
+  {
+    "Pokemon": "Unown D",
+    "Coleção": "Diamante & Pérola",
+    "Número": "68/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/68/high.webp"
+  },
+  {
+    "Pokemon": "Azurill",
+    "Coleção": "Diamante & Pérola",
+    "Número": "69/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/69/high.webp"
+  },
+  {
+    "Pokemon": "Bidoof",
+    "Coleção": "Diamante & Pérola",
+    "Número": "70/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/70/high.webp"
+  },
+  {
+    "Pokemon": "Bonsly",
+    "Coleção": "Diamante & Pérola",
+    "Número": "71/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/71/high.webp"
+  },
+  {
+    "Pokemon": "Buizel",
+    "Coleção": "Diamante & Pérola",
+    "Número": "72/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/72/high.webp"
+  },
+  {
+    "Pokemon": "Buneary",
+    "Coleção": "Diamante & Pérola",
+    "Número": "73/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/73/high.webp"
+  },
+  {
+    "Pokemon": "Chatot",
+    "Coleção": "Diamante & Pérola",
+    "Número": "74/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/74/high.webp"
+  },
+  {
+    "Pokemon": "Cherubi",
+    "Coleção": "Diamante & Pérola",
+    "Número": "75/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/75/high.webp"
+  },
+  {
+    "Pokemon": "Chimchar",
+    "Coleção": "Diamante & Pérola",
+    "Número": "76/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/76/high.webp"
+  },
+  {
+    "Pokemon": "Clefairy",
+    "Coleção": "Diamante & Pérola",
+    "Número": "77/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/77/high.webp"
+  },
+  {
+    "Pokemon": "Cleffa",
+    "Coleção": "Diamante & Pérola",
+    "Número": "78/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/78/high.webp"
+  },
+  {
+    "Pokemon": "Combee",
+    "Coleção": "Diamante & Pérola",
+    "Número": "79/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/79/high.webp"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "Diamante & Pérola",
+    "Número": "80/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/80/high.webp"
+  },
+  {
+    "Pokemon": "Electabuzz",
+    "Coleção": "Diamante & Pérola",
+    "Número": "81/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/81/high.webp"
+  },
+  {
+    "Pokemon": "Gastly",
+    "Coleção": "Diamante & Pérola",
+    "Número": "82/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/82/high.webp"
+  },
+  {
+    "Pokemon": "Glameow",
+    "Coleção": "Diamante & Pérola",
+    "Número": "83/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/83/high.webp"
+  },
+  {
+    "Pokemon": "Goldeen",
+    "Coleção": "Diamante & Pérola",
+    "Número": "84/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/84/high.webp"
+  },
+  {
+    "Pokemon": "Hoothoot",
+    "Coleção": "Diamante & Pérola",
+    "Número": "85/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/85/high.webp"
+  },
+  {
+    "Pokemon": "Machop",
+    "Coleção": "Diamante & Pérola",
+    "Número": "86/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/86/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Diamante & Pérola",
+    "Número": "87/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/87/high.webp"
+  },
+  {
+    "Pokemon": "Marill",
+    "Coleção": "Diamante & Pérola",
+    "Número": "88/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/88/high.webp"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Diamante & Pérola",
+    "Número": "89/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/89/high.webp"
+  },
+  {
+    "Pokemon": "Mime Jr.",
+    "Coleção": "Diamante & Pérola",
+    "Número": "90/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/90/high.webp"
+  },
+  {
+    "Pokemon": "Misdreavus",
+    "Coleção": "Diamante & Pérola",
+    "Número": "91/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/91/high.webp"
+  },
+  {
+    "Pokemon": "Onix",
+    "Coleção": "Diamante & Pérola",
+    "Número": "92/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/92/high.webp"
+  },
+  {
+    "Pokemon": "Piplup",
+    "Coleção": "Diamante & Pérola",
+    "Número": "93/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/93/high.webp"
+  },
+  {
+    "Pokemon": "Ponyta",
+    "Coleção": "Diamante & Pérola",
+    "Número": "94/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/94/high.webp"
+  },
+  {
+    "Pokemon": "Rhyhorn",
+    "Coleção": "Diamante & Pérola",
+    "Número": "95/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/95/high.webp"
+  },
+  {
+    "Pokemon": "Roselia",
+    "Coleção": "Diamante & Pérola",
+    "Número": "96/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/96/high.webp"
+  },
+  {
+    "Pokemon": "Seedot",
+    "Coleção": "Diamante & Pérola",
+    "Número": "97/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/97/high.webp"
+  },
+  {
+    "Pokemon": "Shinx",
+    "Coleção": "Diamante & Pérola",
+    "Número": "98/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/98/high.webp"
+  },
+  {
+    "Pokemon": "Skorupi",
+    "Coleção": "Diamante & Pérola",
+    "Número": "99/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/99/high.webp"
+  },
+  {
+    "Pokemon": "Sneasel",
+    "Coleção": "Diamante & Pérola",
+    "Número": "100/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/100/high.webp"
+  },
+  {
+    "Pokemon": "Starly",
+    "Coleção": "Diamante & Pérola",
+    "Número": "101/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/101/high.webp"
+  },
+  {
+    "Pokemon": "Stunky",
+    "Coleção": "Diamante & Pérola",
+    "Número": "102/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/102/high.webp"
+  },
+  {
+    "Pokemon": "Turtwig",
+    "Coleção": "Diamante & Pérola",
+    "Número": "103/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/103/high.webp"
+  },
+  {
+    "Pokemon": "Wurmple",
+    "Coleção": "Diamante & Pérola",
+    "Número": "104/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/104/high.webp"
+  },
+  {
+    "Pokemon": "Double Full Heal",
+    "Coleção": "Diamante & Pérola",
+    "Número": "105/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/105/high.webp"
+  },
+  {
+    "Pokemon": "Energy Restore",
+    "Coleção": "Diamante & Pérola",
+    "Número": "106/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/106/high.webp"
+  },
+  {
+    "Pokemon": "Substituição de Energia",
+    "Coleção": "Diamante & Pérola",
+    "Número": "107/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/107/high.webp"
+  },
+  {
+    "Pokemon": "Night Pokémon Center",
+    "Coleção": "Diamante & Pérola",
+    "Número": "108/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/108/high.webp"
+  },
+  {
+    "Pokemon": "PlusPower",
+    "Coleção": "Diamante & Pérola",
+    "Número": "109/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/109/high.webp"
+  },
+  {
+    "Pokemon": "Poké Bola",
+    "Coleção": "Diamante & Pérola",
+    "Número": "110/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/110/high.webp"
+  },
+  {
+    "Pokemon": "Pokédex HANDY910is",
+    "Coleção": "Diamante & Pérola",
+    "Número": "111/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/111/high.webp"
+  },
+  {
+    "Pokemon": "Professor Rowan",
+    "Coleção": "Diamante & Pérola",
+    "Número": "112/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/112/high.webp"
+  },
+  {
+    "Pokemon": "Rival",
+    "Coleção": "Diamante & Pérola",
+    "Número": "113/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/113/high.webp"
+  },
+  {
+    "Pokemon": "Speed Stadium",
+    "Coleção": "Diamante & Pérola",
+    "Número": "114/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/114/high.webp"
+  },
+  {
+    "Pokemon": "Super-recolhida",
+    "Coleção": "Diamante & Pérola",
+    "Número": "115/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/115/high.webp"
+  },
+  {
+    "Pokemon": "Warp Point",
+    "Coleção": "Diamante & Pérola",
+    "Número": "116/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/116/high.webp"
+  },
+  {
+    "Pokemon": "Busca de Energia",
+    "Coleção": "Diamante & Pérola",
+    "Número": "117/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/117/high.webp"
+  },
+  {
+    "Pokemon": "Poção",
+    "Coleção": "Diamante & Pérola",
+    "Número": "118/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/118/high.webp"
+  },
+  {
+    "Pokemon": "Substituição",
+    "Coleção": "Diamante & Pérola",
+    "Número": "119/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/119/high.webp"
+  },
+  {
+    "Pokemon": "Empoleon",
+    "Coleção": "Diamante & Pérola",
+    "Número": "120/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/120/high.webp"
+  },
+  {
+    "Pokemon": "Infernape",
+    "Coleção": "Diamante & Pérola",
+    "Número": "121/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/121/high.webp"
+  },
+  {
+    "Pokemon": "Torterra",
+    "Coleção": "Diamante & Pérola",
+    "Número": "122/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/122/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Grama",
+    "Coleção": "Diamante & Pérola",
+    "Número": "123/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/123/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Fogo",
+    "Coleção": "Diamante & Pérola",
+    "Número": "124/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/124/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Água",
+    "Coleção": "Diamante & Pérola",
+    "Número": "125/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/125/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Raio",
+    "Coleção": "Diamante & Pérola",
+    "Número": "126/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/126/high.webp"
+  },
+  {
+    "Pokemon": "Energia Psíquica",
+    "Coleção": "Diamante & Pérola",
+    "Número": "127/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/127/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Luta",
+    "Coleção": "Diamante & Pérola",
+    "Número": "128/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/128/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Diamante & Pérola",
+    "Número": "129/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/129/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Diamante & Pérola",
+    "Número": "130/130",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp1/130/high.webp"
+  }
+]

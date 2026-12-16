@@ -1,0 +1,662 @@
+[
+  {
+    "Pokemon": "Alakazam",
+    "Coleção": "Legendary Collection",
+    "Número": "1/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/1/high.webp"
+  },
+  {
+    "Pokemon": "Articuno",
+    "Coleção": "Legendary Collection",
+    "Número": "2/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/2/high.webp"
+  },
+  {
+    "Pokemon": "Charizard",
+    "Coleção": "Legendary Collection",
+    "Número": "3/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/3/high.webp"
+  },
+  {
+    "Pokemon": "Dark Blastoise",
+    "Coleção": "Legendary Collection",
+    "Número": "4/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/4/high.webp"
+  },
+  {
+    "Pokemon": "Dark Dragonite",
+    "Coleção": "Legendary Collection",
+    "Número": "5/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/5/high.webp"
+  },
+  {
+    "Pokemon": "Dark Persian",
+    "Coleção": "Legendary Collection",
+    "Número": "6/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/6/high.webp"
+  },
+  {
+    "Pokemon": "Dark Raichu",
+    "Coleção": "Legendary Collection",
+    "Número": "7/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/7/high.webp"
+  },
+  {
+    "Pokemon": "Dark Slowbro",
+    "Coleção": "Legendary Collection",
+    "Número": "8/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/8/high.webp"
+  },
+  {
+    "Pokemon": "Dark Vaporeon",
+    "Coleção": "Legendary Collection",
+    "Número": "9/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/9/high.webp"
+  },
+  {
+    "Pokemon": "Flareon",
+    "Coleção": "Legendary Collection",
+    "Número": "10/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/10/high.webp"
+  },
+  {
+    "Pokemon": "Gengar",
+    "Coleção": "Legendary Collection",
+    "Número": "11/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/11/high.webp"
+  },
+  {
+    "Pokemon": "Gyarados",
+    "Coleção": "Legendary Collection",
+    "Número": "12/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/12/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonlee",
+    "Coleção": "Legendary Collection",
+    "Número": "13/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/13/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon",
+    "Coleção": "Legendary Collection",
+    "Número": "14/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/14/high.webp"
+  },
+  {
+    "Pokemon": "Machamp",
+    "Coleção": "Legendary Collection",
+    "Número": "15/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/15/high.webp"
+  },
+  {
+    "Pokemon": "Muk",
+    "Coleção": "Legendary Collection",
+    "Número": "16/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/16/high.webp"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "Legendary Collection",
+    "Número": "17/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/17/high.webp"
+  },
+  {
+    "Pokemon": "Venusaur",
+    "Coleção": "Legendary Collection",
+    "Número": "18/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/18/high.webp"
+  },
+  {
+    "Pokemon": "Zapdos",
+    "Coleção": "Legendary Collection",
+    "Número": "19/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/19/high.webp"
+  },
+  {
+    "Pokemon": "Beedrill",
+    "Coleção": "Legendary Collection",
+    "Número": "20/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/20/high.webp"
+  },
+  {
+    "Pokemon": "Butterfree",
+    "Coleção": "Legendary Collection",
+    "Número": "21/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/21/high.webp"
+  },
+  {
+    "Pokemon": "Electrode",
+    "Coleção": "Legendary Collection",
+    "Número": "22/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/22/high.webp"
+  },
+  {
+    "Pokemon": "Exeggutor",
+    "Coleção": "Legendary Collection",
+    "Número": "23/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/23/high.webp"
+  },
+  {
+    "Pokemon": "Golem",
+    "Coleção": "Legendary Collection",
+    "Número": "24/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/24/high.webp"
+  },
+  {
+    "Pokemon": "Hypno",
+    "Coleção": "Legendary Collection",
+    "Número": "25/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/25/high.webp"
+  },
+  {
+    "Pokemon": "Jynx",
+    "Coleção": "Legendary Collection",
+    "Número": "26/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/26/high.webp"
+  },
+  {
+    "Pokemon": "Kabutops",
+    "Coleção": "Legendary Collection",
+    "Número": "27/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/27/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Legendary Collection",
+    "Número": "28/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/28/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo",
+    "Coleção": "Legendary Collection",
+    "Número": "29/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/29/high.webp"
+  },
+  {
+    "Pokemon": "Moltres",
+    "Coleção": "Legendary Collection",
+    "Número": "30/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/30/high.webp"
+  },
+  {
+    "Pokemon": "Nidoking",
+    "Coleção": "Legendary Collection",
+    "Número": "31/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/31/high.webp"
+  },
+  {
+    "Pokemon": "Nidoqueen",
+    "Coleção": "Legendary Collection",
+    "Número": "32/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/32/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeot",
+    "Coleção": "Legendary Collection",
+    "Número": "33/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/33/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeotto",
+    "Coleção": "Legendary Collection",
+    "Número": "34/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/34/high.webp"
+  },
+  {
+    "Pokemon": "Rhydon",
+    "Coleção": "Legendary Collection",
+    "Número": "35/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/35/high.webp"
+  },
+  {
+    "Pokemon": "Arcanine",
+    "Coleção": "Legendary Collection",
+    "Número": "36/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/36/high.webp"
+  },
+  {
+    "Pokemon": "Charmeleon",
+    "Coleção": "Legendary Collection",
+    "Número": "37/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/37/high.webp"
+  },
+  {
+    "Pokemon": "Dark Dragonair",
+    "Coleção": "Legendary Collection",
+    "Número": "38/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/38/high.webp"
+  },
+  {
+    "Pokemon": "Dark Wartortle",
+    "Coleção": "Legendary Collection",
+    "Número": "39/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/39/high.webp"
+  },
+  {
+    "Pokemon": "Dewgong",
+    "Coleção": "Legendary Collection",
+    "Número": "40/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/40/high.webp"
+  },
+  {
+    "Pokemon": "Dodrio",
+    "Coleção": "Legendary Collection",
+    "Número": "41/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/41/high.webp"
+  },
+  {
+    "Pokemon": "Fearow",
+    "Coleção": "Legendary Collection",
+    "Número": "42/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/42/high.webp"
+  },
+  {
+    "Pokemon": "Golduck",
+    "Coleção": "Legendary Collection",
+    "Número": "43/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/43/high.webp"
+  },
+  {
+    "Pokemon": "Graveler",
+    "Coleção": "Legendary Collection",
+    "Número": "44/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/44/high.webp"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Legendary Collection",
+    "Número": "45/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/45/high.webp"
+  },
+  {
+    "Pokemon": "Haunter",
+    "Coleção": "Legendary Collection",
+    "Número": "46/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/46/high.webp"
+  },
+  {
+    "Pokemon": "Ivysaur",
+    "Coleção": "Legendary Collection",
+    "Número": "47/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/47/high.webp"
+  },
+  {
+    "Pokemon": "Kabuto",
+    "Coleção": "Legendary Collection",
+    "Número": "48/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/48/high.webp"
+  },
+  {
+    "Pokemon": "Kadabra",
+    "Coleção": "Legendary Collection",
+    "Número": "49/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/49/high.webp"
+  },
+  {
+    "Pokemon": "Kakuna",
+    "Coleção": "Legendary Collection",
+    "Número": "50/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/50/high.webp"
+  },
+  {
+    "Pokemon": "Machoke",
+    "Coleção": "Legendary Collection",
+    "Número": "51/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/51/high.webp"
+  },
+  {
+    "Pokemon": "Magikarp",
+    "Coleção": "Legendary Collection",
+    "Número": "52/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/52/high.webp"
+  },
+  {
+    "Pokemon": "Meowth",
+    "Coleção": "Legendary Collection",
+    "Número": "53/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/53/high.webp"
+  },
+  {
+    "Pokemon": "Metapod",
+    "Coleção": "Legendary Collection",
+    "Número": "54/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/54/high.webp"
+  },
+  {
+    "Pokemon": "Nidorina",
+    "Coleção": "Legendary Collection",
+    "Número": "55/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/55/high.webp"
+  },
+  {
+    "Pokemon": "Nidorino",
+    "Coleção": "Legendary Collection",
+    "Número": "56/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/56/high.webp"
+  },
+  {
+    "Pokemon": "Omanyte",
+    "Coleção": "Legendary Collection",
+    "Número": "57/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/57/high.webp"
+  },
+  {
+    "Pokemon": "Omastar",
+    "Coleção": "Legendary Collection",
+    "Número": "58/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/58/high.webp"
+  },
+  {
+    "Pokemon": "Primeape",
+    "Coleção": "Legendary Collection",
+    "Número": "59/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/59/high.webp"
+  },
+  {
+    "Pokemon": "Rapidash",
+    "Coleção": "Legendary Collection",
+    "Número": "60/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/60/high.webp"
+  },
+  {
+    "Pokemon": "Raticate",
+    "Coleção": "Legendary Collection",
+    "Número": "61/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/61/high.webp"
+  },
+  {
+    "Pokemon": "Sandslash",
+    "Coleção": "Legendary Collection",
+    "Número": "62/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/62/high.webp"
+  },
+  {
+    "Pokemon": "Seadra",
+    "Coleção": "Legendary Collection",
+    "Número": "63/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/63/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax",
+    "Coleção": "Legendary Collection",
+    "Número": "64/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/64/high.webp"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Legendary Collection",
+    "Número": "65/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/65/high.webp"
+  },
+  {
+    "Pokemon": "Tentacruel",
+    "Coleção": "Legendary Collection",
+    "Número": "66/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/66/high.webp"
+  },
+  {
+    "Pokemon": "Abra",
+    "Coleção": "Legendary Collection",
+    "Número": "67/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/67/high.webp"
+  },
+  {
+    "Pokemon": "Bulbasaur",
+    "Coleção": "Legendary Collection",
+    "Número": "68/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/68/high.webp"
+  },
+  {
+    "Pokemon": "Caterpie",
+    "Coleção": "Legendary Collection",
+    "Número": "69/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/69/high.webp"
+  },
+  {
+    "Pokemon": "Charmander",
+    "Coleção": "Legendary Collection",
+    "Número": "70/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/70/high.webp"
+  },
+  {
+    "Pokemon": "Doduo",
+    "Coleção": "Legendary Collection",
+    "Número": "71/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/71/high.webp"
+  },
+  {
+    "Pokemon": "Dratini",
+    "Coleção": "Legendary Collection",
+    "Número": "72/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/72/high.webp"
+  },
+  {
+    "Pokemon": "Drowzee",
+    "Coleção": "Legendary Collection",
+    "Número": "73/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/73/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Legendary Collection",
+    "Número": "74/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/74/high.webp"
+  },
+  {
+    "Pokemon": "Exeggcute",
+    "Coleção": "Legendary Collection",
+    "Número": "75/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/75/high.webp"
+  },
+  {
+    "Pokemon": "Gastly",
+    "Coleção": "Legendary Collection",
+    "Número": "76/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/76/high.webp"
+  },
+  {
+    "Pokemon": "Geodude",
+    "Coleção": "Legendary Collection",
+    "Número": "77/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/77/high.webp"
+  },
+  {
+    "Pokemon": "Grimer",
+    "Coleção": "Legendary Collection",
+    "Número": "78/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/78/high.webp"
+  },
+  {
+    "Pokemon": "Machop",
+    "Coleção": "Legendary Collection",
+    "Número": "79/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/79/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Legendary Collection",
+    "Número": "80/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/80/high.webp"
+  },
+  {
+    "Pokemon": "Mankey",
+    "Coleção": "Legendary Collection",
+    "Número": "81/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/81/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran ♀",
+    "Coleção": "Legendary Collection",
+    "Número": "82/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/82/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran ♂",
+    "Coleção": "Legendary Collection",
+    "Número": "83/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/83/high.webp"
+  },
+  {
+    "Pokemon": "Onix",
+    "Coleção": "Legendary Collection",
+    "Número": "84/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/84/high.webp"
+  },
+  {
+    "Pokemon": "Pidgey",
+    "Coleção": "Legendary Collection",
+    "Número": "85/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/85/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu",
+    "Coleção": "Legendary Collection",
+    "Número": "86/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/86/high.webp"
+  },
+  {
+    "Pokemon": "Ponyta",
+    "Coleção": "Legendary Collection",
+    "Número": "87/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/87/high.webp"
+  },
+  {
+    "Pokemon": "Psyduck",
+    "Coleção": "Legendary Collection",
+    "Número": "88/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/88/high.webp"
+  },
+  {
+    "Pokemon": "Rattata",
+    "Coleção": "Legendary Collection",
+    "Número": "89/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/89/high.webp"
+  },
+  {
+    "Pokemon": "Rhyhorn",
+    "Coleção": "Legendary Collection",
+    "Número": "90/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/90/high.webp"
+  },
+  {
+    "Pokemon": "Sandshrew",
+    "Coleção": "Legendary Collection",
+    "Número": "91/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/91/high.webp"
+  },
+  {
+    "Pokemon": "Seel",
+    "Coleção": "Legendary Collection",
+    "Número": "92/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/92/high.webp"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Legendary Collection",
+    "Número": "93/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/93/high.webp"
+  },
+  {
+    "Pokemon": "Spearow",
+    "Coleção": "Legendary Collection",
+    "Número": "94/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/94/high.webp"
+  },
+  {
+    "Pokemon": "Squirtle",
+    "Coleção": "Legendary Collection",
+    "Número": "95/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/95/high.webp"
+  },
+  {
+    "Pokemon": "Tentacool",
+    "Coleção": "Legendary Collection",
+    "Número": "96/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/96/high.webp"
+  },
+  {
+    "Pokemon": "Voltorb",
+    "Coleção": "Legendary Collection",
+    "Número": "97/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/97/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Legendary Collection",
+    "Número": "98/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/98/high.webp"
+  },
+  {
+    "Pokemon": "Weedle",
+    "Coleção": "Legendary Collection",
+    "Número": "99/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/99/high.webp"
+  },
+  {
+    "Pokemon": "Cura Total",
+    "Coleção": "Legendary Collection",
+    "Número": "100/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/100/high.webp"
+  },
+  {
+    "Pokemon": "Potion Energy",
+    "Coleção": "Legendary Collection",
+    "Número": "101/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/101/high.webp"
+  },
+  {
+    "Pokemon": "Criadora de Pokémon",
+    "Coleção": "Legendary Collection",
+    "Número": "102/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/102/high.webp"
+  },
+  {
+    "Pokemon": "Pokémon Trader",
+    "Coleção": "Legendary Collection",
+    "Número": "103/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/103/high.webp"
+  },
+  {
+    "Pokemon": "Scoop Up",
+    "Coleção": "Legendary Collection",
+    "Número": "104/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/104/high.webp"
+  },
+  {
+    "Pokemon": "The Boss's Way",
+    "Coleção": "Legendary Collection",
+    "Número": "105/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/105/high.webp"
+  },
+  {
+    "Pokemon": "Challenge!",
+    "Coleção": "Legendary Collection",
+    "Número": "106/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/106/high.webp"
+  },
+  {
+    "Pokemon": "Recuperação de Energia",
+    "Coleção": "Legendary Collection",
+    "Número": "107/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/107/high.webp"
+  },
+  {
+    "Pokemon": "Bill",
+    "Coleção": "Legendary Collection",
+    "Número": "108/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/108/high.webp"
+  },
+  {
+    "Pokemon": "Mysterious Fossil",
+    "Coleção": "Legendary Collection",
+    "Número": "109/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/109/high.webp"
+  },
+  {
+    "Pokemon": "Poção",
+    "Coleção": "Legendary Collection",
+    "Número": "110/110",
+    "Imagem": "https://assets.tcgdex.net/en/lc/lc/110/high.webp"
+  }
+]

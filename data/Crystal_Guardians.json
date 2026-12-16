@@ -1,0 +1,602 @@
+[
+  {
+    "Pokemon": "Banette",
+    "Coleção": "Crystal Guardians",
+    "Número": "1/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/1/high.webp"
+  },
+  {
+    "Pokemon": "Blastoise δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "2/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/2/high.webp"
+  },
+  {
+    "Pokemon": "Camerupt",
+    "Coleção": "Crystal Guardians",
+    "Número": "3/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/3/high.webp"
+  },
+  {
+    "Pokemon": "Charizard δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "4/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/4/high.webp"
+  },
+  {
+    "Pokemon": "Dugtrio",
+    "Coleção": "Crystal Guardians",
+    "Número": "5/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/5/high.webp"
+  },
+  {
+    "Pokemon": "Ludicolo δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "6/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/6/high.webp"
+  },
+  {
+    "Pokemon": "Luvdisc",
+    "Coleção": "Crystal Guardians",
+    "Número": "7/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/7/high.webp"
+  },
+  {
+    "Pokemon": "Manectric",
+    "Coleção": "Crystal Guardians",
+    "Número": "8/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/8/high.webp"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Crystal Guardians",
+    "Número": "9/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/9/high.webp"
+  },
+  {
+    "Pokemon": "Sableye",
+    "Coleção": "Crystal Guardians",
+    "Número": "10/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/10/high.webp"
+  },
+  {
+    "Pokemon": "Swalot",
+    "Coleção": "Crystal Guardians",
+    "Número": "11/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/11/high.webp"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Crystal Guardians",
+    "Número": "12/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/12/high.webp"
+  },
+  {
+    "Pokemon": "Wigglytuff",
+    "Coleção": "Crystal Guardians",
+    "Número": "13/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/13/high.webp"
+  },
+  {
+    "Pokemon": "Blastoise",
+    "Coleção": "Crystal Guardians",
+    "Número": "14/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/14/high.webp"
+  },
+  {
+    "Pokemon": "Cacturne δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "15/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/15/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "Crystal Guardians",
+    "Número": "16/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/16/high.webp"
+  },
+  {
+    "Pokemon": "Dusclops",
+    "Coleção": "Crystal Guardians",
+    "Número": "17/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/17/high.webp"
+  },
+  {
+    "Pokemon": "Fearow δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "18/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/18/high.webp"
+  },
+  {
+    "Pokemon": "Grovyle δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "19/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/19/high.webp"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "Crystal Guardians",
+    "Número": "20/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/20/high.webp"
+  },
+  {
+    "Pokemon": "Igglybuff",
+    "Coleção": "Crystal Guardians",
+    "Número": "21/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/21/high.webp"
+  },
+  {
+    "Pokemon": "Kingler δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "22/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/22/high.webp"
+  },
+  {
+    "Pokemon": "Loudred",
+    "Coleção": "Crystal Guardians",
+    "Número": "23/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/23/high.webp"
+  },
+  {
+    "Pokemon": "Marshtomp",
+    "Coleção": "Crystal Guardians",
+    "Número": "24/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/24/high.webp"
+  },
+  {
+    "Pokemon": "Medicham",
+    "Coleção": "Crystal Guardians",
+    "Número": "25/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/25/high.webp"
+  },
+  {
+    "Pokemon": "Pelipper δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "26/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/26/high.webp"
+  },
+  {
+    "Pokemon": "Swampert",
+    "Coleção": "Crystal Guardians",
+    "Número": "27/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/27/high.webp"
+  },
+  {
+    "Pokemon": "Venusaur",
+    "Coleção": "Crystal Guardians",
+    "Número": "28/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/28/high.webp"
+  },
+  {
+    "Pokemon": "Charmeleon",
+    "Coleção": "Crystal Guardians",
+    "Número": "29/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/29/high.webp"
+  },
+  {
+    "Pokemon": "Charmeleon δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "30/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/30/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "Crystal Guardians",
+    "Número": "31/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/31/high.webp"
+  },
+  {
+    "Pokemon": "Grovyle",
+    "Coleção": "Crystal Guardians",
+    "Número": "32/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/32/high.webp"
+  },
+  {
+    "Pokemon": "Gulpin",
+    "Coleção": "Crystal Guardians",
+    "Número": "33/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/33/high.webp"
+  },
+  {
+    "Pokemon": "Ivysaur",
+    "Coleção": "Crystal Guardians",
+    "Número": "34/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/34/high.webp"
+  },
+  {
+    "Pokemon": "Ivysaur",
+    "Coleção": "Crystal Guardians",
+    "Número": "35/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/35/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Crystal Guardians",
+    "Número": "36/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/36/high.webp"
+  },
+  {
+    "Pokemon": "Lombre",
+    "Coleção": "Crystal Guardians",
+    "Número": "37/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/37/high.webp"
+  },
+  {
+    "Pokemon": "Marshtomp",
+    "Coleção": "Crystal Guardians",
+    "Número": "38/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/38/high.webp"
+  },
+  {
+    "Pokemon": "Nuzleaf",
+    "Coleção": "Crystal Guardians",
+    "Número": "39/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/39/high.webp"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Crystal Guardians",
+    "Número": "40/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/40/high.webp"
+  },
+  {
+    "Pokemon": "Skitty",
+    "Coleção": "Crystal Guardians",
+    "Número": "41/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/41/high.webp"
+  },
+  {
+    "Pokemon": "Wartortle",
+    "Coleção": "Crystal Guardians",
+    "Número": "42/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/42/high.webp"
+  },
+  {
+    "Pokemon": "Wartortle",
+    "Coleção": "Crystal Guardians",
+    "Número": "43/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/43/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Crystal Guardians",
+    "Número": "44/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/44/high.webp"
+  },
+  {
+    "Pokemon": "Bulbasaur",
+    "Coleção": "Crystal Guardians",
+    "Número": "45/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/45/high.webp"
+  },
+  {
+    "Pokemon": "Bulbasaur",
+    "Coleção": "Crystal Guardians",
+    "Número": "46/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/46/high.webp"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "Crystal Guardians",
+    "Número": "47/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/47/high.webp"
+  },
+  {
+    "Pokemon": "Charmander",
+    "Coleção": "Crystal Guardians",
+    "Número": "48/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/48/high.webp"
+  },
+  {
+    "Pokemon": "Charmander δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "49/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/49/high.webp"
+  },
+  {
+    "Pokemon": "Diglett",
+    "Coleção": "Crystal Guardians",
+    "Número": "50/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/50/high.webp"
+  },
+  {
+    "Pokemon": "Duskull",
+    "Coleção": "Crystal Guardians",
+    "Número": "51/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/51/high.webp"
+  },
+  {
+    "Pokemon": "Electrike",
+    "Coleção": "Crystal Guardians",
+    "Número": "52/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/52/high.webp"
+  },
+  {
+    "Pokemon": "Jigglypuff",
+    "Coleção": "Crystal Guardians",
+    "Número": "53/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/53/high.webp"
+  },
+  {
+    "Pokemon": "Krabby",
+    "Coleção": "Crystal Guardians",
+    "Número": "54/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/54/high.webp"
+  },
+  {
+    "Pokemon": "Lotad",
+    "Coleção": "Crystal Guardians",
+    "Número": "55/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/55/high.webp"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Crystal Guardians",
+    "Número": "56/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/56/high.webp"
+  },
+  {
+    "Pokemon": "Mudkip",
+    "Coleção": "Crystal Guardians",
+    "Número": "57/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/57/high.webp"
+  },
+  {
+    "Pokemon": "Mudkip",
+    "Coleção": "Crystal Guardians",
+    "Número": "58/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/58/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "Crystal Guardians",
+    "Número": "59/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/59/high.webp"
+  },
+  {
+    "Pokemon": "Seedot",
+    "Coleção": "Crystal Guardians",
+    "Número": "60/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/60/high.webp"
+  },
+  {
+    "Pokemon": "Spearow",
+    "Coleção": "Crystal Guardians",
+    "Número": "61/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/61/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "Crystal Guardians",
+    "Número": "62/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/62/high.webp"
+  },
+  {
+    "Pokemon": "Squirtle",
+    "Coleção": "Crystal Guardians",
+    "Número": "63/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/63/high.webp"
+  },
+  {
+    "Pokemon": "Squirtle",
+    "Coleção": "Crystal Guardians",
+    "Número": "64/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/64/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "Crystal Guardians",
+    "Número": "65/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/65/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "Crystal Guardians",
+    "Número": "66/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/66/high.webp"
+  },
+  {
+    "Pokemon": "Treecko",
+    "Coleção": "Crystal Guardians",
+    "Número": "67/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/67/high.webp"
+  },
+  {
+    "Pokemon": "Treecko δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "68/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/68/high.webp"
+  },
+  {
+    "Pokemon": "Whismur",
+    "Coleção": "Crystal Guardians",
+    "Número": "69/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/69/high.webp"
+  },
+  {
+    "Pokemon": "Wingull",
+    "Coleção": "Crystal Guardians",
+    "Número": "70/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/70/high.webp"
+  },
+  {
+    "Pokemon": "Manutenção do Bill",
+    "Coleção": "Crystal Guardians",
+    "Número": "71/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/71/high.webp"
+  },
+  {
+    "Pokemon": "Castaway",
+    "Coleção": "Crystal Guardians",
+    "Número": "72/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/72/high.webp"
+  },
+  {
+    "Pokemon": "Celio's Network",
+    "Coleção": "Crystal Guardians",
+    "Número": "73/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/73/high.webp"
+  },
+  {
+    "Pokemon": "Cessation Crystal",
+    "Coleção": "Crystal Guardians",
+    "Número": "74/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/74/high.webp"
+  },
+  {
+    "Pokemon": "Crystal Beach",
+    "Coleção": "Crystal Guardians",
+    "Número": "75/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/75/high.webp"
+  },
+  {
+    "Pokemon": "Crystal Shard",
+    "Coleção": "Crystal Guardians",
+    "Número": "76/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/76/high.webp"
+  },
+  {
+    "Pokemon": "Double Full Heal",
+    "Coleção": "Crystal Guardians",
+    "Número": "77/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/77/high.webp"
+  },
+  {
+    "Pokemon": "Dual Ball",
+    "Coleção": "Crystal Guardians",
+    "Número": "78/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/78/high.webp"
+  },
+  {
+    "Pokemon": "Holon Circle",
+    "Coleção": "Crystal Guardians",
+    "Número": "79/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/79/high.webp"
+  },
+  {
+    "Pokemon": "Memory Berry",
+    "Coleção": "Crystal Guardians",
+    "Número": "80/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/80/high.webp"
+  },
+  {
+    "Pokemon": "Mysterious Shard",
+    "Coleção": "Crystal Guardians",
+    "Número": "81/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/81/high.webp"
+  },
+  {
+    "Pokemon": "Poké Bola",
+    "Coleção": "Crystal Guardians",
+    "Número": "82/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/82/high.webp"
+  },
+  {
+    "Pokemon": "PokéNav",
+    "Coleção": "Crystal Guardians",
+    "Número": "83/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/83/high.webp"
+  },
+  {
+    "Pokemon": "Warp Point",
+    "Coleção": "Crystal Guardians",
+    "Número": "84/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/84/high.webp"
+  },
+  {
+    "Pokemon": "Windstorm",
+    "Coleção": "Crystal Guardians",
+    "Número": "85/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/85/high.webp"
+  },
+  {
+    "Pokemon": "Busca de Energia",
+    "Coleção": "Crystal Guardians",
+    "Número": "86/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/86/high.webp"
+  },
+  {
+    "Pokemon": "Poção",
+    "Coleção": "Crystal Guardians",
+    "Número": "87/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/87/high.webp"
+  },
+  {
+    "Pokemon": "Double Rainbow Energy",
+    "Coleção": "Crystal Guardians",
+    "Número": "88/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/88/high.webp"
+  },
+  {
+    "Pokemon": "Aggron ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "89/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/89/high.webp"
+  },
+  {
+    "Pokemon": "Blaziken ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "90/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/90/high.webp"
+  },
+  {
+    "Pokemon": "Delcatty ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "91/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/91/high.webp"
+  },
+  {
+    "Pokemon": "Exploud ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "92/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/92/high.webp"
+  },
+  {
+    "Pokemon": "Groudon ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "93/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/93/high.webp"
+  },
+  {
+    "Pokemon": "Jirachi ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "94/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/94/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "95/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/95/high.webp"
+  },
+  {
+    "Pokemon": "Sceptile ex δ",
+    "Coleção": "Crystal Guardians",
+    "Número": "96/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/96/high.webp"
+  },
+  {
+    "Pokemon": "Shiftry ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "97/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/97/high.webp"
+  },
+  {
+    "Pokemon": "Swampert ex",
+    "Coleção": "Crystal Guardians",
+    "Número": "98/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/98/high.webp"
+  },
+  {
+    "Pokemon": "Alakazam ☆",
+    "Coleção": "Crystal Guardians",
+    "Número": "99/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/99/high.webp"
+  },
+  {
+    "Pokemon": "Celebi ☆",
+    "Coleção": "Crystal Guardians",
+    "Número": "100/100",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex14/100/high.webp"
+  }
+]

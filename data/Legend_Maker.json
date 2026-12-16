@@ -1,0 +1,560 @@
+[
+  {
+    "Pokemon": "Aerodactyl",
+    "Coleção": "Legend Maker",
+    "Número": "1/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/1/high.webp"
+  },
+  {
+    "Pokemon": "Aggron",
+    "Coleção": "Legend Maker",
+    "Número": "2/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/2/high.webp"
+  },
+  {
+    "Pokemon": "Cradily",
+    "Coleção": "Legend Maker",
+    "Número": "3/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/3/high.webp"
+  },
+  {
+    "Pokemon": "Delcatty",
+    "Coleção": "Legend Maker",
+    "Número": "4/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/4/high.webp"
+  },
+  {
+    "Pokemon": "Gengar",
+    "Coleção": "Legend Maker",
+    "Número": "5/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/5/high.webp"
+  },
+  {
+    "Pokemon": "Golem",
+    "Coleção": "Legend Maker",
+    "Número": "6/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/6/high.webp"
+  },
+  {
+    "Pokemon": "Kabutops",
+    "Coleção": "Legend Maker",
+    "Número": "7/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/7/high.webp"
+  },
+  {
+    "Pokemon": "Lapras",
+    "Coleção": "Legend Maker",
+    "Número": "8/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/8/high.webp"
+  },
+  {
+    "Pokemon": "Machamp",
+    "Coleção": "Legend Maker",
+    "Número": "9/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/9/high.webp"
+  },
+  {
+    "Pokemon": "Mew",
+    "Coleção": "Legend Maker",
+    "Número": "10/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/10/high.webp"
+  },
+  {
+    "Pokemon": "Muk",
+    "Coleção": "Legend Maker",
+    "Número": "11/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/11/high.webp"
+  },
+  {
+    "Pokemon": "Shiftry",
+    "Coleção": "Legend Maker",
+    "Número": "12/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/12/high.webp"
+  },
+  {
+    "Pokemon": "Victreebel",
+    "Coleção": "Legend Maker",
+    "Número": "13/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/13/high.webp"
+  },
+  {
+    "Pokemon": "Wailord",
+    "Coleção": "Legend Maker",
+    "Número": "14/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/14/high.webp"
+  },
+  {
+    "Pokemon": "Absol",
+    "Coleção": "Legend Maker",
+    "Número": "15/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/15/high.webp"
+  },
+  {
+    "Pokemon": "Girafarig",
+    "Coleção": "Legend Maker",
+    "Número": "16/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/16/high.webp"
+  },
+  {
+    "Pokemon": "Gorebyss",
+    "Coleção": "Legend Maker",
+    "Número": "17/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/17/high.webp"
+  },
+  {
+    "Pokemon": "Huntail",
+    "Coleção": "Legend Maker",
+    "Número": "18/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/18/high.webp"
+  },
+  {
+    "Pokemon": "Lanturn",
+    "Coleção": "Legend Maker",
+    "Número": "19/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/19/high.webp"
+  },
+  {
+    "Pokemon": "Lunatone",
+    "Coleção": "Legend Maker",
+    "Número": "20/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/20/high.webp"
+  },
+  {
+    "Pokemon": "Magmar",
+    "Coleção": "Legend Maker",
+    "Número": "21/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/21/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Legend Maker",
+    "Número": "22/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/22/high.webp"
+  },
+  {
+    "Pokemon": "Omastar",
+    "Coleção": "Legend Maker",
+    "Número": "23/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/23/high.webp"
+  },
+  {
+    "Pokemon": "Pinsir",
+    "Coleção": "Legend Maker",
+    "Número": "24/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/24/high.webp"
+  },
+  {
+    "Pokemon": "Solrock",
+    "Coleção": "Legend Maker",
+    "Número": "25/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/25/high.webp"
+  },
+  {
+    "Pokemon": "Spinda",
+    "Coleção": "Legend Maker",
+    "Número": "26/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/26/high.webp"
+  },
+  {
+    "Pokemon": "Torkoal",
+    "Coleção": "Legend Maker",
+    "Número": "27/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/27/high.webp"
+  },
+  {
+    "Pokemon": "Wobbuffet",
+    "Coleção": "Legend Maker",
+    "Número": "28/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/28/high.webp"
+  },
+  {
+    "Pokemon": "Anorith",
+    "Coleção": "Legend Maker",
+    "Número": "29/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/29/high.webp"
+  },
+  {
+    "Pokemon": "Cascoon",
+    "Coleção": "Legend Maker",
+    "Número": "30/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/30/high.webp"
+  },
+  {
+    "Pokemon": "Dunsparce",
+    "Coleção": "Legend Maker",
+    "Número": "31/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/31/high.webp"
+  },
+  {
+    "Pokemon": "Electrode",
+    "Coleção": "Legend Maker",
+    "Número": "32/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/32/high.webp"
+  },
+  {
+    "Pokemon": "Furret",
+    "Coleção": "Legend Maker",
+    "Número": "33/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/33/high.webp"
+  },
+  {
+    "Pokemon": "Graveler",
+    "Coleção": "Legend Maker",
+    "Número": "34/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/34/high.webp"
+  },
+  {
+    "Pokemon": "Haunter",
+    "Coleção": "Legend Maker",
+    "Número": "35/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/35/high.webp"
+  },
+  {
+    "Pokemon": "Kabuto",
+    "Coleção": "Legend Maker",
+    "Número": "36/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/36/high.webp"
+  },
+  {
+    "Pokemon": "Kecleon",
+    "Coleção": "Legend Maker",
+    "Número": "37/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/37/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Legend Maker",
+    "Número": "38/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/38/high.webp"
+  },
+  {
+    "Pokemon": "Machoke",
+    "Coleção": "Legend Maker",
+    "Número": "39/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/39/high.webp"
+  },
+  {
+    "Pokemon": "Misdreavus",
+    "Coleção": "Legend Maker",
+    "Número": "40/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/40/high.webp"
+  },
+  {
+    "Pokemon": "Nuzleaf",
+    "Coleção": "Legend Maker",
+    "Número": "41/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/41/high.webp"
+  },
+  {
+    "Pokemon": "Roselia",
+    "Coleção": "Legend Maker",
+    "Número": "42/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/42/high.webp"
+  },
+  {
+    "Pokemon": "Sealeo",
+    "Coleção": "Legend Maker",
+    "Número": "43/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/43/high.webp"
+  },
+  {
+    "Pokemon": "Tangela",
+    "Coleção": "Legend Maker",
+    "Número": "44/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/44/high.webp"
+  },
+  {
+    "Pokemon": "Tentacruel",
+    "Coleção": "Legend Maker",
+    "Número": "45/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/45/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava",
+    "Coleção": "Legend Maker",
+    "Número": "46/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/46/high.webp"
+  },
+  {
+    "Pokemon": "Weepinbell",
+    "Coleção": "Legend Maker",
+    "Número": "47/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/47/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Legend Maker",
+    "Número": "48/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/48/high.webp"
+  },
+  {
+    "Pokemon": "Bellsprout",
+    "Coleção": "Legend Maker",
+    "Número": "49/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/49/high.webp"
+  },
+  {
+    "Pokemon": "Chinchou",
+    "Coleção": "Legend Maker",
+    "Número": "50/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/50/high.webp"
+  },
+  {
+    "Pokemon": "Clamperl",
+    "Coleção": "Legend Maker",
+    "Número": "51/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/51/high.webp"
+  },
+  {
+    "Pokemon": "Gastly",
+    "Coleção": "Legend Maker",
+    "Número": "52/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/52/high.webp"
+  },
+  {
+    "Pokemon": "Geodude",
+    "Coleção": "Legend Maker",
+    "Número": "53/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/53/high.webp"
+  },
+  {
+    "Pokemon": "Grimer",
+    "Coleção": "Legend Maker",
+    "Número": "54/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/54/high.webp"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Legend Maker",
+    "Número": "55/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/55/high.webp"
+  },
+  {
+    "Pokemon": "Lileep",
+    "Coleção": "Legend Maker",
+    "Número": "56/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/56/high.webp"
+  },
+  {
+    "Pokemon": "Machop",
+    "Coleção": "Legend Maker",
+    "Número": "57/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/57/high.webp"
+  },
+  {
+    "Pokemon": "Magby",
+    "Coleção": "Legend Maker",
+    "Número": "58/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/58/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Legend Maker",
+    "Número": "59/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/59/high.webp"
+  },
+  {
+    "Pokemon": "Omanyte",
+    "Coleção": "Legend Maker",
+    "Número": "60/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/60/high.webp"
+  },
+  {
+    "Pokemon": "Seedot",
+    "Coleção": "Legend Maker",
+    "Número": "61/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/61/high.webp"
+  },
+  {
+    "Pokemon": "Sentret",
+    "Coleção": "Legend Maker",
+    "Número": "62/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/62/high.webp"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Legend Maker",
+    "Número": "63/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/63/high.webp"
+  },
+  {
+    "Pokemon": "Skitty",
+    "Coleção": "Legend Maker",
+    "Número": "64/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/64/high.webp"
+  },
+  {
+    "Pokemon": "Spheal",
+    "Coleção": "Legend Maker",
+    "Número": "65/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/65/high.webp"
+  },
+  {
+    "Pokemon": "Tentacool",
+    "Coleção": "Legend Maker",
+    "Número": "66/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/66/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch",
+    "Coleção": "Legend Maker",
+    "Número": "67/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/67/high.webp"
+  },
+  {
+    "Pokemon": "Voltorb",
+    "Coleção": "Legend Maker",
+    "Número": "68/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/68/high.webp"
+  },
+  {
+    "Pokemon": "Wailmer",
+    "Coleção": "Legend Maker",
+    "Número": "69/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/69/high.webp"
+  },
+  {
+    "Pokemon": "Wurmple",
+    "Coleção": "Legend Maker",
+    "Número": "70/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/70/high.webp"
+  },
+  {
+    "Pokemon": "Wynaut",
+    "Coleção": "Legend Maker",
+    "Número": "71/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/71/high.webp"
+  },
+  {
+    "Pokemon": "Cursed Stone",
+    "Coleção": "Legend Maker",
+    "Número": "72/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/72/high.webp"
+  },
+  {
+    "Pokemon": "Fieldworker",
+    "Coleção": "Legend Maker",
+    "Número": "73/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/73/high.webp"
+  },
+  {
+    "Pokemon": "Full Flame",
+    "Coleção": "Legend Maker",
+    "Número": "74/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/74/high.webp"
+  },
+  {
+    "Pokemon": "Giant Stump",
+    "Coleção": "Legend Maker",
+    "Número": "75/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/75/high.webp"
+  },
+  {
+    "Pokemon": "Power Tree",
+    "Coleção": "Legend Maker",
+    "Número": "76/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/76/high.webp"
+  },
+  {
+    "Pokemon": "Strange Cave",
+    "Coleção": "Legend Maker",
+    "Número": "77/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/77/high.webp"
+  },
+  {
+    "Pokemon": "Claw Fossil",
+    "Coleção": "Legend Maker",
+    "Número": "78/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/78/high.webp"
+  },
+  {
+    "Pokemon": "Mysterious Fossil",
+    "Coleção": "Legend Maker",
+    "Número": "79/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/79/high.webp"
+  },
+  {
+    "Pokemon": "Root Fossil",
+    "Coleção": "Legend Maker",
+    "Número": "80/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/80/high.webp"
+  },
+  {
+    "Pokemon": "Energia Arco-Íris",
+    "Coleção": "Legend Maker",
+    "Número": "81/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/81/high.webp"
+  },
+  {
+    "Pokemon": "React Energy",
+    "Coleção": "Legend Maker",
+    "Número": "82/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/82/high.webp"
+  },
+  {
+    "Pokemon": "Arcanine ex",
+    "Coleção": "Legend Maker",
+    "Número": "83/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/83/high.webp"
+  },
+  {
+    "Pokemon": "Armaldo ex",
+    "Coleção": "Legend Maker",
+    "Número": "84/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/84/high.webp"
+  },
+  {
+    "Pokemon": "Banette ex",
+    "Coleção": "Legend Maker",
+    "Número": "85/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/85/high.webp"
+  },
+  {
+    "Pokemon": "Dustox ex",
+    "Coleção": "Legend Maker",
+    "Número": "86/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/86/high.webp"
+  },
+  {
+    "Pokemon": "Flygon ex",
+    "Coleção": "Legend Maker",
+    "Número": "87/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/87/high.webp"
+  },
+  {
+    "Pokemon": "Mew ex",
+    "Coleção": "Legend Maker",
+    "Número": "88/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/88/high.webp"
+  },
+  {
+    "Pokemon": "Walrein ex",
+    "Coleção": "Legend Maker",
+    "Número": "89/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/89/high.webp"
+  },
+  {
+    "Pokemon": "Regice ☆",
+    "Coleção": "Legend Maker",
+    "Número": "90/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/90/high.webp"
+  },
+  {
+    "Pokemon": "Regirock ☆",
+    "Coleção": "Legend Maker",
+    "Número": "91/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/91/high.webp"
+  },
+  {
+    "Pokemon": "Registeel ☆",
+    "Coleção": "Legend Maker",
+    "Número": "92/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/92/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu δ",
+    "Coleção": "Legend Maker",
+    "Número": "93/92",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex12/93/high.webp"
+  }
+]

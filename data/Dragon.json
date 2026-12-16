@@ -1,0 +1,602 @@
+[
+  {
+    "Pokemon": "Absol",
+    "Coleção": "Dragon",
+    "Número": "1/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/1/high.webp"
+  },
+  {
+    "Pokemon": "Altaria",
+    "Coleção": "Dragon",
+    "Número": "2/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/2/high.webp"
+  },
+  {
+    "Pokemon": "Crawdaunt",
+    "Coleção": "Dragon",
+    "Número": "3/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/3/high.webp"
+  },
+  {
+    "Pokemon": "Flygon",
+    "Coleção": "Dragon",
+    "Número": "4/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/4/high.webp"
+  },
+  {
+    "Pokemon": "Golem",
+    "Coleção": "Dragon",
+    "Número": "5/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/5/high.webp"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "Dragon",
+    "Número": "6/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/6/high.webp"
+  },
+  {
+    "Pokemon": "Minun",
+    "Coleção": "Dragon",
+    "Número": "7/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/7/high.webp"
+  },
+  {
+    "Pokemon": "Plusle",
+    "Coleção": "Dragon",
+    "Número": "8/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/8/high.webp"
+  },
+  {
+    "Pokemon": "Roselia",
+    "Coleção": "Dragon",
+    "Número": "9/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/9/high.webp"
+  },
+  {
+    "Pokemon": "Salamence",
+    "Coleção": "Dragon",
+    "Número": "10/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/10/high.webp"
+  },
+  {
+    "Pokemon": "Shedinja",
+    "Coleção": "Dragon",
+    "Número": "11/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/11/high.webp"
+  },
+  {
+    "Pokemon": "Torkoal",
+    "Coleção": "Dragon",
+    "Número": "12/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/12/high.webp"
+  },
+  {
+    "Pokemon": "Crawdaunt",
+    "Coleção": "Dragon",
+    "Número": "13/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/13/high.webp"
+  },
+  {
+    "Pokemon": "Dragonair",
+    "Coleção": "Dragon",
+    "Número": "14/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/14/high.webp"
+  },
+  {
+    "Pokemon": "Flygon",
+    "Coleção": "Dragon",
+    "Número": "15/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/15/high.webp"
+  },
+  {
+    "Pokemon": "Girafarig",
+    "Coleção": "Dragon",
+    "Número": "16/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/16/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Dragon",
+    "Número": "17/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/17/high.webp"
+  },
+  {
+    "Pokemon": "Ninjask",
+    "Coleção": "Dragon",
+    "Número": "18/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/18/high.webp"
+  },
+  {
+    "Pokemon": "Salamence",
+    "Coleção": "Dragon",
+    "Número": "19/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/19/high.webp"
+  },
+  {
+    "Pokemon": "Shelgon",
+    "Coleção": "Dragon",
+    "Número": "20/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/20/high.webp"
+  },
+  {
+    "Pokemon": "Skarmory",
+    "Coleção": "Dragon",
+    "Número": "21/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/21/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava",
+    "Coleção": "Dragon",
+    "Número": "22/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/22/high.webp"
+  },
+  {
+    "Pokemon": "Bagon",
+    "Coleção": "Dragon",
+    "Número": "23/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/23/high.webp"
+  },
+  {
+    "Pokemon": "Camerupt",
+    "Coleção": "Dragon",
+    "Número": "24/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/24/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "Dragon",
+    "Número": "25/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/25/high.webp"
+  },
+  {
+    "Pokemon": "Dratini",
+    "Coleção": "Dragon",
+    "Número": "26/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/26/high.webp"
+  },
+  {
+    "Pokemon": "Flaaffy",
+    "Coleção": "Dragon",
+    "Número": "27/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/27/high.webp"
+  },
+  {
+    "Pokemon": "Forretress",
+    "Coleção": "Dragon",
+    "Número": "28/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/28/high.webp"
+  },
+  {
+    "Pokemon": "Graveler",
+    "Coleção": "Dragon",
+    "Número": "29/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/29/high.webp"
+  },
+  {
+    "Pokemon": "Graveler",
+    "Coleção": "Dragon",
+    "Número": "30/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/30/high.webp"
+  },
+  {
+    "Pokemon": "Grovyle",
+    "Coleção": "Dragon",
+    "Número": "31/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/31/high.webp"
+  },
+  {
+    "Pokemon": "Gyarados",
+    "Coleção": "Dragon",
+    "Número": "32/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/32/high.webp"
+  },
+  {
+    "Pokemon": "Horsea",
+    "Coleção": "Dragon",
+    "Número": "33/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/33/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Dragon",
+    "Número": "34/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/34/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Dragon",
+    "Número": "35/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/35/high.webp"
+  },
+  {
+    "Pokemon": "Marshtomp",
+    "Coleção": "Dragon",
+    "Número": "36/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/36/high.webp"
+  },
+  {
+    "Pokemon": "Meditite",
+    "Coleção": "Dragon",
+    "Número": "37/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/37/high.webp"
+  },
+  {
+    "Pokemon": "Ninjask",
+    "Coleção": "Dragon",
+    "Número": "38/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/38/high.webp"
+  },
+  {
+    "Pokemon": "Seadra",
+    "Coleção": "Dragon",
+    "Número": "39/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/39/high.webp"
+  },
+  {
+    "Pokemon": "Seadra",
+    "Coleção": "Dragon",
+    "Número": "40/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/40/high.webp"
+  },
+  {
+    "Pokemon": "Shelgon",
+    "Coleção": "Dragon",
+    "Número": "41/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/41/high.webp"
+  },
+  {
+    "Pokemon": "Shelgon",
+    "Coleção": "Dragon",
+    "Número": "42/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/42/high.webp"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Dragon",
+    "Número": "43/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/43/high.webp"
+  },
+  {
+    "Pokemon": "Snorunt",
+    "Coleção": "Dragon",
+    "Número": "44/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/44/high.webp"
+  },
+  {
+    "Pokemon": "Swellow",
+    "Coleção": "Dragon",
+    "Número": "45/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/45/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava",
+    "Coleção": "Dragon",
+    "Número": "46/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/46/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava",
+    "Coleção": "Dragon",
+    "Número": "47/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/47/high.webp"
+  },
+  {
+    "Pokemon": "Whiscash",
+    "Coleção": "Dragon",
+    "Número": "48/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/48/high.webp"
+  },
+  {
+    "Pokemon": "Bagon",
+    "Coleção": "Dragon",
+    "Número": "49/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/49/high.webp"
+  },
+  {
+    "Pokemon": "Bagon",
+    "Coleção": "Dragon",
+    "Número": "50/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/50/high.webp"
+  },
+  {
+    "Pokemon": "Barboach",
+    "Coleção": "Dragon",
+    "Número": "51/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/51/high.webp"
+  },
+  {
+    "Pokemon": "Corphish",
+    "Coleção": "Dragon",
+    "Número": "52/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/52/high.webp"
+  },
+  {
+    "Pokemon": "Corphish",
+    "Coleção": "Dragon",
+    "Número": "53/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/53/high.webp"
+  },
+  {
+    "Pokemon": "Corphish",
+    "Coleção": "Dragon",
+    "Número": "54/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/54/high.webp"
+  },
+  {
+    "Pokemon": "Geodude",
+    "Coleção": "Dragon",
+    "Número": "55/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/55/high.webp"
+  },
+  {
+    "Pokemon": "Geodude",
+    "Coleção": "Dragon",
+    "Número": "56/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/56/high.webp"
+  },
+  {
+    "Pokemon": "Grimer",
+    "Coleção": "Dragon",
+    "Número": "57/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/57/high.webp"
+  },
+  {
+    "Pokemon": "Horsea",
+    "Coleção": "Dragon",
+    "Número": "58/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/58/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Dragon",
+    "Número": "59/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/59/high.webp"
+  },
+  {
+    "Pokemon": "Magikarp",
+    "Coleção": "Dragon",
+    "Número": "60/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/60/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Dragon",
+    "Número": "61/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/61/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Dragon",
+    "Número": "62/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/62/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Dragon",
+    "Número": "63/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/63/high.webp"
+  },
+  {
+    "Pokemon": "Mareep",
+    "Coleção": "Dragon",
+    "Número": "64/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/64/high.webp"
+  },
+  {
+    "Pokemon": "Mudkip",
+    "Coleção": "Dragon",
+    "Número": "65/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/65/high.webp"
+  },
+  {
+    "Pokemon": "Nincada",
+    "Coleção": "Dragon",
+    "Número": "66/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/66/high.webp"
+  },
+  {
+    "Pokemon": "Nincada",
+    "Coleção": "Dragon",
+    "Número": "67/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/67/high.webp"
+  },
+  {
+    "Pokemon": "Nincada",
+    "Coleção": "Dragon",
+    "Número": "68/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/68/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "Dragon",
+    "Número": "69/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/69/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "Dragon",
+    "Número": "70/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/70/high.webp"
+  },
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Dragon",
+    "Número": "71/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/71/high.webp"
+  },
+  {
+    "Pokemon": "Slugma",
+    "Coleção": "Dragon",
+    "Número": "72/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/72/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "Dragon",
+    "Número": "73/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/73/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "Dragon",
+    "Número": "74/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/74/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Dragon",
+    "Número": "75/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/75/high.webp"
+  },
+  {
+    "Pokemon": "Taillow",
+    "Coleção": "Dragon",
+    "Número": "76/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/76/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "Dragon",
+    "Número": "77/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/77/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch",
+    "Coleção": "Dragon",
+    "Número": "78/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/78/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch",
+    "Coleção": "Dragon",
+    "Número": "79/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/79/high.webp"
+  },
+  {
+    "Pokemon": "Treecko",
+    "Coleção": "Dragon",
+    "Número": "80/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/80/high.webp"
+  },
+  {
+    "Pokemon": "Wurmple",
+    "Coleção": "Dragon",
+    "Número": "81/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/81/high.webp"
+  },
+  {
+    "Pokemon": "Balloon Berry",
+    "Coleção": "Dragon",
+    "Número": "82/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/82/high.webp"
+  },
+  {
+    "Pokemon": "Buffer Piece",
+    "Coleção": "Dragon",
+    "Número": "83/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/83/high.webp"
+  },
+  {
+    "Pokemon": "Sistema de Reciclagem de Energias",
+    "Coleção": "Dragon",
+    "Número": "84/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/84/high.webp"
+  },
+  {
+    "Pokemon": "High Pressure System",
+    "Coleção": "Dragon",
+    "Número": "85/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/85/high.webp"
+  },
+  {
+    "Pokemon": "Low Pressure System",
+    "Coleção": "Dragon",
+    "Número": "86/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/86/high.webp"
+  },
+  {
+    "Pokemon": "Mr. Briney's Compassion",
+    "Coleção": "Dragon",
+    "Número": "87/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/87/high.webp"
+  },
+  {
+    "Pokemon": "Repórter Televisivo",
+    "Coleção": "Dragon",
+    "Número": "88/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/88/high.webp"
+  },
+  {
+    "Pokemon": "Ampharos ex",
+    "Coleção": "Dragon",
+    "Número": "89/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/89/high.webp"
+  },
+  {
+    "Pokemon": "Dragonite ex",
+    "Coleção": "Dragon",
+    "Número": "90/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/90/high.webp"
+  },
+  {
+    "Pokemon": "Golem ex",
+    "Coleção": "Dragon",
+    "Número": "91/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/91/high.webp"
+  },
+  {
+    "Pokemon": "Kingdra ex",
+    "Coleção": "Dragon",
+    "Número": "92/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/92/high.webp"
+  },
+  {
+    "Pokemon": "Latias ex",
+    "Coleção": "Dragon",
+    "Número": "93/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/93/high.webp"
+  },
+  {
+    "Pokemon": "Latios ex",
+    "Coleção": "Dragon",
+    "Número": "94/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/94/high.webp"
+  },
+  {
+    "Pokemon": "Magcargo ex",
+    "Coleção": "Dragon",
+    "Número": "95/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/95/high.webp"
+  },
+  {
+    "Pokemon": "Muk ex",
+    "Coleção": "Dragon",
+    "Número": "96/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/96/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza ex",
+    "Coleção": "Dragon",
+    "Número": "97/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/97/high.webp"
+  },
+  {
+    "Pokemon": "Charmander",
+    "Coleção": "Dragon",
+    "Número": "98/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/98/high.webp"
+  },
+  {
+    "Pokemon": "Charmeleon",
+    "Coleção": "Dragon",
+    "Número": "99/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/99/high.webp"
+  },
+  {
+    "Pokemon": "Charizard",
+    "Coleção": "Dragon",
+    "Número": "100/97",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex3/100/high.webp"
+  }
+]
