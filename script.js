@@ -5267,10 +5267,7 @@ function scannerDialog() {
   dlg.querySelector("#scan-now").onclick = () => scanFromVideo(true);
   dlg.querySelector("#scan-auto").onchange = (e) => { scanner.auto = e.target.checked; if (scanner.auto) scheduleScan(300); else clearTimeout(scanner.timer); };
   dlg.querySelector("#scan-file").onchange = (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) scanFromFile(f); };
-  dlg.querySelector("#scan-torch").onclick = async (e) => {
-    scanner.torch = !scanner.torch;
-    try { await scanner.track.applyConstraints({ advanced: [{ torch: scanner.torch }] }); e.currentTarget.setAttribute("aria-pressed", scanner.torch); } catch { scanner.torch = false; }
-  };
+  dlg.querySelector("#scan-torch").onclick = () => setTorch(!scanner.torch);
   dlg.querySelector("#scan-manual").onsubmit = (e) => {
     e.preventDefault();
     const q = dlg.querySelector("#scan-manual-input").value.trim();
@@ -5296,14 +5293,7 @@ async function openScanner() {
   if (!navigator.mediaDevices?.getUserMedia) { scanStatus("Este navegador não libera a câmera aqui. Use <b>Foto</b> ou digite o número."); return; }
   scanStatus('<i class="fa-solid fa-spinner fa-spin"></i> Abrindo a câmera…');
   try {
-    scanner.stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 1920 }, height: { ideal: 1080 } } });
-    if (dlg.classList.contains("hidden")) { stopScanner(); return; }
-    const video = dlg.querySelector("#scan-video");
-    video.srcObject = scanner.stream;
-    await video.play().catch(() => {});
-    scanner.track = scanner.stream.getVideoTracks()[0];
-    try { scanner.track.applyConstraints({ advanced: [{ focusMode: "continuous" }] }).catch(() => {}); } catch {}
-    dlg.querySelector("#scan-torch").classList.toggle("hidden", !scanner.track.getCapabilities?.().torch);
+    if (!await startCamera()) return;
     scanStatus("Encaixe a carta no contorno, com o <b>número</b> dentro da faixa amarela. Segure firme por um instante.");
     scanner.auto = dlg.querySelector("#scan-auto").checked;
     if (scanner.auto) scheduleScan(900);
@@ -5312,6 +5302,51 @@ async function openScanner() {
     scanStatus(err?.name === "NotAllowedError"
       ? '<i class="fa-solid fa-ban text-red-400"></i> Câmera bloqueada. Libere nas permissões do navegador, ou use <b>Foto</b> / digite o número.'
       : '<i class="fa-solid fa-video-slash text-slate-500"></i> Nenhuma câmera encontrada. Use <b>Foto</b> ou digite o número.');
+  }
+}
+async function startCamera() {
+  const dlg = scanner.dlg;
+  scanner.stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 1920 }, height: { ideal: 1080 } } });
+  if (dlg.classList.contains("hidden")) { stopScanner(); return false; }
+  const video = dlg.querySelector("#scan-video");
+  video.srcObject = scanner.stream;
+  await video.play().catch(() => {});
+  scanner.track = scanner.stream.getVideoTracks()[0];
+  try { scanner.track.applyConstraints({ advanced: [{ focusMode: "continuous" }] }).catch(() => {}); } catch {}
+  scanner.torch = false;
+  paintTorch();
+  return true;
+}
+function paintTorch() {
+  const btn = scanner.dlg?.querySelector("#scan-torch");
+  if (!btn) return;
+  btn.classList.toggle("hidden", !scanner.track?.getCapabilities?.().torch);
+  btn.setAttribute("aria-pressed", scanner.torch);
+  btn.classList.toggle("is-on", scanner.torch);
+  btn.innerHTML = `<i class="fa-solid fa-lightbulb" aria-hidden="true"></i>${scanner.torch ? "Desligar lanterna" : "Lanterna"}`;
+}
+// Liga/desliga a lanterna. Alguns Android ignoram o "desligar": aí a câmera é reaberta, o que apaga a luz.
+let torchBusy = false;
+async function setTorch(on) {
+  const track = scanner.track;
+  if (!track || torchBusy) return;
+  torchBusy = true;
+  const btn = scanner.dlg.querySelector("#scan-torch");
+  btn.disabled = true;
+  try {
+    try { await track.applyConstraints({ advanced: [{ torch: on }] }); } catch (err) { if (on) throw err; }
+    if (!on && track.getSettings?.().torch) throw new Error("lanterna continua acesa");
+    scanner.torch = on;
+  } catch (err) {
+    if (on) { scanner.torch = false; showToast("Não foi possível ligar a lanterna neste aparelho.", "error"); }
+    else {
+      console.warn("Lanterna não apagou; reabrindo a câmera.", err);
+      scanner.stream?.getTracks().forEach(t => t.stop());
+      try { await startCamera(); } catch (e) { console.warn("Não reabriu a câmera:", e); }
+      scanner.torch = false;
+    }
+  } finally {
+    torchBusy = false; btn.disabled = false; paintTorch();
   }
 }
 function stopScanner() {

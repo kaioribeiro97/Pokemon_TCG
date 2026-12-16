@@ -661,3 +661,5 @@ html[data-theme="light"] [data-v="PB"] { --vc: #b91c1c; }
 html[data-theme="light"] [data-v="MB"] { --vc: #6b21a8; }
 html[data-theme="light"] [data-v="ST"] { --vc: #92400e; }
 html[data-theme="light"] [data-v="1E"] { --vc: #047857; }
+#scan-torch.is-on { color: var(--pm-gold-ink); background: var(--pm-gold); border-color: var(--pm-gold); }
+#scan-torch.is-on i { color: inherit; }
