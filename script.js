@@ -1332,7 +1332,7 @@ function renderCards() {
       if (!list) return false;
       if (state.condFilter === "none" ? list.filter(Boolean).length >= (col.qty?.[id] || 1) : !list.includes(state.condFilter)) return false;
     }
-    return cf === "all" ? true : cf === "owned" ? has : cf === "missing" ? !has : has && (col.qty?.[id] || 1) > 1;
+    return cf === "all" ? true : cf === "owned" ? has : cf === "missing" ? !has : cf === "variants" ? missingVariant(col, c) : has && (col.qty?.[id] || 1) > 1;
   });
   
   const pctCol = col.cards.length ? Math.round((col.owned.size / col.cards.length) * 100) : 0;
@@ -1340,6 +1340,7 @@ function renderCards() {
   if (dm) dm.textContent = [meta.codigo, meta.dataLancamento && new Date(meta.dataLancamento + "T12:00:00").toLocaleDateString("pt-BR", { month: "short", year: "numeric" }), tcgInfoOf(col.tcg || DEFAULT_TCG).label].filter(Boolean).join(" · ");
   document.querySelector("#details-subtitle").textContent = `${col.owned.size} de ${col.cards.length} obtidas · ${pctCol}%${col.owned.size < col.cards.length ? ` · faltam ${col.cards.length - col.owned.size}` : " · completo! 🏆"}`;
   document.querySelector("#details-progress-bar").style.width = `${(col.owned.size / col.cards.length) * 100}%`;
+  renderMasterSetBar(col);
   if (viewModeOf("album") === "binder") {
     renderBinderView(grid, "album:" + state.currentCollection, filtered.map(card => {
       const id = cardIdOf(card), has = col.owned.has(id);
@@ -1365,7 +1366,7 @@ function renderCards() {
          </div>
       </div>
       <div class="flex items-center justify-between w-full px-1 mt-1">
-         <span class="text-[11px] font-mono text-slate-400 flex items-center gap-1 min-w-0">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}${isOwned ? condBadge(col.cond?.[cardId]) : ''}</span>
+         <span class="text-[11px] font-mono text-slate-400 flex items-center gap-1 min-w-0">#${card.Número}${isOwned && (col.qty?.[cardId] || 1) > 1 ? ` <b class="text-sky-400">×${col.qty[cardId]}</b>` : ''}${isOwned ? condBadge(col.cond?.[cardId]) : ''}${isOwned ? variantPips(col.var?.[cardId]) : ''}</span>
          <div class="flex items-center gap-2">
             ${tcgOf(card) === DEFAULT_TCG ? `<button class="text-amber-400 hover:text-amber-300 transition text-xs" data-fav title="Favoritar"><i class="fa-solid fa-star"></i></button>` : ''}
             <div class="pokeball-toggle ${isOwned ? 'active' : ''}"></div>
@@ -1764,7 +1765,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
   // 1. Atualização Otimista imediata na memória local
   if (state.collections[colId]) {
     delete state.collections[colId].qty?.[cardId];
-    if (isOwned) delete state.collections[colId].cond?.[cardId];
+    if (isOwned) { delete state.collections[colId].cond?.[cardId]; delete state.collections[colId].var?.[cardId]; }
     if (!isOwned) {
       state.collections[colId].owned.add(cardId);
     } else {
@@ -1777,7 +1778,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
   const docRef = userDoc("collections", colId);
   try {
     // Ao remover a carta, a condição salva dela também sai
-    await setDoc(docRef, isOwned ? { [cardId]: false, [COND_FIELD]: { [cardId]: deleteField() } } : { [cardId]: true }, { merge: true });
+    await setDoc(docRef, isOwned ? { [cardId]: false, [COND_FIELD]: { [cardId]: deleteField() }, [VAR_FIELD]: { [cardId]: deleteField() } } : { [cardId]: true }, { merge: true });
     showToast(!isOwned ? "Carta adicionada à coleção! ✔️" : "Carta removida da coleção.", !isOwned ? "success" : "info");
     if (!isOwned) { logRecent(cardId); checkAlbumComplete(colId); }
     
@@ -1867,7 +1868,9 @@ async function fetchPriceRaw(card) {
   for (const local of locals) {
     const res = await fetch(`https://api.tcgdex.net/v2/en/cards/${encodeURIComponent(setId + "-" + local)}`);
     if (!res.ok) continue;
-    const pr = (await res.json()).pricing;
+    const json = await res.json();
+    rememberVariants(card, json);
+    const pr = json.pricing;
     if (!pr) return null;
     const tp = pr.tcgplayer && Object.values(pr.tcgplayer).find(v => v && typeof v === "object" && v.marketPrice);
     if (tp) return { amt: tp.marketPrice, cur: "usd", src: "TCGplayer" };
@@ -2098,6 +2101,7 @@ async function renderLigaLink(card) {
 
 function openModal(card, cardId, isOwned) {
   state.currentViewedCardId = cardId;
+  state.currentViewedCard = card;
   const titleEl = document.querySelector("#modal-title");
   const imgEl = document.querySelector("#modal-image");
   const numEl = document.querySelector("#modal-number");
@@ -3415,7 +3419,8 @@ async function idbSet(v, data) { try { (await idbOpen()).transaction("kv", "read
 const colIdOf = (cardId) => cardId.split("#")[0].replace(/[\s/]/g, "").toLowerCase();
 function setOwned(col, data) {
   col.cond = { ...(data[COND_FIELD] || {}) };
-  col.owned = new Set(Object.keys(data).filter(k => k !== COND_FIELD && data[k]));
+  col.var = { ...(data[VAR_FIELD] || {}) };
+  col.owned = new Set(Object.keys(data).filter(k => k !== COND_FIELD && k !== VAR_FIELD && data[k]));
   col.qty = {}; col.owned.forEach(k => { col.qty[k] = Number(data[k]) > 0 ? Number(data[k]) : 1; });
 }
 async function setCardQty(cardId, n) {
@@ -3434,6 +3439,13 @@ async function setCardQty(cardId, n) {
     if (kept.length) col.cond[cardId] = kept; else delete col.cond[cardId];
     update[COND_FIELD] = { [cardId]: kept.length ? kept : deleteField() };
   }
+  // Cada variante marcada é uma cópia física: com menos cópias, saem as últimas variantes
+  const vars = col.var?.[cardId];
+  if (vars && vars.length > n) {
+    const kept = vars.slice(0, n);
+    if (kept.length) col.var[cardId] = kept; else delete col.var[cardId];
+    update[VAR_FIELD] = { [cardId]: kept.length ? kept : deleteField() };
+  }
   updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards(); if (state.currentView === "binders") renderBindersView();
   try { await setDoc(userDoc("collections", colId), update, { merge: true }); }
   catch { showToast("Erro ao salvar a quantidade.", "error"); }
@@ -3446,6 +3458,7 @@ function renderQtyControl(cardId) {
   const b = "w-8 h-8 rounded-lg bg-slate-800 border border-slate-700 hover:border-sky-500 font-bold transition";
   el.innerHTML = `<span>Cópias:</span><button data-d="-1" class="${b}">−</button><b class="w-6 text-center text-white">${n}</b><button data-d="1" class="${b}">+</button>`;
   el.querySelectorAll("button").forEach(btn => btn.onclick = async () => { await setCardQty(cardId, n + Number(btn.dataset.d)); renderQtyControl(cardId); });
+  renderVariantControl(cardId);
   renderConditionControl(cardId);
 }
 
@@ -3462,7 +3475,7 @@ $("#btn-missing-list")?.addEventListener("click", async () => {
 });
 $("#btn-export")?.addEventListener("click", () => {
   const out = {};
-  Object.entries(state.collections).forEach(([id, c]) => { if (!c.owned.size) return; out[id] = {}; c.owned.forEach(k => { out[id][k] = c.qty?.[k] || 1; }); if (c.cond && Object.keys(c.cond).length) out[id][COND_FIELD] = c.cond; });
+  Object.entries(state.collections).forEach(([id, c]) => { if (!c.owned.size) return; out[id] = {}; c.owned.forEach(k => { out[id][k] = c.qty?.[k] || 1; }); if (c.cond && Object.keys(c.cond).length) out[id][COND_FIELD] = c.cond; if (c.var && Object.keys(c.var).length) out[id][VAR_FIELD] = c.var; });
   downloadFile(`backup-tcg-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify({ version: 1, exportedAt: new Date().toISOString(), collections: out }, null, 2), "application/json");
 });
 $("#import-input")?.addEventListener("change", async (e) => {
@@ -4015,13 +4028,14 @@ async function runIdMigration() {
     for (const colId of new Set([...map.keys()].map(colIdOf))) {
       const snap = await getDoc(userDoc("collections", colId));
       if (!snap.exists()) continue;
-      const { [COND_FIELD]: condData, ...owned } = snap.data() || {};
-      const a = remap(owned), c = remap(condData);
-      if (!has(a.up) && !has(c.up)) continue;
+      const { [COND_FIELD]: condData, [VAR_FIELD]: varData, ...owned } = snap.data() || {};
+      const a = remap(owned), c = remap(condData), v = remap(varData);
+      if (!has(a.up) && !has(c.up) && !has(v.up)) continue;
       const up = { ...a.up };
       if (has(c.up)) up[COND_FIELD] = c.up;
+      if (has(v.up)) up[VAR_FIELD] = v.up;
       await setDoc(userDoc("collections", colId), up, { merge: true });
-      if (state.collections[colId]) setOwned(state.collections[colId], { ...a.out, [COND_FIELD]: c.out });
+      if (state.collections[colId]) setOwned(state.collections[colId], { ...a.out, [COND_FIELD]: c.out, [VAR_FIELD]: v.out });
     }
     // 2) Coleções temáticas
     const thematic = await getDocs(userCol("thematic_collections"));
@@ -4146,6 +4160,289 @@ function renderConditionControl(cardId) {
 }
 
 document.querySelector("#card-cond-filter")?.addEventListener("change", (e) => { state.condFilter = e.target.value; renderCards(); });
+
+
+// ════════════════════════════════════════════════════════════════════════════
+// VARIANTES DA MESMA CARTA (Normal/Holo, Reverse, Poké Ball, Master Ball, carimbo, 1ª edição)
+// Fica no documento da coleção, no campo "__var": { "151#001/165": ["P", "R"] }
+// Cada variante marcada é uma cópia física. Carta que você tem sem variante marcada = a padrão.
+// Quais variantes existem: TCGdex (quando já consultado), senão uma estimativa pelo número.
+// ════════════════════════════════════════════════════════════════════════════
+var VAR_FIELD = "__var"; // "var": usado por setOwned, que pode rodar antes desta linha
+const VARIANTS = [
+  { k: "P",  pip: "N", label: "Normal",  name: "Normal / Holo", desc: "A versão padrão, como sai no booster (normal ou holo na ilustração)." },
+  { k: "R",  pip: "R", label: "Reverse",  name: "Reverse Holo", desc: "Brilho na carta inteira, menos na ilustração." },
+  { k: "PB", pip: "PB", label: "Poké Ball", name: "Reverse Poké Ball", desc: "Reverse com estampa de Poké Balls (Evoluções Prismáticas, Raio Preto, Fogo Branco, 151 japonesa…)." },
+  { k: "MB", pip: "MB", label: "Master Ball", name: "Reverse Master Ball", desc: "Reverse com estampa de Master Balls, a mais rara das reverses." },
+  { k: "ST", pip: "★", label: "Carimbo",  name: "Com carimbo", desc: "Versão carimbada: logo da coleção, Pokémon Center, pré-lançamento, staff…" },
+  { k: "1E", pip: "1ª", label: "1ª Edição", name: "1ª Edição", desc: "Com o selo de 1ª Edição (coleções antigas)." },
+];
+const VAR_KEYS = VARIANTS.map(v => v.k);
+const varInfo = (k) => VARIANTS.find(v => v.k === k);
+// Coleções em que as cartas comuns, incomuns e raras também saem com reverse Poké Ball e Master Ball
+const BALL_SETS = new Set(["PRE", "BLK", "WHT", "SV2A"]);
+const BALL_RARITIES = /^(common|uncommon|rare)$/i;
+
+const setMetaOfCard = (card) => (state.colecoesIndex || []).find(c => c.name === card.Coleção || c.id === card.Coleção) || {};
+const hasVariants = (card) => !!card && tcgOf(card) === DEFAULT_TCG && !card.customId;
+
+// Cache do que o TCGdex diz sobre cada carta (variantes não mudam: 30 dias)
+const VAR_STORE_KEY = "variant_store_v1", VAR_STORE_TTL = 30 * 864e5;
+const variantStore = (() => {
+  try {
+    const o = JSON.parse(localStorage.getItem(VAR_STORE_KEY) || "{}"), now = Date.now();
+    for (const k of Object.keys(o)) if (!o[k] || now - o[k].t > VAR_STORE_TTL) delete o[k];
+    return o;
+  } catch { return {}; }
+})();
+const saveVariantStore = debounce(() => { try { localStorage.setItem(VAR_STORE_KEY, JSON.stringify(variantStore)); } catch {} }, 800);
+
+// Traduz a resposta do TCGdex (variants_detailed ou variants) para as nossas siglas
+function parseTcgdexVariants(json, card) {
+  const out = new Set();
+  let base = null;
+  const det = Array.isArray(json?.variants_detailed) ? json.variants_detailed : null;
+  if (det && det.length) {
+    for (const v of det) {
+      const langs = Array.isArray(v.languages) ? v.languages.map(String) : null;
+      if (langs && !langs.some(l => /^(en|pt)/i.test(l))) continue; // só existe em outro idioma
+      const type = String(v.type || "").toLowerCase();
+      const foil = String(v.foil || "").toLowerCase().replace(/[^a-z]/g, "");
+      const stamps = (v.stamp || []).map(x => String(x).toLowerCase());
+      if (stamps.some(x => /1st|first|1re|1ª/.test(x))) { out.add("1E"); continue; }
+      if (stamps.length) { out.add("ST"); continue; }
+      if (type.includes("reverse")) {
+        if (foil.includes("master")) out.add("MB");
+        else if (foil.includes("pok")) out.add("PB");
+        else if (!foil) out.add("R");
+        continue; // outras estampas (cosmos, galaxy…) são de produtos especiais
+      }
+      if (foil) continue;
+      out.add("P");
+      if (!base) base = type.includes("holo") ? "Holo" : "Normal";
+      else if ((base === "Holo") !== type.includes("holo")) base = "Normal / Holo";
+    }
+  } else if (json?.variants) {
+    const v = json.variants;
+    if (v.normal || v.holo || (!v.reverse && !v.firstEdition)) out.add("P");
+    if (v.reverse) out.add("R");
+    if (v.firstEdition) out.add("1E");
+    base = v.holo && !v.normal ? "Holo" : v.normal && !v.holo ? "Normal" : null;
+  } else return null;
+  const code = setMetaOfCard(card).codigo;
+  if (BALL_SETS.has(code) && out.has("R") && BALL_RARITIES.test(String(json.rarity || ""))) { out.add("PB"); out.add("MB"); }
+  if (!out.size) out.add("P");
+  return { v: VAR_KEYS.filter(k => out.has(k)), base };
+}
+function rememberVariants(card, json) {
+  if (!hasVariants(card)) return;
+  const parsed = parseTcgdexVariants(json, card);
+  if (!parsed) return;
+  variantStore[cardIdOf(card)] = { t: Date.now(), ...parsed };
+  saveVariantStore();
+}
+
+// Estimativa sem o TCGdex: carta secreta (número acima do total) só tem a versão padrão
+function guessVariants(card) {
+  const [a, b] = String(card.Número || "").split("/");
+  const num = parseInt(a, 10), total = parseInt(b, 10);
+  if (!total || !num || num > total) return ["P"];
+  const v = ["P", "R"];
+  if (BALL_SETS.has(setMetaOfCard(card).codigo)) v.push("PB", "MB");
+  return v;
+}
+const knownVariants = (card) => variantStore[cardIdOf(card)] || null;
+const expectedVariants = (card) => knownVariants(card)?.v || guessVariants(card);
+const baseLabel = (card) => knownVariants(card)?.base || "Normal / Holo";
+
+// O que você tem: a lista salva; se tem a carta sem nada marcado, conta como a padrão
+function ownedVariants(col, cardId, card) {
+  if (!col?.owned.has(cardId)) return [];
+  const list = col.var?.[cardId];
+  if (list?.length) return list;
+  return [card ? (expectedVariants(card)[0] || "P") : "P"];
+}
+
+const varInflight = new Map();
+async function ensureVariantInfo(card) {
+  if (!hasVariants(card)) return null;
+  const id = cardIdOf(card);
+  if (variantStore[id]) return variantStore[id];
+  if (varInflight.has(id)) return varInflight.get(id);
+  const p = (async () => {
+    const setId = await resolveSetId(card.Coleção, card.Número);
+    if (!setId) return null;
+    const raw = String(card.Número).split("/")[0].trim();
+    for (const local of [...new Set([raw, String(parseInt(raw, 10))])].filter(v => v && v !== "NaN")) {
+      const res = await fetch(`https://api.tcgdex.net/v2/en/cards/${encodeURIComponent(setId + "-" + local)}`);
+      if (!res.ok) continue;
+      rememberVariants(card, await res.json());
+      return variantStore[id] || null;
+    }
+    return null;
+  })().catch(() => null).finally(() => varInflight.delete(id));
+  varInflight.set(id, p);
+  return p;
+}
+
+async function setCardVariant(card, cardId, k) {
+  const colId = colIdOf(cardId), col = state.collections[colId];
+  if (!state.user || !col) return;
+  const wasOwned = col.owned.has(cardId);
+  const before = { var: col.var?.[cardId], qty: col.qty?.[cardId], owned: wasOwned };
+  let list = ownedVariants(col, cardId, card);
+  list = list.includes(k) ? list.filter(x => x !== k) : [...list, k];
+  list = VAR_KEYS.filter(x => list.includes(x));
+  vibrateTouch();
+  if (!list.length) { // desmarcou a última: a carta sai da coleção
+    delete col.var?.[cardId];
+    await setCardQty(cardId, 0);
+    try { await setDoc(userDoc("collections", colId), { [VAR_FIELD]: { [cardId]: deleteField() } }, { merge: true }); } catch {}
+    refreshAfterVariant(colId, cardId);
+    return;
+  }
+  const n = Math.max(wasOwned ? (col.qty?.[cardId] || 1) : 0, list.length);
+  col.var = col.var || {}; col.qty = col.qty || {};
+  col.var[cardId] = list; col.qty[cardId] = n; col.owned.add(cardId);
+  if (!wasOwned) { logRecent(cardId); checkAlbumComplete(colId); }
+  updateGlobalProgress(); refreshAfterVariant(colId, cardId);
+  try {
+    await setDoc(userDoc("collections", colId), { [cardId]: n, [VAR_FIELD]: { [cardId]: list } }, { merge: true });
+  } catch (err) {
+    console.error("Erro ao salvar a variante:", err);
+    if (before.var) col.var[cardId] = before.var; else delete col.var[cardId];
+    if (before.owned) col.qty[cardId] = before.qty; else { col.owned.delete(cardId); delete col.qty[cardId]; }
+    updateGlobalProgress(); refreshAfterVariant(colId, cardId);
+    showToast("Não foi possível salvar a variante.", "error");
+  }
+}
+function refreshAfterVariant(colId, cardId) {
+  if (state.currentViewedCardId === cardId && !$("#card-modal")?.classList.contains("hidden")) {
+    const has = state.collections[colId]?.owned.has(cardId);
+    renderQtyControl(cardId);
+    const btn = $("#modal-toggle-btn");
+    if (btn) { btn.textContent = has ? "Remover da Coleção" : "Adicionar à Coleção"; btn.onclick = async () => { await toggleCard(cardId, has); $("#card-modal").classList.add("hidden"); }; }
+  }
+  if (state.currentCollection === colId && state.currentView === "albums") renderCards();
+  renderAlbums();
+  if (state.currentView === "binders") renderBindersView();
+  scannerOnCollectionChange(cardId);
+}
+
+function variantPips(list) {
+  const l = (list || []).filter(k => k !== "P");
+  if (!l.length) return "";
+  return `<span class="var-pips" title="${escHTML(list.map(k => varInfo(k)?.name).join(", "))}">${l.map(k => `<i data-v="${k}">${varInfo(k)?.pip || k}</i>`).join("")}</span>`;
+}
+
+// Fileira de botões de variante (usada no modal da carta e no scanner)
+function variantChipsHTML(card, cardId, { all = false } = {}) {
+  const col = state.collections[colIdOf(cardId)];
+  const owned = ownedVariants(col, cardId, card), exp = expectedVariants(card);
+  const implicit = !!col?.owned.has(cardId) && !col?.var?.[cardId]?.length;
+  const keys = VAR_KEYS.filter(k => all || exp.includes(k) || owned.includes(k));
+  return keys.map(k => {
+    const on = owned.includes(k), v = varInfo(k);
+    const label = k === "P" ? baseLabel(card) : v.label;
+    return `<button type="button" class="var-chip${exp.includes(k) ? "" : " is-extra"}" data-var="${k}" aria-pressed="${on}" title="${escHTML(v.name + ": " + v.desc + (on && implicit ? " (marcada por padrão)" : ""))}"><span class="var-dot" data-v="${k}" aria-hidden="true"></span>${escHTML(label)}</button>`;
+  }).join("");
+}
+
+function renderVariantControl(cardId) {
+  let el = $("#modal-var");
+  if (!el) {
+    el = document.createElement("div");
+    el.id = "modal-var";
+    el.className = "mb-6 -mt-2";
+    $("#modal-qty")?.after(el);
+  }
+  const card = state.currentViewedCard?.__id === cardId || (state.currentViewedCard && cardIdOf(state.currentViewedCard) === cardId) ? state.currentViewedCard : state.allCardsMap.get(cardId);
+  if (!hasVariants(card) || !state.user) { el.innerHTML = ""; el.classList.add("hidden"); return; }
+  el.classList.remove("hidden");
+  const showAll = el.dataset.all === cardId;
+  const known = !!knownVariants(card);
+  el.innerHTML = `
+    <div class="flex items-center justify-between mb-2">
+      <span class="text-sm text-slate-300">Variantes que você tem</span>
+      <span class="var-status text-[10px] ${known ? "text-emerald-400" : "text-slate-500"}">${known ? '<i class="fa-solid fa-circle-check mr-1"></i>conferido no TCGdex' : '<i class="fa-solid fa-spinner fa-spin mr-1"></i>conferindo…'}</span>
+    </div>
+    <div class="var-picker" role="group" aria-label="Variantes">${variantChipsHTML(card, cardId, { all: showAll })}</div>
+    <button type="button" class="var-more mt-2 text-[11px] text-slate-400 hover:text-white transition">${showAll ? "Mostrar só as que existem" : "Outra variante (carimbo, 1ª edição…)"}</button>`;
+  el.querySelectorAll(".var-chip").forEach(b => b.onclick = () => setCardVariant(card, cardId, b.dataset.var));
+  el.querySelector(".var-more").onclick = () => { el.dataset.all = showAll ? "" : cardId; renderVariantControl(cardId); };
+  if (!known) ensureVariantInfo(card).then(() => {
+    const t = el.querySelector(".var-status");
+    if (state.currentViewedCardId === cardId) {
+      if (knownVariants(card)) renderVariantControl(cardId);
+      else if (t) { t.className = "var-status text-[10px] text-slate-500"; t.textContent = "estimado pelo número"; }
+    }
+  });
+}
+
+// ── Master set: variantes que você tem / variantes que existem no álbum ──
+function masterSetStats(col) {
+  let have = 0, total = 0, known = 0, n = 0;
+  for (const card of col.cards) {
+    if (!hasVariants(card)) continue;
+    n++;
+    const id = cardIdOf(card), exp = expectedVariants(card);
+    if (knownVariants(card)) known++;
+    total += exp.length;
+    const own = ownedVariants(col, id, card);
+    have += exp.filter(k => own.includes(k)).length;
+  }
+  return { have, total, known, n };
+}
+// Cartas que você tem, mas falta alguma variante (as que não tem já estão em "Faltam")
+const missingVariant = (col, card) => {
+  if (!hasVariants(card) || !col.owned.has(cardIdOf(card))) return false;
+  const own = ownedVariants(col, cardIdOf(card), card);
+  return expectedVariants(card).some(k => !own.includes(k));
+};
+
+function renderMasterSetBar(col) {
+  const box = $("#details-master");
+  if (!box) return;
+  const st = masterSetStats(col);
+  if (!st.n) { box.classList.add("hidden"); return; }
+  box.classList.remove("hidden");
+  const pct = st.total ? Math.round(st.have / st.total * 100) : 0;
+  const partial = st.known < st.n;
+  box.innerHTML = `
+    <div class="flex items-center justify-between gap-3 text-xs">
+      <span class="text-slate-300"><b class="text-white">Master set</b> · ${st.have} de ${st.total} variantes · ${pct}%${partial ? ` <span class="text-slate-500">(estimativa: ${st.known} de ${st.n} cartas conferidas)</span>` : ""}</span>
+      ${partial ? `<button type="button" id="btn-check-variants" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition shrink-0"><i class="fa-solid fa-rotate mr-1" aria-hidden="true"></i>Conferir no TCGdex</button>` : ""}
+    </div>
+    <div class="progress progress-master h-1.5 mt-1.5"><div class="progress-fill" style="width:${pct}%"></div></div>`;
+  $("#btn-check-variants")?.addEventListener("click", () => checkSetVariants(state.currentCollection));
+}
+
+let variantCheckRunning = null;
+async function checkSetVariants(colId) {
+  const col = state.collections[colId];
+  if (!col || variantCheckRunning) return;
+  const todo = col.cards.filter(c => hasVariants(c) && !knownVariants(c));
+  if (!todo.length) return;
+  variantCheckRunning = colId;
+  let done = 0, i = 0;
+  const label = () => { const b = $("#btn-check-variants"); if (b) { b.disabled = true; b.innerHTML = `<i class="fa-solid fa-spinner fa-spin mr-1"></i>${done}/${todo.length}`; } };
+  label();
+  const worker = async () => {
+    while (i < todo.length && variantCheckRunning === colId) {
+      const c = todo[i++];
+      await ensureVariantInfo(c);
+      done++;
+      if (done % 12 === 0) { if (state.currentCollection === colId) renderMasterSetBar(col); label(); }
+    }
+  };
+  try { await Promise.all(Array.from({ length: 6 }, worker)); }
+  finally {
+    variantCheckRunning = null;
+    if (state.currentCollection === colId) renderCards();
+    const left = col.cards.filter(c => hasVariants(c) && !knownVariants(c)).length;
+    showToast(left ? `Variantes conferidas; ${left} cartas não foram encontradas no TCGdex e seguem estimadas.` : "Variantes do álbum conferidas no TCGdex!", left ? "info" : "success");
+  }
+}
 
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -4835,6 +5132,329 @@ $("#btn-binder-delete")?.addEventListener("click", async () => {
 const binderStage = $("#binder-stage");
 if (binderStage) attachBinderSwipe(binderStage);
 binderRerender.binders = () => renderBindersView();
+
+// ════════════════════════════════════════════════════════════════════════════
+// SCANNER DE CARTAS PELA CÂMERA
+// Lê o número impresso (ex.: "001/165", "TG05/TG30", "OP05-001") com OCR (Tesseract.js,
+// carregado só quando o scanner abre) e procura a carta em todas as coleções.
+// Também aceita foto da galeria e número digitado.
+// ════════════════════════════════════════════════════════════════════════════
+const TESS_SRC = "https://cdn.jsdelivr.net/npm/tesseract.js@6.0.1/dist/tesseract.min.js";
+let ocrWorkerP = null;
+const loadScript = (src) => new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.async = true; s.onload = res; s.onerror = () => rej(new Error("Falha ao carregar " + src)); document.head.appendChild(s); });
+function getOcrWorker() {
+  if (!ocrWorkerP) ocrWorkerP = (async () => {
+    if (!window.Tesseract) await loadScript(TESS_SRC);
+    const w = await window.Tesseract.createWorker("eng", 1);
+    await w.setParameters({ tessedit_char_whitelist: "0123456789/-ABCDEFGHIJKLMNOPQRSTUVWXYZ", tessedit_pageseg_mode: "11" });
+    return w;
+  })().catch((e) => { ocrWorkerP = null; throw e; });
+  return ocrWorkerP;
+}
+
+// ── Leitura do texto ──
+const fixDigits = (s) => s.replace(/O|Q|D/g, "0").replace(/[IL|]/g, "1").replace(/S/g, "5").replace(/B/g, "8").replace(/Z/g, "2").replace(/G/g, "6");
+function parseCardText(text) {
+  const t = String(text || "").toUpperCase().replace(/[\\|]/g, "/").replace(/[—–]/g, "-");
+  const nums = [];
+  for (const m of t.matchAll(/([A-Z]{0,4}) ?([0-9OQDILSBZG]{1,3})[A-Z]? *\/ *([A-Z]{0,4}) ?([0-9OQDILSBZG]{2,3})/g)) {
+    const n = fixDigits(m[2]), total = fixDigits(m[4]);
+    if (/^\d+$/.test(n) && /^\d+$/.test(total) && +n > 0) nums.push({ pre: m[1], n: String(+n), pre2: m[3], total: String(+total) });
+  }
+  const codes = [...t.matchAll(/\b((?:OP|ST|EB|PRB)[0-9OIL]{2}|DON|P) ?- ?([0-9OILSB]{3})\b/g)].map(m => `${m[1].slice(0, 2) + fixDigits(m[1].slice(2))}-${fixDigits(m[2])}`);
+  // O OCR costuma colar tudo ("GMEWPT004/165"): o código da coleção é procurado dentro do texto
+  return { nums, codes, raw: t.replace(/[^A-Z0-9]/g, "") };
+}
+
+// Índice "número/total" → cartas (montado uma vez; refeito se as cartas mudarem)
+let scanIndex = null, scanIndexSize = -1;
+function buildScanIndex() {
+  if (scanIndex && scanIndexSize === state.allCardsMap.size) return scanIndex;
+  scanIndex = new Map(); scanIndexSize = state.allCardsMap.size;
+  const add = (k, id) => { if (!scanIndex.has(k)) scanIndex.set(k, []); scanIndex.get(k).push(id); };
+  state.allCardsMap.forEach((card, id) => {
+    const num = String(card.Número || "").toUpperCase().trim();
+    let m = num.match(/^([A-Z]{0,5})0*(\d{1,4})[A-Z]{0,2}\s*\/\s*([A-Z]{0,5})0*(\d{1,4})$/);
+    if (m) { add(`${m[1]}|${+m[2]}/${+m[4]}`, id); if (m[1]) add(`*|${+m[2]}/${+m[4]}`, id); return; }
+    m = num.match(/^((?:OP|ST|EB|PRB)\d{2}|DON|P)-(\d{3})/);
+    if (m) add(`${m[1]}-${m[2]}`, id);
+  });
+  return scanIndex;
+}
+const releaseOf = (card) => Date.parse(setMetaOfCard(card).dataLancamento || "") || 0;
+function findScanCandidates(parsed, { preferCol = null } = {}) {
+  const idx = buildScanIndex(), ids = new Set();
+  for (const { pre, n, pre2, total } of parsed.nums) {
+    (idx.get(`|${n}/${total}`) || []).forEach(id => ids.add(id));
+    for (const p of new Set([pre, pre2].filter(Boolean))) (idx.get(`${p}|${n}/${total}`) || []).forEach(id => ids.add(id));
+    if (!pre && !pre2) (idx.get(`*|${n}/${total}`) || []).forEach(id => ids.add(id));
+  }
+  for (const c of parsed.codes) (idx.get(c) || []).forEach(id => ids.add(id));
+  let list = [...ids].map(id => {
+    const card = state.allCardsMap.get(id), code = String(setMetaOfCard(card).codigo || "").toUpperCase();
+    return { id, card, code: code.length >= 3 && parsed.raw.includes(code), mine: preferCol && colIdOf(id) === preferCol };
+  });
+  if (list.some(x => x.code)) list = list.filter(x => x.code); // o código da coleção (ex.: "MEW") também foi lido
+  list.sort((a, b) => (b.mine - a.mine) || (releaseOf(b.card) - releaseOf(a.card)));
+  return list.slice(0, 8);
+}
+
+// ── Imagem → canvas preparado para o OCR (cinza, contraste esticado, ampliado) ──
+function prepForOcr(src, sx, sy, sw, sh, { invert = false, maxW = 1500 } = {}) {
+  const scale = Math.min(4, maxW / sw);
+  const c = document.createElement("canvas");
+  c.width = Math.max(1, Math.round(sw * scale)); c.height = Math.max(1, Math.round(sh * scale));
+  const ctx = c.getContext("2d", { willReadFrequently: true });
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(src, sx, sy, sw, sh, 0, 0, c.width, c.height);
+  const img = ctx.getImageData(0, 0, c.width, c.height), d = img.data, hist = new Uint32Array(256);
+  for (let i = 0; i < d.length; i += 4) { const g = (d[i] * 299 + d[i + 1] * 587 + d[i + 2] * 114) / 1000 | 0; d[i] = g; hist[g]++; }
+  const total = d.length / 4; let lo = 0, hi = 255, acc = 0;
+  for (; lo < 255 && (acc += hist[lo]) < total * .02; lo++);
+  acc = 0; for (; hi > 0 && (acc += hist[hi]) < total * .02; hi--);
+  const k = 255 / Math.max(1, hi - lo);
+  for (let i = 0; i < d.length; i += 4) { let g = Math.max(0, Math.min(255, (d[i] - lo) * k)); if (invert) g = 255 - g; d[i] = d[i + 1] = d[i + 2] = g; }
+  ctx.putImageData(img, 0, 0);
+  return c;
+}
+async function ocrRegions(regions) {
+  const w = await getOcrWorker();
+  let text = "";
+  for (const r of regions) {
+    const { data } = await w.recognize(r);
+    text += "\n" + (data?.text || "");
+    const parsed = parseCardText(text);
+    if (findScanCandidates(parsed, { preferCol: scanner.preferCol }).length) return { text, parsed };
+  }
+  return { text, parsed: parseCardText(text) };
+}
+
+// ── Estado e tela do scanner ──
+const scanner = { dlg: null, stream: null, track: null, auto: true, busy: false, timer: null, results: [], added: 0, preferCol: null, torch: false };
+function scannerDialog() {
+  if (scanner.dlg) return scanner.dlg;
+  const dlg = makeDialog("scanner-modal", `
+    <div class="flex items-center justify-between gap-3 mb-3">
+      <h3 id="scanner-modal-title" class="text-lg font-bold text-white"><i class="fa-solid fa-camera text-amber-400 mr-2" aria-hidden="true"></i>Escanear carta</h3>
+      <button type="button" class="icon-btn" data-close aria-label="Fechar scanner"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="grid md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-4">
+      <div>
+        <div id="scan-stage" class="scan-stage">
+          <video id="scan-video" playsinline muted autoplay></video>
+          <div class="scan-guide"><span>Número da carta aqui</span></div>
+        </div>
+        <p id="scan-status" class="text-xs text-slate-400 mt-2 min-h-[2.5em]" role="status" aria-live="polite"></p>
+        <div class="flex flex-wrap gap-2 mt-1">
+          <button type="button" id="scan-now" class="btn-gold px-4 py-2 text-sm"><i class="fa-solid fa-expand" aria-hidden="true"></i>Ler agora</button>
+          <label class="btn-outline cursor-pointer text-sm"><i class="fa-solid fa-image" aria-hidden="true"></i>Foto<input id="scan-file" type="file" accept="image/*" capture="environment" class="sr-only"></label>
+          <button type="button" id="scan-torch" class="btn-outline text-sm hidden" aria-pressed="false"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i>Lanterna</button>
+          <label class="flex items-center gap-2 text-xs text-slate-300 ml-auto cursor-pointer"><input id="scan-auto" type="checkbox" checked class="accent-amber-400 w-4 h-4">Leitura automática</label>
+        </div>
+      </div>
+      <div class="min-w-0">
+        <form id="scan-manual" class="flex gap-2">
+          <label for="scan-manual-input" class="sr-only">Número da carta</label>
+          <input id="scan-manual-input" type="text" autocomplete="off" placeholder="Ou digite o nº (ex.: 004/165)" class="input flex-1 min-w-0">
+          <button type="submit" class="btn-outline text-sm shrink-0">Buscar</button>
+        </form>
+        <div id="scan-results" class="mt-3 space-y-2"></div>
+        <p id="scan-session" class="text-[11px] text-slate-500 mt-3"></p>
+      </div>
+    </div>`, { wide: true });
+  scanner.dlg = dlg;
+  new MutationObserver(() => { if (dlg.classList.contains("hidden")) stopScanner(); }).observe(dlg, { attributes: true, attributeFilter: ["class"] });
+  dlg.querySelector("#scan-now").onclick = () => scanFromVideo(true);
+  dlg.querySelector("#scan-auto").onchange = (e) => { scanner.auto = e.target.checked; if (scanner.auto) scheduleScan(300); else clearTimeout(scanner.timer); };
+  dlg.querySelector("#scan-file").onchange = (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) scanFromFile(f); };
+  dlg.querySelector("#scan-torch").onclick = async (e) => {
+    scanner.torch = !scanner.torch;
+    try { await scanner.track.applyConstraints({ advanced: [{ torch: scanner.torch }] }); e.currentTarget.setAttribute("aria-pressed", scanner.torch); } catch { scanner.torch = false; }
+  };
+  dlg.querySelector("#scan-manual").onsubmit = (e) => {
+    e.preventDefault();
+    const q = dlg.querySelector("#scan-manual-input").value.trim();
+    if (!q) return;
+    // "1/165" sem zeros funciona; só o número ("6") não basta, precisa do total
+    const parsed = parseCardText(q);
+    showScanResults(findScanCandidates(parsed, { preferCol: scanner.preferCol }), q);
+  };
+  return dlg;
+}
+const scanStatus = (html) => { const el = scanner.dlg?.querySelector("#scan-status"); if (el) el.innerHTML = html; };
+
+async function openScanner() {
+  if (!state.user) return;
+  const dlg = scannerDialog();
+  scanner.preferCol = state.currentView === "albums" ? state.currentCollection : null;
+  scanner.results = []; scanner.added = 0;
+  dlg.querySelector("#scan-results").innerHTML = "";
+  dlg.querySelector("#scan-session").textContent = scanner.preferCol ? `Dando preferência às cartas de ${state.collections[scanner.preferCol]?.name || "este álbum"}.` : "";
+  openDialog(dlg);
+  dlg.querySelector("#scan-stage").classList.remove("is-hit");
+  getOcrWorker().catch(() => scanStatus('<i class="fa-solid fa-triangle-exclamation text-amber-400"></i> Não deu para carregar o leitor de texto. Confira a internet; você ainda pode digitar o número.'));
+  if (!navigator.mediaDevices?.getUserMedia) { scanStatus("Este navegador não libera a câmera aqui. Use <b>Foto</b> ou digite o número."); return; }
+  scanStatus('<i class="fa-solid fa-spinner fa-spin"></i> Abrindo a câmera…');
+  try {
+    scanner.stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 1920 }, height: { ideal: 1080 } } });
+    if (dlg.classList.contains("hidden")) { stopScanner(); return; }
+    const video = dlg.querySelector("#scan-video");
+    video.srcObject = scanner.stream;
+    await video.play().catch(() => {});
+    scanner.track = scanner.stream.getVideoTracks()[0];
+    try { scanner.track.applyConstraints({ advanced: [{ focusMode: "continuous" }] }).catch(() => {}); } catch {}
+    dlg.querySelector("#scan-torch").classList.toggle("hidden", !scanner.track.getCapabilities?.().torch);
+    scanStatus("Encaixe a carta no contorno, com o <b>número</b> dentro da faixa amarela. Segure firme por um instante.");
+    scanner.auto = dlg.querySelector("#scan-auto").checked;
+    if (scanner.auto) scheduleScan(900);
+  } catch (err) {
+    console.warn("Câmera indisponível:", err);
+    scanStatus(err?.name === "NotAllowedError"
+      ? '<i class="fa-solid fa-ban text-red-400"></i> Câmera bloqueada. Libere nas permissões do navegador, ou use <b>Foto</b> / digite o número.'
+      : '<i class="fa-solid fa-video-slash text-slate-500"></i> Nenhuma câmera encontrada. Use <b>Foto</b> ou digite o número.');
+  }
+}
+function stopScanner() {
+  clearTimeout(scanner.timer);
+  scanner.stream?.getTracks().forEach(t => t.stop());
+  scanner.stream = null; scanner.track = null; scanner.torch = false;
+  const v = scanner.dlg?.querySelector("#scan-video"); if (v) v.srcObject = null;
+}
+function scheduleScan(ms = 450) {
+  clearTimeout(scanner.timer);
+  scanner.timer = setTimeout(() => { if (scanner.auto && scanner.stream && !scanner.dlg.classList.contains("hidden")) scanFromVideo(false); }, ms);
+}
+
+// Retângulo da faixa do número, em pixels do vídeo (o vídeo é exibido com object-fit: cover)
+function guideStripInVideo(video, stage, frac = .17) {
+  const vw = video.videoWidth, vh = video.videoHeight, sr = stage.getBoundingClientRect(), gr = stage.querySelector(".scan-guide").getBoundingClientRect();
+  const scale = Math.max(sr.width / vw, sr.height / vh), offX = (sr.width - vw * scale) / 2, offY = (sr.height - vh * scale) / 2;
+  const toV = (x, y) => [(x - sr.left - offX) / scale, (y - sr.top - offY) / scale];
+  const [x0, y0] = toV(gr.left, gr.bottom - gr.height * frac), [x1, y1] = toV(gr.right, gr.bottom + gr.height * .02);
+  const sx = Math.max(0, x0), sy = Math.max(0, y0);
+  return [sx, sy, Math.min(vw, x1) - sx, Math.min(vh, y1) - sy];
+}
+async function scanFromVideo(manual) {
+  const dlg = scanner.dlg, video = dlg.querySelector("#scan-video"), stage = dlg.querySelector("#scan-stage");
+  if (scanner.busy) return;
+  if (!scanner.stream || !video.videoWidth) { if (manual) scanStatus("A câmera ainda não está pronta. Use <b>Foto</b> ou digite o número."); return; }
+  scanner.busy = true; stage.classList.add("is-busy");
+  if (manual) scanStatus('<i class="fa-solid fa-spinner fa-spin"></i> Lendo…');
+  try {
+    const strip = guideStripInVideo(video, stage), wide = guideStripInVideo(video, stage, .3);
+    const { parsed, text } = await ocrRegions([prepForOcr(video, ...strip), prepForOcr(video, ...strip, { invert: true }), prepForOcr(video, ...wide)]);
+    handleScanText(parsed, text, manual);
+  } catch (err) {
+    console.error("Erro no OCR:", err);
+    scanStatus('<i class="fa-solid fa-triangle-exclamation text-amber-400"></i> O leitor de texto não carregou. Confira a internet ou digite o número.');
+    scanner.auto = false;
+  } finally {
+    scanner.busy = false; stage.classList.remove("is-busy");
+    if (scanner.auto && !scanner.results.length) scheduleScan();
+  }
+}
+async function scanFromFile(file) {
+  const stage = scanner.dlg.querySelector("#scan-stage");
+  scanStatus('<i class="fa-solid fa-spinner fa-spin"></i> Lendo a foto…');
+  scanner.auto = false; scanner.dlg.querySelector("#scan-auto").checked = false; clearTimeout(scanner.timer);
+  stage.classList.add("is-busy");
+  try {
+    const bmp = await createImageBitmap(file);
+    const W = bmp.width, H = bmp.height;
+    // Foto livre: tenta a faixa de baixo (onde fica o número) e depois a foto inteira
+    const { parsed, text } = await ocrRegions([
+      prepForOcr(bmp, 0, H * .72, W, H * .28), prepForOcr(bmp, 0, H * .72, W, H * .28, { invert: true }),
+      prepForOcr(bmp, 0, H * .5, W, H * .5), prepForOcr(bmp, 0, 0, W, H, { maxW: 2000 }),
+    ]);
+    handleScanText(parsed, text, true);
+  } catch (err) {
+    console.error("Erro ao ler a foto:", err);
+    scanStatus('<i class="fa-solid fa-triangle-exclamation text-amber-400"></i> Não consegui ler essa foto. Tente outra mais de perto, ou digite o número.');
+  } finally { stage.classList.remove("is-busy"); }
+}
+function handleScanText(parsed, _text, manual) {
+  const found = findScanCandidates(parsed, { preferCol: scanner.preferCol });
+  const read = [...parsed.nums.map(x => `${x.n}/${x.total}`), ...parsed.codes][0];
+  if (found.length) { showScanResults(found, read); return; }
+  if (manual) scanStatus(read ? `Li <b>${escHTML(read)}</b>, mas não achei essa carta nas suas coleções. Confira o número ou digite ao lado.` : "Não consegui ler o número. Aproxime mais, com boa luz, e deixe o número dentro da faixa amarela.");
+  else if (read) scanStatus(`Li <b>${escHTML(read)}</b>… nenhuma carta com esse número. Ajuste a posição.`);
+}
+function showScanResults(found, read) {
+  const dlg = scanner.dlg, box = dlg.querySelector("#scan-results");
+  scanner.results = found.map(x => x.id);
+  dlg.querySelector("#scan-stage").classList.toggle("is-hit", !!found.length);
+  if (!found.length) {
+    box.innerHTML = `<p class="text-sm text-slate-400 py-4 text-center">Nenhuma carta com ${read ? `<b>${escHTML(read)}</b>` : "esse número"}.</p>`;
+    scanStatus("Confira o número (com o total, ex.: 001/165).");
+    return;
+  }
+  clearTimeout(scanner.timer);
+  scanStatus(`<i class="fa-solid fa-circle-check text-emerald-400"></i> ${read ? `Li <b>${escHTML(read)}</b>. ` : ""}${found.length > 1 ? `${found.length} cartas com esse número: toque na certa.` : "Carta encontrada!"}`);
+  renderScanResults();
+  if (matchMedia("(max-width: 767px)").matches) box.firstElementChild?.scrollIntoView({ block: "center", behavior: "smooth" });
+  if (found.length === 1) ensureVariantInfo(found[0].card).then(() => renderScanResults());
+}
+function renderScanResults() {
+  const dlg = scanner.dlg, box = dlg?.querySelector("#scan-results");
+  if (!box) return;
+  box.innerHTML = scanner.results.map(id => {
+    const card = state.allCardsMap.get(id); if (!card) return "";
+    const col = state.collections[colIdOf(id)], has = col?.owned.has(id), qty = has ? (col.qty?.[id] || 1) : 0;
+    const meta = setMetaOfCard(card);
+    return `<div class="scan-result" data-id="${escHTML(id)}">
+      <img src="${escHTML(card.Imagem)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+      <div class="min-w-0">
+        <p class="font-bold text-white truncate">${escHTML(card.Pokemon)}</p>
+        <p class="text-xs text-slate-400 truncate">#${escHTML(card.Número)} · ${escHTML(card.Coleção)}${meta.codigo ? ` (${escHTML(meta.codigo)})` : ""}</p>
+        <p class="text-[11px] mt-0.5 ${has ? "text-emerald-400" : "text-slate-500"}">${has ? `<i class="fa-solid fa-check mr-1"></i>Você tem ${qty} ${qty > 1 ? "cópias" : "cópia"}` : "Ainda não está na coleção"}</p>
+        ${hasVariants(card) ? `<p class="text-[10px] text-slate-500 mt-2 mb-1">Toque na variante que você tem em mãos:</p><div class="var-picker">${variantChipsHTML(card, id)}</div>` : ""}
+        <div class="flex flex-wrap gap-2 mt-2">
+          <button type="button" class="btn-outline text-xs py-1.5" data-scan-add><i class="fa-solid fa-plus" aria-hidden="true"></i>${has ? "Mais 1 cópia" : "Adicionar"}</button>
+          <button type="button" class="text-xs text-slate-400 hover:text-white transition px-2" data-scan-next><i class="fa-solid fa-camera mr-1" aria-hidden="true"></i>Escanear próxima</button>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+  box.querySelectorAll(".scan-result").forEach(row => {
+    const id = row.dataset.id, card = state.allCardsMap.get(id);
+    row.querySelectorAll(".var-chip").forEach(b => b.onclick = async () => {
+      const wasOn = b.getAttribute("aria-pressed") === "true";
+      await setCardVariant(card, id, b.dataset.var);
+      if (!wasOn) scanAdded(card, varInfo(b.dataset.var)?.name);
+    });
+    row.querySelector("[data-scan-add]").onclick = async () => {
+      const col = state.collections[colIdOf(id)];
+      const qty = col?.owned.has(id) ? (col.qty?.[id] || 1) : 0;
+      await setCardQty(id, qty + 1);
+      renderScanResults();
+      scanAdded(card);
+    };
+    row.querySelector("[data-scan-next]").onclick = scanNext;
+  });
+}
+function scanAdded(card, variant) {
+  scanner.added++;
+  showToast(`${card.Pokemon}${variant ? ` (${variant})` : ""} adicionada!`, "success", 1800);
+  const s = scanner.dlg?.querySelector("#scan-session");
+  if (s) s.textContent = `Nesta sessão: ${scanner.added} ${scanner.added > 1 ? "cartas adicionadas" : "carta adicionada"}.`;
+}
+function scanNext() {
+  scanner.results = [];
+  scanner.dlg.querySelector("#scan-results").innerHTML = "";
+  scanner.dlg.querySelector("#scan-stage").classList.remove("is-hit");
+  scanner.dlg.querySelector("#scan-manual-input").value = "";
+  if (scanner.stream) {
+    scanner.auto = true; scanner.dlg.querySelector("#scan-auto").checked = true;
+    scanStatus("Pronto! Coloque a próxima carta no contorno.");
+    scheduleScan(700);
+  } else scanStatus("Pronto para a próxima: use <b>Foto</b> ou digite o número.");
+}
+// Chamado quando a coleção muda (ex.: marcou variante no modal) para atualizar a lista do scanner
+function scannerOnCollectionChange(cardId) {
+  if (scanner.dlg && !scanner.dlg.classList.contains("hidden") && scanner.results.includes(cardId)) renderScanResults();
+}
+document.addEventListener("click", (e) => { if (e.target.closest("[data-open-scanner]")) openScanner(); });
+
 
 // Abertura rápida: só depois de todo o módulo estar inicializado (binders etc.).
 if (document.documentElement.classList.contains("has-session")) applyRoute(readRoute());

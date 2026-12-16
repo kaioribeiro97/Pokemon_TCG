@@ -176,6 +176,7 @@
       </div>
       <div class="flex items-center gap-1.5">
         <button type="button" data-open-palette aria-label="Buscar" class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button type="button" data-open-scanner aria-label="Escanear carta pela câmera" class="icon-btn"><i class="fa-solid fa-camera"></i></button>
         <button type="button" data-theme-toggle aria-label="Alternar tema claro/escuro" class="icon-btn theme-btn"><i class="fa-solid fa-moon"></i></button>
         <button type="button" id="logout-btn-m" aria-label="Sair" class="icon-btn"><i class="fa-solid fa-right-from-bracket"></i></button>
       </div>
@@ -193,6 +194,7 @@
        </button>
        <div class="flex items-center gap-2">
          <button type="button" data-theme-toggle class="icon-btn theme-btn" aria-label="Alternar tema claro/escuro" title="Alternar tema"><i class="fa-solid fa-moon"></i></button>
+         <button type="button" data-open-scanner class="btn-outline py-2.5 text-sm" title="Escanear carta pela câmera"><i class="fa-solid fa-camera" aria-hidden="true"></i>Escanear</button>
          <button type="button" data-quick="add-card" class="btn-gold px-4 py-2.5 text-sm"><i class="fa-solid fa-plus" aria-hidden="true"></i>Carta avulsa</button>
        </div>
      </div>
@@ -371,16 +373,19 @@
                 </div>
               </div>
               <div class="flex items-center gap-2">
+                <button type="button" data-open-scanner class="btn-outline"><i class="fa-solid fa-camera" aria-hidden="true"></i>Escanear</button>
                 <button id="btn-missing-list" class="btn-outline"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>Copiar faltantes</button>
               </div>
             </div>
             <div class="progress h-2.5 mt-4"><div id="details-progress-bar" class="progress-fill" style="width:0%"></div></div>
+            <div id="details-master" class="hidden mt-3"></div>
             <div class="flex flex-col md:flex-row gap-2 mt-4">
               <div id="card-filter-bar" class="seg" role="group" aria-label="Filtrar cartas">
                 <button type="button" data-cf="all" class="is-active">Todas</button>
                 <button type="button" data-cf="owned">Tenho</button>
                 <button type="button" data-cf="missing">Faltam</button>
                 <button type="button" data-cf="dupes">Repetidas</button>
+                <button type="button" data-cf="variants" title="Cartas que você tem, mas falta alguma variante (reverse, Poké Ball…)">Falta variante</button>
               </div>
               <select id="card-cond-filter" aria-label="Filtrar por condição" class="input input-sm md:w-auto cursor-pointer">
                 <option value="all">Qualquer condição</option>
