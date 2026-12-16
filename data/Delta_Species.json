@@ -1,0 +1,686 @@
+[
+  {
+    "Pokemon": "Beedrill δ",
+    "Coleção": "Delta Species",
+    "Número": "1/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/1/high.webp"
+  },
+  {
+    "Pokemon": "Crobat δ",
+    "Coleção": "Delta Species",
+    "Número": "2/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/2/high.webp"
+  },
+  {
+    "Pokemon": "Dragonite δ",
+    "Coleção": "Delta Species",
+    "Número": "3/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/3/high.webp"
+  },
+  {
+    "Pokemon": "Espeon δ",
+    "Coleção": "Delta Species",
+    "Número": "4/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/4/high.webp"
+  },
+  {
+    "Pokemon": "Flareon δ",
+    "Coleção": "Delta Species",
+    "Número": "5/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/5/high.webp"
+  },
+  {
+    "Pokemon": "Gardevoir δ",
+    "Coleção": "Delta Species",
+    "Número": "6/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/6/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon δ",
+    "Coleção": "Delta Species",
+    "Número": "7/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/7/high.webp"
+  },
+  {
+    "Pokemon": "Latias δ",
+    "Coleção": "Delta Species",
+    "Número": "8/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/8/high.webp"
+  },
+  {
+    "Pokemon": "Latios δ",
+    "Coleção": "Delta Species",
+    "Número": "9/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/9/high.webp"
+  },
+  {
+    "Pokemon": "Marowak δ",
+    "Coleção": "Delta Species",
+    "Número": "10/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/10/high.webp"
+  },
+  {
+    "Pokemon": "Metagross δ",
+    "Coleção": "Delta Species",
+    "Número": "11/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/11/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo δ",
+    "Coleção": "Delta Species",
+    "Número": "12/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/12/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza δ",
+    "Coleção": "Delta Species",
+    "Número": "13/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/13/high.webp"
+  },
+  {
+    "Pokemon": "Salamence δ",
+    "Coleção": "Delta Species",
+    "Número": "14/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/14/high.webp"
+  },
+  {
+    "Pokemon": "Starmie δ",
+    "Coleção": "Delta Species",
+    "Número": "15/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/15/high.webp"
+  },
+  {
+    "Pokemon": "Tyranitar δ",
+    "Coleção": "Delta Species",
+    "Número": "16/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/16/high.webp"
+  },
+  {
+    "Pokemon": "Umbreon δ",
+    "Coleção": "Delta Species",
+    "Número": "17/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/17/high.webp"
+  },
+  {
+    "Pokemon": "Vaporeon δ",
+    "Coleção": "Delta Species",
+    "Número": "18/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/18/high.webp"
+  },
+  {
+    "Pokemon": "Azumarill δ",
+    "Coleção": "Delta Species",
+    "Número": "19/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/19/high.webp"
+  },
+  {
+    "Pokemon": "Azurill",
+    "Coleção": "Delta Species",
+    "Número": "20/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/20/high.webp"
+  },
+  {
+    "Pokemon": "Holon's Electrode",
+    "Coleção": "Delta Species",
+    "Número": "21/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/21/high.webp"
+  },
+  {
+    "Pokemon": "Holon's Magneton",
+    "Coleção": "Delta Species",
+    "Número": "22/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/22/high.webp"
+  },
+  {
+    "Pokemon": "Hypno",
+    "Coleção": "Delta Species",
+    "Número": "23/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/23/high.webp"
+  },
+  {
+    "Pokemon": "Mightyena δ",
+    "Coleção": "Delta Species",
+    "Número": "24/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/24/high.webp"
+  },
+  {
+    "Pokemon": "Porygon2",
+    "Coleção": "Delta Species",
+    "Número": "25/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/25/high.webp"
+  },
+  {
+    "Pokemon": "Rain Castform",
+    "Coleção": "Delta Species",
+    "Número": "26/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/26/high.webp"
+  },
+  {
+    "Pokemon": "Sandslash δ",
+    "Coleção": "Delta Species",
+    "Número": "27/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/27/high.webp"
+  },
+  {
+    "Pokemon": "Slowking",
+    "Coleção": "Delta Species",
+    "Número": "28/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/28/high.webp"
+  },
+  {
+    "Pokemon": "Snow-cloud Castform",
+    "Coleção": "Delta Species",
+    "Número": "29/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/29/high.webp"
+  },
+  {
+    "Pokemon": "Starmie δ",
+    "Coleção": "Delta Species",
+    "Número": "30/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/30/high.webp"
+  },
+  {
+    "Pokemon": "Sunny Castform",
+    "Coleção": "Delta Species",
+    "Número": "31/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/31/high.webp"
+  },
+  {
+    "Pokemon": "Swellow",
+    "Coleção": "Delta Species",
+    "Número": "32/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/32/high.webp"
+  },
+  {
+    "Pokemon": "Weezing",
+    "Coleção": "Delta Species",
+    "Número": "33/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/33/high.webp"
+  },
+  {
+    "Pokemon": "Castform",
+    "Coleção": "Delta Species",
+    "Número": "34/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/34/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "35/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/35/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "36/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/36/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "37/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/37/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "38/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/38/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "39/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/39/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "40/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/40/high.webp"
+  },
+  {
+    "Pokemon": "Dragonair δ",
+    "Coleção": "Delta Species",
+    "Número": "41/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/41/high.webp"
+  },
+  {
+    "Pokemon": "Dragonair δ",
+    "Coleção": "Delta Species",
+    "Número": "42/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/42/high.webp"
+  },
+  {
+    "Pokemon": "Golbat",
+    "Coleção": "Delta Species",
+    "Número": "43/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/43/high.webp"
+  },
+  {
+    "Pokemon": "Hariyama",
+    "Coleção": "Delta Species",
+    "Número": "44/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/44/high.webp"
+  },
+  {
+    "Pokemon": "Illumise",
+    "Coleção": "Delta Species",
+    "Número": "45/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/45/high.webp"
+  },
+  {
+    "Pokemon": "Kakuna",
+    "Coleção": "Delta Species",
+    "Número": "46/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/46/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Delta Species",
+    "Número": "47/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/47/high.webp"
+  },
+  {
+    "Pokemon": "Magneton",
+    "Coleção": "Delta Species",
+    "Número": "48/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/48/high.webp"
+  },
+  {
+    "Pokemon": "Metang δ",
+    "Coleção": "Delta Species",
+    "Número": "49/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/49/high.webp"
+  },
+  {
+    "Pokemon": "Persian",
+    "Coleção": "Delta Species",
+    "Número": "50/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/50/high.webp"
+  },
+  {
+    "Pokemon": "Pupitar δ",
+    "Coleção": "Delta Species",
+    "Número": "51/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/51/high.webp"
+  },
+  {
+    "Pokemon": "Rapidash",
+    "Coleção": "Delta Species",
+    "Número": "52/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/52/high.webp"
+  },
+  {
+    "Pokemon": "Shelgon δ",
+    "Coleção": "Delta Species",
+    "Número": "53/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/53/high.webp"
+  },
+  {
+    "Pokemon": "Shelgon δ",
+    "Coleção": "Delta Species",
+    "Número": "54/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/54/high.webp"
+  },
+  {
+    "Pokemon": "Skarmory",
+    "Coleção": "Delta Species",
+    "Número": "55/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/55/high.webp"
+  },
+  {
+    "Pokemon": "Volbeat",
+    "Coleção": "Delta Species",
+    "Número": "56/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/56/high.webp"
+  },
+  {
+    "Pokemon": "Bagon δ",
+    "Coleção": "Delta Species",
+    "Número": "57/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/57/high.webp"
+  },
+  {
+    "Pokemon": "Bagon δ",
+    "Coleção": "Delta Species",
+    "Número": "58/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/58/high.webp"
+  },
+  {
+    "Pokemon": "Beldum δ",
+    "Coleção": "Delta Species",
+    "Número": "59/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/59/high.webp"
+  },
+  {
+    "Pokemon": "Cubone",
+    "Coleção": "Delta Species",
+    "Número": "60/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/60/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "61/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/61/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "62/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/62/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "63/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/63/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Delta Species",
+    "Número": "64/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/64/high.webp"
+  },
+  {
+    "Pokemon": "Dratini δ",
+    "Coleção": "Delta Species",
+    "Número": "65/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/65/high.webp"
+  },
+  {
+    "Pokemon": "Dratini δ",
+    "Coleção": "Delta Species",
+    "Número": "66/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/66/high.webp"
+  },
+  {
+    "Pokemon": "Drowzee",
+    "Coleção": "Delta Species",
+    "Número": "67/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/67/high.webp"
+  },
+  {
+    "Pokemon": "Eevee δ",
+    "Coleção": "Delta Species",
+    "Número": "68/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/68/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Delta Species",
+    "Número": "69/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/69/high.webp"
+  },
+  {
+    "Pokemon": "Holon's Magnemite",
+    "Coleção": "Delta Species",
+    "Número": "70/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/70/high.webp"
+  },
+  {
+    "Pokemon": "Holon's Voltorb",
+    "Coleção": "Delta Species",
+    "Número": "71/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/71/high.webp"
+  },
+  {
+    "Pokemon": "Koffing",
+    "Coleção": "Delta Species",
+    "Número": "72/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/72/high.webp"
+  },
+  {
+    "Pokemon": "Larvitar δ",
+    "Coleção": "Delta Species",
+    "Número": "73/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/73/high.webp"
+  },
+  {
+    "Pokemon": "Magnemite",
+    "Coleção": "Delta Species",
+    "Número": "74/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/74/high.webp"
+  },
+  {
+    "Pokemon": "Makuhita",
+    "Coleção": "Delta Species",
+    "Número": "75/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/75/high.webp"
+  },
+  {
+    "Pokemon": "Marill",
+    "Coleção": "Delta Species",
+    "Número": "76/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/76/high.webp"
+  },
+  {
+    "Pokemon": "Meowth",
+    "Coleção": "Delta Species",
+    "Número": "77/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/77/high.webp"
+  },
+  {
+    "Pokemon": "Ponyta",
+    "Coleção": "Delta Species",
+    "Número": "78/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/78/high.webp"
+  },
+  {
+    "Pokemon": "Poochyena",
+    "Coleção": "Delta Species",
+    "Número": "79/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/79/high.webp"
+  },
+  {
+    "Pokemon": "Porygon",
+    "Coleção": "Delta Species",
+    "Número": "80/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/80/high.webp"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Delta Species",
+    "Número": "81/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/81/high.webp"
+  },
+  {
+    "Pokemon": "Sandshrew",
+    "Coleção": "Delta Species",
+    "Número": "82/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/82/high.webp"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Delta Species",
+    "Número": "83/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/83/high.webp"
+  },
+  {
+    "Pokemon": "Staryu",
+    "Coleção": "Delta Species",
+    "Número": "84/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/84/high.webp"
+  },
+  {
+    "Pokemon": "Staryu",
+    "Coleção": "Delta Species",
+    "Número": "85/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/85/high.webp"
+  },
+  {
+    "Pokemon": "Taillow",
+    "Coleção": "Delta Species",
+    "Número": "86/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/86/high.webp"
+  },
+  {
+    "Pokemon": "Weedle",
+    "Coleção": "Delta Species",
+    "Número": "87/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/87/high.webp"
+  },
+  {
+    "Pokemon": "Zubat",
+    "Coleção": "Delta Species",
+    "Número": "88/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/88/high.webp"
+  },
+  {
+    "Pokemon": "Dual Ball",
+    "Coleção": "Delta Species",
+    "Número": "89/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/89/high.webp"
+  },
+  {
+    "Pokemon": "Grande Bola",
+    "Coleção": "Delta Species",
+    "Número": "90/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/90/high.webp"
+  },
+  {
+    "Pokemon": "Holon Farmer",
+    "Coleção": "Delta Species",
+    "Número": "91/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/91/high.webp"
+  },
+  {
+    "Pokemon": "Holon Lass",
+    "Coleção": "Delta Species",
+    "Número": "92/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/92/high.webp"
+  },
+  {
+    "Pokemon": "Holon Mentor",
+    "Coleção": "Delta Species",
+    "Número": "93/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/93/high.webp"
+  },
+  {
+    "Pokemon": "Holon Research Tower",
+    "Coleção": "Delta Species",
+    "Número": "94/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/94/high.webp"
+  },
+  {
+    "Pokemon": "Holon Researcher",
+    "Coleção": "Delta Species",
+    "Número": "95/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/95/high.webp"
+  },
+  {
+    "Pokemon": "Holon Ruins",
+    "Coleção": "Delta Species",
+    "Número": "96/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/96/high.webp"
+  },
+  {
+    "Pokemon": "Holon Scientist",
+    "Coleção": "Delta Species",
+    "Número": "97/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/97/high.webp"
+  },
+  {
+    "Pokemon": "Holon Transceiver",
+    "Coleção": "Delta Species",
+    "Número": "98/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/98/high.webp"
+  },
+  {
+    "Pokemon": "Bola Mestra",
+    "Coleção": "Delta Species",
+    "Número": "99/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/99/high.webp"
+  },
+  {
+    "Pokemon": "Super-recolhida",
+    "Coleção": "Delta Species",
+    "Número": "100/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/100/high.webp"
+  },
+  {
+    "Pokemon": "Poção",
+    "Coleção": "Delta Species",
+    "Número": "101/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/101/high.webp"
+  },
+  {
+    "Pokemon": "Substituição",
+    "Coleção": "Delta Species",
+    "Número": "102/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/102/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Delta Species",
+    "Número": "103/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/103/high.webp"
+  },
+  {
+    "Pokemon": "Holon Energy FF",
+    "Coleção": "Delta Species",
+    "Número": "104/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/104/high.webp"
+  },
+  {
+    "Pokemon": "Holon Energy GL",
+    "Coleção": "Delta Species",
+    "Número": "105/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/105/high.webp"
+  },
+  {
+    "Pokemon": "Holon Energy WP",
+    "Coleção": "Delta Species",
+    "Número": "106/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/106/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Delta Species",
+    "Número": "107/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/107/high.webp"
+  },
+  {
+    "Pokemon": "Flareon ex",
+    "Coleção": "Delta Species",
+    "Número": "108/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/108/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon ex",
+    "Coleção": "Delta Species",
+    "Número": "109/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/109/high.webp"
+  },
+  {
+    "Pokemon": "Vaporeon ex",
+    "Coleção": "Delta Species",
+    "Número": "110/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/110/high.webp"
+  },
+  {
+    "Pokemon": "Groudon Star",
+    "Coleção": "Delta Species",
+    "Número": "111/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/111/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre Star",
+    "Coleção": "Delta Species",
+    "Número": "112/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/112/high.webp"
+  },
+  {
+    "Pokemon": "Metagross Star",
+    "Coleção": "Delta Species",
+    "Número": "113/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/113/high.webp"
+  },
+  {
+    "Pokemon": "Azumarill",
+    "Coleção": "Delta Species",
+    "Número": "114/113",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex11/114/high.webp"
+  }
+]

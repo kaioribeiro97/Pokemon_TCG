@@ -1,0 +1,722 @@
+[
+  {
+    "Pokemon": "Arcanine",
+    "Coleção": "Rising Rivals",
+    "Número": "1/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/1/high.webp"
+  },
+  {
+    "Pokemon": "Bastiodon GL",
+    "Coleção": "Rising Rivals",
+    "Número": "2/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/2/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai G",
+    "Coleção": "Rising Rivals",
+    "Número": "3/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/3/high.webp"
+  },
+  {
+    "Pokemon": "Floatzel GL",
+    "Coleção": "Rising Rivals",
+    "Número": "4/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/4/high.webp"
+  },
+  {
+    "Pokemon": "Flygon",
+    "Coleção": "Rising Rivals",
+    "Número": "5/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/5/high.webp"
+  },
+  {
+    "Pokemon": "Froslass GL",
+    "Coleção": "Rising Rivals",
+    "Número": "6/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/6/high.webp"
+  },
+  {
+    "Pokemon": "Jirachi",
+    "Coleção": "Rising Rivals",
+    "Número": "7/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/7/high.webp"
+  },
+  {
+    "Pokemon": "Lucario GL",
+    "Coleção": "Rising Rivals",
+    "Número": "8/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/8/high.webp"
+  },
+  {
+    "Pokemon": "Luxray GL",
+    "Coleção": "Rising Rivals",
+    "Número": "9/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/9/high.webp"
+  },
+  {
+    "Pokemon": "Mismagius GL",
+    "Coleção": "Rising Rivals",
+    "Número": "10/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/10/high.webp"
+  },
+  {
+    "Pokemon": "Rampardos GL",
+    "Coleção": "Rising Rivals",
+    "Número": "11/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/11/high.webp"
+  },
+  {
+    "Pokemon": "Roserade GL",
+    "Coleção": "Rising Rivals",
+    "Número": "12/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/12/high.webp"
+  },
+  {
+    "Pokemon": "Shiftry",
+    "Coleção": "Rising Rivals",
+    "Número": "13/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/13/high.webp"
+  },
+  {
+    "Pokemon": "Aggron",
+    "Coleção": "Rising Rivals",
+    "Número": "14/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/14/high.webp"
+  },
+  {
+    "Pokemon": "Beedrill",
+    "Coleção": "Rising Rivals",
+    "Número": "15/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/15/high.webp"
+  },
+  {
+    "Pokemon": "Bronzong E4",
+    "Coleção": "Rising Rivals",
+    "Número": "16/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/16/high.webp"
+  },
+  {
+    "Pokemon": "Drapion E4",
+    "Coleção": "Rising Rivals",
+    "Número": "17/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/17/high.webp"
+  },
+  {
+    "Pokemon": "Espeon E4",
+    "Coleção": "Rising Rivals",
+    "Número": "18/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/18/high.webp"
+  },
+  {
+    "Pokemon": "Flareon",
+    "Coleção": "Rising Rivals",
+    "Número": "19/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/19/high.webp"
+  },
+  {
+    "Pokemon": "Gallade E4",
+    "Coleção": "Rising Rivals",
+    "Número": "20/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/20/high.webp"
+  },
+  {
+    "Pokemon": "Gastrodon Mar do Leste",
+    "Coleção": "Rising Rivals",
+    "Número": "21/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/21/high.webp"
+  },
+  {
+    "Pokemon": "Gastrodon Mar do Oeste",
+    "Coleção": "Rising Rivals",
+    "Número": "22/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/22/high.webp"
+  },
+  {
+    "Pokemon": "Golem E4",
+    "Coleção": "Rising Rivals",
+    "Número": "23/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/23/high.webp"
+  },
+  {
+    "Pokemon": "Heracross E4",
+    "Coleção": "Rising Rivals",
+    "Número": "24/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/24/high.webp"
+  },
+  {
+    "Pokemon": "Hippowdon",
+    "Coleção": "Rising Rivals",
+    "Número": "25/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/25/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon",
+    "Coleção": "Rising Rivals",
+    "Número": "26/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/26/high.webp"
+  },
+  {
+    "Pokemon": "Mamoswine GL",
+    "Coleção": "Rising Rivals",
+    "Número": "27/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/27/high.webp"
+  },
+  {
+    "Pokemon": "Mr. Mime E4",
+    "Coleção": "Rising Rivals",
+    "Número": "28/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/28/high.webp"
+  },
+  {
+    "Pokemon": "Nidoking",
+    "Coleção": "Rising Rivals",
+    "Número": "29/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/29/high.webp"
+  },
+  {
+    "Pokemon": "Nidoqueen",
+    "Coleção": "Rising Rivals",
+    "Número": "30/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/30/high.webp"
+  },
+  {
+    "Pokemon": "Raichu GL",
+    "Coleção": "Rising Rivals",
+    "Número": "31/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/31/high.webp"
+  },
+  {
+    "Pokemon": "Rhyperior E4",
+    "Coleção": "Rising Rivals",
+    "Número": "32/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/32/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax",
+    "Coleção": "Rising Rivals",
+    "Número": "33/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/33/high.webp"
+  },
+  {
+    "Pokemon": "Vaporeon",
+    "Coleção": "Rising Rivals",
+    "Número": "34/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/34/high.webp"
+  },
+  {
+    "Pokemon": "Vespiquen E4",
+    "Coleção": "Rising Rivals",
+    "Número": "35/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/35/high.webp"
+  },
+  {
+    "Pokemon": "Walrein",
+    "Coleção": "Rising Rivals",
+    "Número": "36/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/36/high.webp"
+  },
+  {
+    "Pokemon": "Yanmega E4",
+    "Coleção": "Rising Rivals",
+    "Número": "37/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/37/high.webp"
+  },
+  {
+    "Pokemon": "Alakazam E4",
+    "Coleção": "Rising Rivals",
+    "Número": "38/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/38/high.webp"
+  },
+  {
+    "Pokemon": "Electrode G",
+    "Coleção": "Rising Rivals",
+    "Número": "39/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/39/high.webp"
+  },
+  {
+    "Pokemon": "Gengar GL",
+    "Coleção": "Rising Rivals",
+    "Número": "40/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/40/high.webp"
+  },
+  {
+    "Pokemon": "Glaceon",
+    "Coleção": "Rising Rivals",
+    "Número": "41/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/41/high.webp"
+  },
+  {
+    "Pokemon": "Hippowdon E4",
+    "Coleção": "Rising Rivals",
+    "Número": "42/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/42/high.webp"
+  },
+  {
+    "Pokemon": "Infernape E4",
+    "Coleção": "Rising Rivals",
+    "Número": "43/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/43/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Rising Rivals",
+    "Número": "44/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/44/high.webp"
+  },
+  {
+    "Pokemon": "Leafeon",
+    "Coleção": "Rising Rivals",
+    "Número": "45/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/45/high.webp"
+  },
+  {
+    "Pokemon": "Machamp GL",
+    "Coleção": "Rising Rivals",
+    "Número": "46/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/46/high.webp"
+  },
+  {
+    "Pokemon": "Rapidash E4",
+    "Coleção": "Rising Rivals",
+    "Número": "47/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/47/high.webp"
+  },
+  {
+    "Pokemon": "Scizor E4",
+    "Coleção": "Rising Rivals",
+    "Número": "48/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/48/high.webp"
+  },
+  {
+    "Pokemon": "Sharpedo",
+    "Coleção": "Rising Rivals",
+    "Número": "49/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/49/high.webp"
+  },
+  {
+    "Pokemon": "Starmie",
+    "Coleção": "Rising Rivals",
+    "Número": "50/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/50/high.webp"
+  },
+  {
+    "Pokemon": "Steelix GL",
+    "Coleção": "Rising Rivals",
+    "Número": "51/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/51/high.webp"
+  },
+  {
+    "Pokemon": "Tropius",
+    "Coleção": "Rising Rivals",
+    "Número": "52/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/52/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava",
+    "Coleção": "Rising Rivals",
+    "Número": "53/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/53/high.webp"
+  },
+  {
+    "Pokemon": "Whiscash E4",
+    "Coleção": "Rising Rivals",
+    "Número": "54/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/54/high.webp"
+  },
+  {
+    "Pokemon": "Aerodactyl GL",
+    "Coleção": "Rising Rivals",
+    "Número": "55/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/55/high.webp"
+  },
+  {
+    "Pokemon": "Ambipom G",
+    "Coleção": "Rising Rivals",
+    "Número": "56/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/56/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Rising Rivals",
+    "Número": "57/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/57/high.webp"
+  },
+  {
+    "Pokemon": "Carvanha",
+    "Coleção": "Rising Rivals",
+    "Número": "58/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/58/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Rising Rivals",
+    "Número": "59/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/59/high.webp"
+  },
+  {
+    "Pokemon": "Flareon E4",
+    "Coleção": "Rising Rivals",
+    "Número": "60/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/60/high.webp"
+  },
+  {
+    "Pokemon": "Forretress G",
+    "Coleção": "Rising Rivals",
+    "Número": "61/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/61/high.webp"
+  },
+  {
+    "Pokemon": "Gliscor E4",
+    "Coleção": "Rising Rivals",
+    "Número": "62/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/62/high.webp"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Rising Rivals",
+    "Número": "63/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/63/high.webp"
+  },
+  {
+    "Pokemon": "Hippopotas",
+    "Coleção": "Rising Rivals",
+    "Número": "64/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/64/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom E4",
+    "Coleção": "Rising Rivals",
+    "Número": "65/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/65/high.webp"
+  },
+  {
+    "Pokemon": "Kakuna",
+    "Coleção": "Rising Rivals",
+    "Número": "66/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/66/high.webp"
+  },
+  {
+    "Pokemon": "Kecleon",
+    "Coleção": "Rising Rivals",
+    "Número": "67/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/67/high.webp"
+  },
+  {
+    "Pokemon": "Koffing",
+    "Coleção": "Rising Rivals",
+    "Número": "68/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/68/high.webp"
+  },
+  {
+    "Pokemon": "Munchlax",
+    "Coleção": "Rising Rivals",
+    "Número": "69/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/69/high.webp"
+  },
+  {
+    "Pokemon": "Munchlax",
+    "Coleção": "Rising Rivals",
+    "Número": "70/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/70/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran ♀",
+    "Coleção": "Rising Rivals",
+    "Número": "71/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/71/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran ♂",
+    "Coleção": "Rising Rivals",
+    "Número": "72/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/72/high.webp"
+  },
+  {
+    "Pokemon": "Nidorina",
+    "Coleção": "Rising Rivals",
+    "Número": "73/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/73/high.webp"
+  },
+  {
+    "Pokemon": "Nidorino",
+    "Coleção": "Rising Rivals",
+    "Número": "74/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/74/high.webp"
+  },
+  {
+    "Pokemon": "Nuzleaf",
+    "Coleção": "Rising Rivals",
+    "Número": "75/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/75/high.webp"
+  },
+  {
+    "Pokemon": "Quagsire GL",
+    "Coleção": "Rising Rivals",
+    "Número": "76/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/76/high.webp"
+  },
+  {
+    "Pokemon": "Sealeo",
+    "Coleção": "Rising Rivals",
+    "Número": "77/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/77/high.webp"
+  },
+  {
+    "Pokemon": "Seedot",
+    "Coleção": "Rising Rivals",
+    "Número": "78/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/78/high.webp"
+  },
+  {
+    "Pokemon": "Shellos Mar do Leste",
+    "Coleção": "Rising Rivals",
+    "Número": "79/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/79/high.webp"
+  },
+  {
+    "Pokemon": "Shellos Mar do Oeste",
+    "Coleção": "Rising Rivals",
+    "Número": "80/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/80/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax",
+    "Coleção": "Rising Rivals",
+    "Número": "81/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/81/high.webp"
+  },
+  {
+    "Pokemon": "Spheal",
+    "Coleção": "Rising Rivals",
+    "Número": "82/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/82/high.webp"
+  },
+  {
+    "Pokemon": "Staryu",
+    "Coleção": "Rising Rivals",
+    "Número": "83/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/83/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch",
+    "Coleção": "Rising Rivals",
+    "Número": "84/111",
+    "Imagem": "https://images.pokemontcg.io/pl2/84_hires.png"
+  },
+  {
+    "Pokemon": "Turtwig GL",
+    "Coleção": "Rising Rivals",
+    "Número": "85/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/85/high.webp"
+  },
+  {
+    "Pokemon": "Weedle",
+    "Coleção": "Rising Rivals",
+    "Número": "86/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/86/high.webp"
+  },
+  {
+    "Pokemon": "Weezing",
+    "Coleção": "Rising Rivals",
+    "Número": "87/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/87/high.webp"
+  },
+  {
+    "Pokemon": "Aaron's Collection",
+    "Coleção": "Rising Rivals",
+    "Número": "88/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/88/high.webp"
+  },
+  {
+    "Pokemon": "Bebe's Search",
+    "Coleção": "Rising Rivals",
+    "Número": "89/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/89/high.webp"
+  },
+  {
+    "Pokemon": "Bertha's Warmth",
+    "Coleção": "Rising Rivals",
+    "Número": "90/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/90/high.webp"
+  },
+  {
+    "Pokemon": "Flint's Willpower",
+    "Coleção": "Rising Rivals",
+    "Número": "91/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/91/high.webp"
+  },
+  {
+    "Pokemon": "Lucian's Assignment",
+    "Coleção": "Rising Rivals",
+    "Número": "92/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/92/high.webp"
+  },
+  {
+    "Pokemon": "Pokémon Contest Hall",
+    "Coleção": "Rising Rivals",
+    "Número": "93/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/93/high.webp"
+  },
+  {
+    "Pokemon": "Sunyshore City Gym",
+    "Coleção": "Rising Rivals",
+    "Número": "94/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/94/high.webp"
+  },
+  {
+    "Pokemon": "Team Galactic's Invention G-107 Technical Machine G",
+    "Coleção": "Rising Rivals",
+    "Número": "95/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/95/high.webp"
+  },
+  {
+    "Pokemon": "Team Galactic's Invention G-109 SP Radar",
+    "Coleção": "Rising Rivals",
+    "Número": "96/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/96/high.webp"
+  },
+  {
+    "Pokemon": "Expedição Subterrânea",
+    "Coleção": "Rising Rivals",
+    "Número": "97/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/97/high.webp"
+  },
+  {
+    "Pokemon": "Volkner's Philosophy",
+    "Coleção": "Rising Rivals",
+    "Número": "98/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/98/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Rising Rivals",
+    "Número": "99/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/99/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Rising Rivals",
+    "Número": "100/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/100/high.webp"
+  },
+  {
+    "Pokemon": "SP Energy",
+    "Coleção": "Rising Rivals",
+    "Número": "101/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/101/high.webp"
+  },
+  {
+    "Pokemon": "Upper Energy",
+    "Coleção": "Rising Rivals",
+    "Número": "102/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/102/high.webp"
+  },
+  {
+    "Pokemon": "Alakazam E4 LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "103/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/103/high.webp"
+  },
+  {
+    "Pokemon": "Floatzel GL LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "104/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/104/high.webp"
+  },
+  {
+    "Pokemon": "Flygon LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "105/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/105/high.webp"
+  },
+  {
+    "Pokemon": "Gallade E4 LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "106/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/106/high.webp"
+  },
+  {
+    "Pokemon": "Hippowdon LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "107/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/107/high.webp"
+  },
+  {
+    "Pokemon": "Infernape E4 LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "108/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/108/high.webp"
+  },
+  {
+    "Pokemon": "Luxray GL LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "109/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/109/high.webp"
+  },
+  {
+    "Pokemon": "Mismagius GL LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "110/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/110/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax LV.X",
+    "Coleção": "Rising Rivals",
+    "Número": "111/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/111/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu",
+    "Coleção": "Rising Rivals",
+    "Número": "112/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/112/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu Voador",
+    "Coleção": "Rising Rivals",
+    "Número": "113/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/113/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu Surfista",
+    "Coleção": "Rising Rivals",
+    "Número": "114/111",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/114/high.webp"
+  },
+  {
+    "Pokemon": "Rotom Ventilador",
+    "Coleção": "Rising Rivals",
+    "Número": "RT1",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/RT1/high.webp"
+  },
+  {
+    "Pokemon": "Frost Rotom",
+    "Coleção": "Rising Rivals",
+    "Número": "RT2",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/RT2/high.webp"
+  },
+  {
+    "Pokemon": "Heat Rotom",
+    "Coleção": "Rising Rivals",
+    "Número": "RT3",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/RT3/high.webp"
+  },
+  {
+    "Pokemon": "Rotom Corte",
+    "Coleção": "Rising Rivals",
+    "Número": "RT4",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/RT4/high.webp"
+  },
+  {
+    "Pokemon": "Wash Rotom",
+    "Coleção": "Rising Rivals",
+    "Número": "RT5",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/RT5/high.webp"
+  },
+  {
+    "Pokemon": "Charon's Choice",
+    "Coleção": "Rising Rivals",
+    "Número": "RT6",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl2/RT6/high.webp"
+  }
+]

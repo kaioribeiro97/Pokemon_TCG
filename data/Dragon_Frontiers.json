@@ -1,0 +1,608 @@
+[
+  {
+    "Pokemon": "Ampharos δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "1/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/1/high.webp"
+  },
+  {
+    "Pokemon": "Feraligatr δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "2/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/2/high.webp"
+  },
+  {
+    "Pokemon": "Heracross δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "3/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/3/high.webp"
+  },
+  {
+    "Pokemon": "Meganium δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "4/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/4/high.webp"
+  },
+  {
+    "Pokemon": "Milotic δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "5/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/5/high.webp"
+  },
+  {
+    "Pokemon": "Nidoking δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "6/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/6/high.webp"
+  },
+  {
+    "Pokemon": "Nidoqueen δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "7/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/7/high.webp"
+  },
+  {
+    "Pokemon": "Ninetales δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "8/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/8/high.webp"
+  },
+  {
+    "Pokemon": "Pinsir δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "9/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/9/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "10/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/10/high.webp"
+  },
+  {
+    "Pokemon": "Togetic δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "11/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/11/high.webp"
+  },
+  {
+    "Pokemon": "Typhlosion δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "12/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/12/high.webp"
+  },
+  {
+    "Pokemon": "Arbok δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "13/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/13/high.webp"
+  },
+  {
+    "Pokemon": "Cloyster δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "14/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/14/high.webp"
+  },
+  {
+    "Pokemon": "Dewgong δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "15/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/15/high.webp"
+  },
+  {
+    "Pokemon": "Gligar δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "16/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/16/high.webp"
+  },
+  {
+    "Pokemon": "Jynx δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "17/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/17/high.webp"
+  },
+  {
+    "Pokemon": "Ledian δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "18/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/18/high.webp"
+  },
+  {
+    "Pokemon": "Lickitung δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "19/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/19/high.webp"
+  },
+  {
+    "Pokemon": "Mantine δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "20/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/20/high.webp"
+  },
+  {
+    "Pokemon": "Quagsire δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "21/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/21/high.webp"
+  },
+  {
+    "Pokemon": "Seadra δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "22/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/22/high.webp"
+  },
+  {
+    "Pokemon": "Tropius δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "23/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/23/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "24/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/24/high.webp"
+  },
+  {
+    "Pokemon": "Xatu δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "25/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/25/high.webp"
+  },
+  {
+    "Pokemon": "Bayleef δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "26/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/26/high.webp"
+  },
+  {
+    "Pokemon": "Croconaw δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "27/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/27/high.webp"
+  },
+  {
+    "Pokemon": "Dragonair δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "28/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/28/high.webp"
+  },
+  {
+    "Pokemon": "Electabuzz δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "29/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/29/high.webp"
+  },
+  {
+    "Pokemon": "Flaaffy δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "30/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/30/high.webp"
+  },
+  {
+    "Pokemon": "Horsea δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "31/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/31/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Dragon Frontiers",
+    "Número": "32/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/32/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "33/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/33/high.webp"
+  },
+  {
+    "Pokemon": "Nidorina δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "34/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/34/high.webp"
+  },
+  {
+    "Pokemon": "Nidorino δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "35/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/35/high.webp"
+  },
+  {
+    "Pokemon": "Quilava δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "36/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/36/high.webp"
+  },
+  {
+    "Pokemon": "Seadra δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "37/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/37/high.webp"
+  },
+  {
+    "Pokemon": "Shelgon δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "38/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/38/high.webp"
+  },
+  {
+    "Pokemon": "Smeargle δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "39/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/39/high.webp"
+  },
+  {
+    "Pokemon": "Swellow δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "40/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/40/high.webp"
+  },
+  {
+    "Pokemon": "Togepi δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "41/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/41/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "42/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/42/high.webp"
+  },
+  {
+    "Pokemon": "Bagon δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "43/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/43/high.webp"
+  },
+  {
+    "Pokemon": "Chikorita δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "44/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/44/high.webp"
+  },
+  {
+    "Pokemon": "Cyndaquil δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "45/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/45/high.webp"
+  },
+  {
+    "Pokemon": "Dratini δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "46/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/46/high.webp"
+  },
+  {
+    "Pokemon": "Ekans δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "47/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/47/high.webp"
+  },
+  {
+    "Pokemon": "Elekid δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "48/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/48/high.webp"
+  },
+  {
+    "Pokemon": "Feebas δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "49/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/49/high.webp"
+  },
+  {
+    "Pokemon": "Horsea δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "50/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/50/high.webp"
+  },
+  {
+    "Pokemon": "Larvitar",
+    "Coleção": "Dragon Frontiers",
+    "Número": "51/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/51/high.webp"
+  },
+  {
+    "Pokemon": "Larvitar δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "52/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/52/high.webp"
+  },
+  {
+    "Pokemon": "Ledyba δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "53/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/53/high.webp"
+  },
+  {
+    "Pokemon": "Mareep δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "54/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/54/high.webp"
+  },
+  {
+    "Pokemon": "Natu δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "55/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/55/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran Fêmea δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "56/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/56/high.webp"
+  },
+  {
+    "Pokemon": "Nidoran Macho δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "57/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/57/high.webp"
+  },
+  {
+    "Pokemon": "Pupitar",
+    "Coleção": "Dragon Frontiers",
+    "Número": "58/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/58/high.webp"
+  },
+  {
+    "Pokemon": "Pupitar δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "59/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/59/high.webp"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Dragon Frontiers",
+    "Número": "60/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/60/high.webp"
+  },
+  {
+    "Pokemon": "Ralts δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "61/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/61/high.webp"
+  },
+  {
+    "Pokemon": "Seel δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "62/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/62/high.webp"
+  },
+  {
+    "Pokemon": "Shellder δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "63/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/63/high.webp"
+  },
+  {
+    "Pokemon": "Smoochum δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "64/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/64/high.webp"
+  },
+  {
+    "Pokemon": "Swablu δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "65/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/65/high.webp"
+  },
+  {
+    "Pokemon": "Taillow δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "66/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/66/high.webp"
+  },
+  {
+    "Pokemon": "Totodile δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "67/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/67/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "68/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/68/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "69/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/69/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "70/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/70/high.webp"
+  },
+  {
+    "Pokemon": "Wooper δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "71/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/71/high.webp"
+  },
+  {
+    "Pokemon": "Buffer Piece",
+    "Coleção": "Dragon Frontiers",
+    "Número": "72/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/72/high.webp"
+  },
+  {
+    "Pokemon": "Imitadora",
+    "Coleção": "Dragon Frontiers",
+    "Número": "73/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/73/high.webp"
+  },
+  {
+    "Pokemon": "Holon Legacy",
+    "Coleção": "Dragon Frontiers",
+    "Número": "74/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/74/high.webp"
+  },
+  {
+    "Pokemon": "Holon Mentor",
+    "Coleção": "Dragon Frontiers",
+    "Número": "75/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/75/high.webp"
+  },
+  {
+    "Pokemon": "Island Hermit",
+    "Coleção": "Dragon Frontiers",
+    "Número": "76/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/76/high.webp"
+  },
+  {
+    "Pokemon": "Mr. Stone's Project",
+    "Coleção": "Dragon Frontiers",
+    "Número": "77/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/77/high.webp"
+  },
+  {
+    "Pokemon": "Old Rod",
+    "Coleção": "Dragon Frontiers",
+    "Número": "78/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/78/high.webp"
+  },
+  {
+    "Pokemon": "Professor Elm's Training Method",
+    "Coleção": "Dragon Frontiers",
+    "Número": "79/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/79/high.webp"
+  },
+  {
+    "Pokemon": "Professor Oak's Research",
+    "Coleção": "Dragon Frontiers",
+    "Número": "80/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/80/high.webp"
+  },
+  {
+    "Pokemon": "Strength Charm",
+    "Coleção": "Dragon Frontiers",
+    "Número": "81/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/81/high.webp"
+  },
+  {
+    "Pokemon": "Repórter Televisivo",
+    "Coleção": "Dragon Frontiers",
+    "Número": "82/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/82/high.webp"
+  },
+  {
+    "Pokemon": "Substituição",
+    "Coleção": "Dragon Frontiers",
+    "Número": "83/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/83/high.webp"
+  },
+  {
+    "Pokemon": "Holon Energy FF",
+    "Coleção": "Dragon Frontiers",
+    "Número": "84/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/84/high.webp"
+  },
+  {
+    "Pokemon": "Holon Energy GL",
+    "Coleção": "Dragon Frontiers",
+    "Número": "85/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/85/high.webp"
+  },
+  {
+    "Pokemon": "Holon Energy WP",
+    "Coleção": "Dragon Frontiers",
+    "Número": "86/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/86/high.webp"
+  },
+  {
+    "Pokemon": "Boost Energy",
+    "Coleção": "Dragon Frontiers",
+    "Número": "87/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/87/high.webp"
+  },
+  {
+    "Pokemon": "δ Rainbow Energy",
+    "Coleção": "Dragon Frontiers",
+    "Número": "88/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/88/high.webp"
+  },
+  {
+    "Pokemon": "Scramble Energy",
+    "Coleção": "Dragon Frontiers",
+    "Número": "89/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/89/high.webp"
+  },
+  {
+    "Pokemon": "Altaria ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "90/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/90/high.webp"
+  },
+  {
+    "Pokemon": "Dragonite ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "91/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/91/high.webp"
+  },
+  {
+    "Pokemon": "Flygon ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "92/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/92/high.webp"
+  },
+  {
+    "Pokemon": "Gardevoir ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "93/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/93/high.webp"
+  },
+  {
+    "Pokemon": "Kingdra ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "94/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/94/high.webp"
+  },
+  {
+    "Pokemon": "Latias ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "95/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/95/high.webp"
+  },
+  {
+    "Pokemon": "Latios ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "96/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/96/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "97/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/97/high.webp"
+  },
+  {
+    "Pokemon": "Salamence ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "98/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/98/high.webp"
+  },
+  {
+    "Pokemon": "Tyranitar ex δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "99/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/99/high.webp"
+  },
+  {
+    "Pokemon": "Charizard ☆ δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "100/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/100/high.webp"
+  },
+  {
+    "Pokemon": "Mew ☆ δ",
+    "Coleção": "Dragon Frontiers",
+    "Número": "101/101",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex15/101/high.webp"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "Pokemon": "Bellossom",
+    "Coleção": "Destemido",
+    "Número": "1/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/1/high.webp"
+  },
+  {
+    "Pokemon": "Espeon",
+    "Coleção": "Destemido",
+    "Número": "2/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/2/high.webp"
+  },
+  {
+    "Pokemon": "Forretress",
+    "Coleção": "Destemido",
+    "Número": "3/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/3/high.webp"
+  },
+  {
+    "Pokemon": "Gliscor",
+    "Coleção": "Destemido",
+    "Número": "4/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/4/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Destemido",
+    "Número": "5/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/5/high.webp"
+  },
+  {
+    "Pokemon": "Magcargo",
+    "Coleção": "Destemido",
+    "Número": "6/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/6/high.webp"
+  },
+  {
+    "Pokemon": "Scizor",
+    "Coleção": "Destemido",
+    "Número": "7/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/7/high.webp"
+  },
+  {
+    "Pokemon": "Smeargle",
+    "Coleção": "Destemido",
+    "Número": "8/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/8/high.webp"
+  },
+  {
+    "Pokemon": "Togekiss",
+    "Coleção": "Destemido",
+    "Número": "9/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/9/high.webp"
+  },
+  {
+    "Pokemon": "Umbreon",
+    "Coleção": "Destemido",
+    "Número": "10/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/10/high.webp"
+  },
+  {
+    "Pokemon": "Dodrio",
+    "Coleção": "Destemido",
+    "Número": "11/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/11/high.webp"
+  },
+  {
+    "Pokemon": "Drifblim",
+    "Coleção": "Destemido",
+    "Número": "12/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/12/high.webp"
+  },
+  {
+    "Pokemon": "Forretress",
+    "Coleção": "Destemido",
+    "Número": "13/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/13/high.webp"
+  },
+  {
+    "Pokemon": "Hariyama",
+    "Coleção": "Destemido",
+    "Número": "14/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/14/high.webp"
+  },
+  {
+    "Pokemon": "Honchkrow",
+    "Coleção": "Destemido",
+    "Número": "15/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/15/high.webp"
+  },
+  {
+    "Pokemon": "Honchkrow",
+    "Coleção": "Destemido",
+    "Número": "16/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/16/high.webp"
+  },
+  {
+    "Pokemon": "Leafeon",
+    "Coleção": "Destemido",
+    "Número": "17/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/17/high.webp"
+  },
+  {
+    "Pokemon": "Metagross",
+    "Coleção": "Destemido",
+    "Número": "18/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/18/high.webp"
+  },
+  {
+    "Pokemon": "Mismagius",
+    "Coleção": "Destemido",
+    "Número": "19/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/19/high.webp"
+  },
+  {
+    "Pokemon": "Rotom",
+    "Coleção": "Destemido",
+    "Número": "20/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/20/high.webp"
+  },
+  {
+    "Pokemon": "Skarmory",
+    "Coleção": "Destemido",
+    "Número": "21/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/21/high.webp"
+  },
+  {
+    "Pokemon": "Tropius",
+    "Coleção": "Destemido",
+    "Número": "22/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/22/high.webp"
+  },
+  {
+    "Pokemon": "Vespiquen",
+    "Coleção": "Destemido",
+    "Número": "23/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/23/high.webp"
+  },
+  {
+    "Pokemon": "Vileplume",
+    "Coleção": "Destemido",
+    "Número": "24/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/24/high.webp"
+  },
+  {
+    "Pokemon": "Weavile",
+    "Coleção": "Destemido",
+    "Número": "25/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/25/high.webp"
+  },
+  {
+    "Pokemon": "Flareon",
+    "Coleção": "Destemido",
+    "Número": "26/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/26/high.webp"
+  },
+  {
+    "Pokemon": "Gloom",
+    "Coleção": "Destemido",
+    "Número": "27/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/27/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon",
+    "Coleção": "Destemido",
+    "Número": "28/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/28/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Destemido",
+    "Número": "29/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/29/high.webp"
+  },
+  {
+    "Pokemon": "Metang",
+    "Coleção": "Destemido",
+    "Número": "30/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/30/high.webp"
+  },
+  {
+    "Pokemon": "Muk",
+    "Coleção": "Destemido",
+    "Número": "31/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/31/high.webp"
+  },
+  {
+    "Pokemon": "Pinsir",
+    "Coleção": "Destemido",
+    "Número": "32/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/32/high.webp"
+  },
+  {
+    "Pokemon": "Raichu",
+    "Coleção": "Destemido",
+    "Número": "33/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/33/high.webp"
+  },
+  {
+    "Pokemon": "Raticate",
+    "Coleção": "Destemido",
+    "Número": "34/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/34/high.webp"
+  },
+  {
+    "Pokemon": "Sableye",
+    "Coleção": "Destemido",
+    "Número": "35/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/35/high.webp"
+  },
+  {
+    "Pokemon": "Scyther",
+    "Coleção": "Destemido",
+    "Número": "36/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/36/high.webp"
+  },
+  {
+    "Pokemon": "Skuntank",
+    "Coleção": "Destemido",
+    "Número": "37/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/37/high.webp"
+  },
+  {
+    "Pokemon": "Slowbro",
+    "Coleção": "Destemido",
+    "Número": "38/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/38/high.webp"
+  },
+  {
+    "Pokemon": "Togetic",
+    "Coleção": "Destemido",
+    "Número": "39/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/39/high.webp"
+  },
+  {
+    "Pokemon": "Unown",
+    "Coleção": "Destemido",
+    "Número": "40/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/40/high.webp"
+  },
+  {
+    "Pokemon": "Vaporeon",
+    "Coleção": "Destemido",
+    "Número": "41/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/41/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Destemido",
+    "Número": "42/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/42/high.webp"
+  },
+  {
+    "Pokemon": "Beldum",
+    "Coleção": "Destemido",
+    "Número": "43/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/43/high.webp"
+  },
+  {
+    "Pokemon": "Combee",
+    "Coleção": "Destemido",
+    "Número": "44/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/44/high.webp"
+  },
+  {
+    "Pokemon": "Doduo",
+    "Coleção": "Destemido",
+    "Número": "45/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/45/high.webp"
+  },
+  {
+    "Pokemon": "Drifloon",
+    "Coleção": "Destemido",
+    "Número": "46/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/46/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Destemido",
+    "Número": "47/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/47/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Destemido",
+    "Número": "48/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/48/high.webp"
+  },
+  {
+    "Pokemon": "Gligar",
+    "Coleção": "Destemido",
+    "Número": "49/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/49/high.webp"
+  },
+  {
+    "Pokemon": "Grimer",
+    "Coleção": "Destemido",
+    "Número": "50/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/50/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonchan",
+    "Coleção": "Destemido",
+    "Número": "51/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/51/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonlee",
+    "Coleção": "Destemido",
+    "Número": "52/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/52/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Destemido",
+    "Número": "53/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/53/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Destemido",
+    "Número": "54/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/54/high.webp"
+  },
+  {
+    "Pokemon": "Makuhita",
+    "Coleção": "Destemido",
+    "Número": "55/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/55/high.webp"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Destemido",
+    "Número": "56/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/56/high.webp"
+  },
+  {
+    "Pokemon": "Misdreavus",
+    "Coleção": "Destemido",
+    "Número": "57/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/57/high.webp"
+  },
+  {
+    "Pokemon": "Murkrow",
+    "Coleção": "Destemido",
+    "Número": "58/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/58/high.webp"
+  },
+  {
+    "Pokemon": "Murkrow",
+    "Coleção": "Destemido",
+    "Número": "59/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/59/high.webp"
+  },
+  {
+    "Pokemon": "Oddish",
+    "Coleção": "Destemido",
+    "Número": "60/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/60/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu",
+    "Coleção": "Destemido",
+    "Número": "61/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/61/high.webp"
+  },
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Destemido",
+    "Número": "62/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/62/high.webp"
+  },
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Destemido",
+    "Número": "63/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/63/high.webp"
+  },
+  {
+    "Pokemon": "Rattata",
+    "Coleção": "Destemido",
+    "Número": "64/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/64/high.webp"
+  },
+  {
+    "Pokemon": "Scyther",
+    "Coleção": "Destemido",
+    "Número": "65/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/65/high.webp"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Destemido",
+    "Número": "66/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/66/high.webp"
+  },
+  {
+    "Pokemon": "Slugma",
+    "Coleção": "Destemido",
+    "Número": "67/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/67/high.webp"
+  },
+  {
+    "Pokemon": "Sneasel",
+    "Coleção": "Destemido",
+    "Número": "68/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/68/high.webp"
+  },
+  {
+    "Pokemon": "Stunky",
+    "Coleção": "Destemido",
+    "Número": "69/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/69/high.webp"
+  },
+  {
+    "Pokemon": "Togepi",
+    "Coleção": "Destemido",
+    "Número": "70/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/70/high.webp"
+  },
+  {
+    "Pokemon": "Burned Tower",
+    "Coleção": "Destemido",
+    "Número": "71/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/71/high.webp"
+  },
+  {
+    "Pokemon": "Defender",
+    "Coleção": "Destemido",
+    "Número": "72/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/72/high.webp"
+  },
+  {
+    "Pokemon": "Energy Exchanger",
+    "Coleção": "Destemido",
+    "Número": "73/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/73/high.webp"
+  },
+  {
+    "Pokemon": "Flower Shop Lady",
+    "Coleção": "Destemido",
+    "Número": "74/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/74/high.webp"
+  },
+  {
+    "Pokemon": "Legend Box",
+    "Coleção": "Destemido",
+    "Número": "75/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/75/high.webp"
+  },
+  {
+    "Pokemon": "Ruins of Alph",
+    "Coleção": "Destemido",
+    "Número": "76/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/76/high.webp"
+  },
+  {
+    "Pokemon": "Sage's Training",
+    "Coleção": "Destemido",
+    "Número": "77/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/77/high.webp"
+  },
+  {
+    "Pokemon": "Trickery da Equipe Rocket",
+    "Coleção": "Destemido",
+    "Número": "78/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/78/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Destemido",
+    "Número": "79/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/79/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Destemido",
+    "Número": "80/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/80/high.webp"
+  },
+  {
+    "Pokemon": "Espeon",
+    "Coleção": "Destemido",
+    "Número": "81/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/81/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Destemido",
+    "Número": "82/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/82/high.webp"
+  },
+  {
+    "Pokemon": "Raichu",
+    "Coleção": "Destemido",
+    "Número": "83/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/83/high.webp"
+  },
+  {
+    "Pokemon": "Scizor",
+    "Coleção": "Destemido",
+    "Número": "84/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/84/high.webp"
+  },
+  {
+    "Pokemon": "Slowking",
+    "Coleção": "Destemido",
+    "Número": "85/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/85/high.webp"
+  },
+  {
+    "Pokemon": "Umbreon",
+    "Coleção": "Destemido",
+    "Número": "86/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/86/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre e Groudon-LEGEND",
+    "Coleção": "Destemido",
+    "Número": "87/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/87/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre e Groudon-LEGEND",
+    "Coleção": "Destemido",
+    "Número": "88/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/88/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza e Deoxys-LEGEND",
+    "Coleção": "Destemido",
+    "Número": "89/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/89/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza e Deoxys-LEGEND",
+    "Coleção": "Destemido",
+    "Número": "90/90",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/90/high.webp"
+  },
+  {
+    "Pokemon": "Alph Lithograph",
+    "Coleção": "Destemido",
+    "Número": "THREE",
+    "Imagem": "https://assets.tcgdex.net/en/hgss/hgss3/THREE/high.webp"
+  }
+]

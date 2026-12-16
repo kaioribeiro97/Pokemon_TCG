@@ -1,0 +1,800 @@
+[
+  {
+    "Pokemon": "Ampharos",
+    "Coleção": "Platinum",
+    "Número": "1/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/1/high.webp"
+  },
+  {
+    "Pokemon": "Blastoise",
+    "Coleção": "Platinum",
+    "Número": "2/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/2/high.webp"
+  },
+  {
+    "Pokemon": "Blaziken",
+    "Coleção": "Platinum",
+    "Número": "3/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/3/high.webp"
+  },
+  {
+    "Pokemon": "Delcatty",
+    "Coleção": "Platinum",
+    "Número": "4/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/4/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Platinum",
+    "Número": "5/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/5/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Platinum",
+    "Número": "6/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/6/high.webp"
+  },
+  {
+    "Pokemon": "Dialga G",
+    "Coleção": "Platinum",
+    "Número": "7/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/7/high.webp"
+  },
+  {
+    "Pokemon": "Gardevoir",
+    "Coleção": "Platinum",
+    "Número": "8/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/8/high.webp"
+  },
+  {
+    "Pokemon": "Giratina",
+    "Coleção": "Platinum",
+    "Número": "9/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/9/high.webp"
+  },
+  {
+    "Pokemon": "Giratina",
+    "Coleção": "Platinum",
+    "Número": "10/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/10/high.webp"
+  },
+  {
+    "Pokemon": "Manectric",
+    "Coleção": "Platinum",
+    "Número": "11/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/11/high.webp"
+  },
+  {
+    "Pokemon": "Palkia G",
+    "Coleção": "Platinum",
+    "Número": "12/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/12/high.webp"
+  },
+  {
+    "Pokemon": "Rampardos",
+    "Coleção": "Platinum",
+    "Número": "13/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/13/high.webp"
+  },
+  {
+    "Pokemon": "Shaymin",
+    "Coleção": "Platinum",
+    "Número": "14/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/14/high.webp"
+  },
+  {
+    "Pokemon": "Shaymin",
+    "Coleção": "Platinum",
+    "Número": "15/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/15/high.webp"
+  },
+  {
+    "Pokemon": "Slaking",
+    "Coleção": "Platinum",
+    "Número": "16/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/16/high.webp"
+  },
+  {
+    "Pokemon": "Weavile G",
+    "Coleção": "Platinum",
+    "Número": "17/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/17/high.webp"
+  },
+  {
+    "Pokemon": "Altaria",
+    "Coleção": "Platinum",
+    "Número": "18/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/18/high.webp"
+  },
+  {
+    "Pokemon": "Banette",
+    "Coleção": "Platinum",
+    "Número": "19/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/19/high.webp"
+  },
+  {
+    "Pokemon": "Bastiodon",
+    "Coleção": "Platinum",
+    "Número": "20/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/20/high.webp"
+  },
+  {
+    "Pokemon": "Beautifly",
+    "Coleção": "Platinum",
+    "Número": "21/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/21/high.webp"
+  },
+  {
+    "Pokemon": "Blissey",
+    "Coleção": "Platinum",
+    "Número": "22/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/22/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Platinum",
+    "Número": "23/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/23/high.webp"
+  },
+  {
+    "Pokemon": "Dugtrio",
+    "Coleção": "Platinum",
+    "Número": "24/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/24/high.webp"
+  },
+  {
+    "Pokemon": "Dustox",
+    "Coleção": "Platinum",
+    "Número": "25/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/25/high.webp"
+  },
+  {
+    "Pokemon": "Empoleon",
+    "Coleção": "Platinum",
+    "Número": "26/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/26/high.webp"
+  },
+  {
+    "Pokemon": "Giratina",
+    "Coleção": "Platinum",
+    "Número": "27/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/27/high.webp"
+  },
+  {
+    "Pokemon": "Giratina",
+    "Coleção": "Platinum",
+    "Número": "28/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/28/high.webp"
+  },
+  {
+    "Pokemon": "Golduck",
+    "Coleção": "Platinum",
+    "Número": "29/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/29/high.webp"
+  },
+  {
+    "Pokemon": "Gyarados G",
+    "Coleção": "Platinum",
+    "Número": "30/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/30/high.webp"
+  },
+  {
+    "Pokemon": "Infernape",
+    "Coleção": "Platinum",
+    "Número": "31/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/31/high.webp"
+  },
+  {
+    "Pokemon": "Kricketune",
+    "Coleção": "Platinum",
+    "Número": "32/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/32/high.webp"
+  },
+  {
+    "Pokemon": "Lickilicky",
+    "Coleção": "Platinum",
+    "Número": "33/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/33/high.webp"
+  },
+  {
+    "Pokemon": "Ludicolo",
+    "Coleção": "Platinum",
+    "Número": "34/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/34/high.webp"
+  },
+  {
+    "Pokemon": "Luvdisc",
+    "Coleção": "Platinum",
+    "Número": "35/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/35/high.webp"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "Platinum",
+    "Número": "36/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/36/high.webp"
+  },
+  {
+    "Pokemon": "Palkia",
+    "Coleção": "Platinum",
+    "Número": "37/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/37/high.webp"
+  },
+  {
+    "Pokemon": "Shaymin",
+    "Coleção": "Platinum",
+    "Número": "38/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/38/high.webp"
+  },
+  {
+    "Pokemon": "Torterra",
+    "Coleção": "Platinum",
+    "Número": "39/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/39/high.webp"
+  },
+  {
+    "Pokemon": "Toxicroak G",
+    "Coleção": "Platinum",
+    "Número": "40/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/40/high.webp"
+  },
+  {
+    "Pokemon": "Bronzong G",
+    "Coleção": "Platinum",
+    "Número": "41/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/41/high.webp"
+  },
+  {
+    "Pokemon": "Cacturne",
+    "Coleção": "Platinum",
+    "Número": "42/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/42/high.webp"
+  },
+  {
+    "Pokemon": "Carnivine",
+    "Coleção": "Platinum",
+    "Número": "43/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/43/high.webp"
+  },
+  {
+    "Pokemon": "Cascoon",
+    "Coleção": "Platinum",
+    "Número": "44/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/44/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "Platinum",
+    "Número": "45/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/45/high.webp"
+  },
+  {
+    "Pokemon": "Cranidos",
+    "Coleção": "Platinum",
+    "Número": "46/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/46/high.webp"
+  },
+  {
+    "Pokemon": "Crobat G",
+    "Coleção": "Platinum",
+    "Número": "47/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/47/high.webp"
+  },
+  {
+    "Pokemon": "Flaaffy",
+    "Coleção": "Platinum",
+    "Número": "48/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/48/high.webp"
+  },
+  {
+    "Pokemon": "Grotle",
+    "Coleção": "Platinum",
+    "Número": "49/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/49/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom G",
+    "Coleção": "Platinum",
+    "Número": "50/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/50/high.webp"
+  },
+  {
+    "Pokemon": "Kirlia",
+    "Coleção": "Platinum",
+    "Número": "51/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/51/high.webp"
+  },
+  {
+    "Pokemon": "Lombre",
+    "Coleção": "Platinum",
+    "Número": "52/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/52/high.webp"
+  },
+  {
+    "Pokemon": "Lucario",
+    "Coleção": "Platinum",
+    "Número": "53/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/53/high.webp"
+  },
+  {
+    "Pokemon": "Mightyena",
+    "Coleção": "Platinum",
+    "Número": "54/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/54/high.webp"
+  },
+  {
+    "Pokemon": "Mismagius",
+    "Coleção": "Platinum",
+    "Número": "55/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/55/high.webp"
+  },
+  {
+    "Pokemon": "Monferno",
+    "Coleção": "Platinum",
+    "Número": "56/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/56/high.webp"
+  },
+  {
+    "Pokemon": "Muk",
+    "Coleção": "Platinum",
+    "Número": "57/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/57/high.webp"
+  },
+  {
+    "Pokemon": "Octillery",
+    "Coleção": "Platinum",
+    "Número": "58/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/58/high.webp"
+  },
+  {
+    "Pokemon": "Prinplup",
+    "Coleção": "Platinum",
+    "Número": "59/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/59/high.webp"
+  },
+  {
+    "Pokemon": "Probopass",
+    "Coleção": "Platinum",
+    "Número": "60/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/60/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Platinum",
+    "Número": "61/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/61/high.webp"
+  },
+  {
+    "Pokemon": "Shieldon",
+    "Coleção": "Platinum",
+    "Número": "62/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/62/high.webp"
+  },
+  {
+    "Pokemon": "Silcoon",
+    "Coleção": "Platinum",
+    "Número": "63/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/63/high.webp"
+  },
+  {
+    "Pokemon": "Vigoroth",
+    "Coleção": "Platinum",
+    "Número": "64/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/64/high.webp"
+  },
+  {
+    "Pokemon": "Wartortle",
+    "Coleção": "Platinum",
+    "Número": "65/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/65/high.webp"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Platinum",
+    "Número": "66/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/66/high.webp"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "Platinum",
+    "Número": "67/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/67/high.webp"
+  },
+  {
+    "Pokemon": "Carnivine",
+    "Coleção": "Platinum",
+    "Número": "68/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/68/high.webp"
+  },
+  {
+    "Pokemon": "Chansey",
+    "Coleção": "Platinum",
+    "Número": "69/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/69/high.webp"
+  },
+  {
+    "Pokemon": "Chimchar",
+    "Coleção": "Platinum",
+    "Número": "70/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/70/high.webp"
+  },
+  {
+    "Pokemon": "Combee",
+    "Coleção": "Platinum",
+    "Número": "71/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/71/high.webp"
+  },
+  {
+    "Pokemon": "Diglett",
+    "Coleção": "Platinum",
+    "Número": "72/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/72/high.webp"
+  },
+  {
+    "Pokemon": "Dunsparce",
+    "Coleção": "Platinum",
+    "Número": "73/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/73/high.webp"
+  },
+  {
+    "Pokemon": "Electrike",
+    "Coleção": "Platinum",
+    "Número": "74/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/74/high.webp"
+  },
+  {
+    "Pokemon": "Grimer",
+    "Coleção": "Platinum",
+    "Número": "75/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/75/high.webp"
+  },
+  {
+    "Pokemon": "Happiny",
+    "Coleção": "Platinum",
+    "Número": "76/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/76/high.webp"
+  },
+  {
+    "Pokemon": "Honchkrow G",
+    "Coleção": "Platinum",
+    "Número": "77/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/77/high.webp"
+  },
+  {
+    "Pokemon": "Kricketot",
+    "Coleção": "Platinum",
+    "Número": "78/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/78/high.webp"
+  },
+  {
+    "Pokemon": "Lapras",
+    "Coleção": "Platinum",
+    "Número": "79/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/79/high.webp"
+  },
+  {
+    "Pokemon": "Lickitung",
+    "Coleção": "Platinum",
+    "Número": "80/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/80/high.webp"
+  },
+  {
+    "Pokemon": "Lotad",
+    "Coleção": "Platinum",
+    "Número": "81/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/81/high.webp"
+  },
+  {
+    "Pokemon": "Mareep",
+    "Coleção": "Platinum",
+    "Número": "82/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/82/high.webp"
+  },
+  {
+    "Pokemon": "Misdreavus",
+    "Coleção": "Platinum",
+    "Número": "83/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/83/high.webp"
+  },
+  {
+    "Pokemon": "Nosepass",
+    "Coleção": "Platinum",
+    "Número": "84/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/84/high.webp"
+  },
+  {
+    "Pokemon": "Piplup",
+    "Coleção": "Platinum",
+    "Número": "85/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/85/high.webp"
+  },
+  {
+    "Pokemon": "Poochyena",
+    "Coleção": "Platinum",
+    "Número": "86/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/86/high.webp"
+  },
+  {
+    "Pokemon": "Psyduck",
+    "Coleção": "Platinum",
+    "Número": "87/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/87/high.webp"
+  },
+  {
+    "Pokemon": "Purugly G",
+    "Coleção": "Platinum",
+    "Número": "88/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/88/high.webp"
+  },
+  {
+    "Pokemon": "Ralts",
+    "Coleção": "Platinum",
+    "Número": "89/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/89/high.webp"
+  },
+  {
+    "Pokemon": "Remoraid",
+    "Coleção": "Platinum",
+    "Número": "90/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/90/high.webp"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Platinum",
+    "Número": "91/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/91/high.webp"
+  },
+  {
+    "Pokemon": "Shuppet",
+    "Coleção": "Platinum",
+    "Número": "92/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/92/high.webp"
+  },
+  {
+    "Pokemon": "Skitty",
+    "Coleção": "Platinum",
+    "Número": "93/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/93/high.webp"
+  },
+  {
+    "Pokemon": "Skuntank G",
+    "Coleção": "Platinum",
+    "Número": "94/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/94/high.webp"
+  },
+  {
+    "Pokemon": "Slakoth",
+    "Coleção": "Platinum",
+    "Número": "95/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/95/high.webp"
+  },
+  {
+    "Pokemon": "Squirtle",
+    "Coleção": "Platinum",
+    "Número": "96/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/96/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Platinum",
+    "Número": "97/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/97/high.webp"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Platinum",
+    "Número": "98/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/98/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "Platinum",
+    "Número": "99/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/99/high.webp"
+  },
+  {
+    "Pokemon": "Torkoal",
+    "Coleção": "Platinum",
+    "Número": "100/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/100/high.webp"
+  },
+  {
+    "Pokemon": "Turtwig",
+    "Coleção": "Platinum",
+    "Número": "101/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/101/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Platinum",
+    "Número": "102/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/102/high.webp"
+  },
+  {
+    "Pokemon": "Wurmple",
+    "Coleção": "Platinum",
+    "Número": "103/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/103/high.webp"
+  },
+  {
+    "Pokemon": "Broken Time-Space",
+    "Coleção": "Platinum",
+    "Número": "104/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/104/high.webp"
+  },
+  {
+    "Pokemon": "Cyrus's Conspiracy",
+    "Coleção": "Platinum",
+    "Número": "105/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/105/high.webp"
+  },
+  {
+    "Pokemon": "Galactic HQ",
+    "Coleção": "Platinum",
+    "Número": "106/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/106/high.webp"
+  },
+  {
+    "Pokemon": "Level Max",
+    "Coleção": "Platinum",
+    "Número": "107/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/107/high.webp"
+  },
+  {
+    "Pokemon": "Erva da Vida",
+    "Coleção": "Platinum",
+    "Número": "108/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/108/high.webp"
+  },
+  {
+    "Pokemon": "Looker's Investigation",
+    "Coleção": "Platinum",
+    "Número": "109/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/109/high.webp"
+  },
+  {
+    "Pokemon": "Memory Berry",
+    "Coleção": "Platinum",
+    "Número": "110/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/110/high.webp"
+  },
+  {
+    "Pokemon": "Miasma Valley",
+    "Coleção": "Platinum",
+    "Número": "111/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/111/high.webp"
+  },
+  {
+    "Pokemon": "PlusPower",
+    "Coleção": "Platinum",
+    "Número": "112/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/112/high.webp"
+  },
+  {
+    "Pokemon": "Poké Bola",
+    "Coleção": "Platinum",
+    "Número": "113/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/113/high.webp"
+  },
+  {
+    "Pokemon": "Pokédex HANDY910is",
+    "Coleção": "Platinum",
+    "Número": "114/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/114/high.webp"
+  },
+  {
+    "Pokemon": "Pokémon Rescue",
+    "Coleção": "Platinum",
+    "Número": "115/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/115/high.webp"
+  },
+  {
+    "Pokemon": "Team Galactic's Invention G-101 Energy Gain",
+    "Coleção": "Platinum",
+    "Número": "116/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/116/high.webp"
+  },
+  {
+    "Pokemon": "Team Galactic's Invention G-103 Power Spray",
+    "Coleção": "Platinum",
+    "Número": "117/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/117/high.webp"
+  },
+  {
+    "Pokemon": "Team Galactic's Invention G-105 Poké Turn",
+    "Coleção": "Platinum",
+    "Número": "118/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/118/high.webp"
+  },
+  {
+    "Pokemon": "Armor Fossil",
+    "Coleção": "Platinum",
+    "Número": "119/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/119/high.webp"
+  },
+  {
+    "Pokemon": "Skull Fossil",
+    "Coleção": "Platinum",
+    "Número": "120/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/120/high.webp"
+  },
+  {
+    "Pokemon": "Energia Arco-Íris",
+    "Coleção": "Platinum",
+    "Número": "121/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/121/high.webp"
+  },
+  {
+    "Pokemon": "Dialga G LV.X",
+    "Coleção": "Platinum",
+    "Número": "122/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/122/high.webp"
+  },
+  {
+    "Pokemon": "Drapion LV.X",
+    "Coleção": "Platinum",
+    "Número": "123/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/123/high.webp"
+  },
+  {
+    "Pokemon": "Giratina LV.X",
+    "Coleção": "Platinum",
+    "Número": "124/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/124/high.webp"
+  },
+  {
+    "Pokemon": "Palkia G LV.X",
+    "Coleção": "Platinum",
+    "Número": "125/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/125/high.webp"
+  },
+  {
+    "Pokemon": "Shaymin LV.X",
+    "Coleção": "Platinum",
+    "Número": "126/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/126/high.webp"
+  },
+  {
+    "Pokemon": "Shaymin LV.X",
+    "Coleção": "Platinum",
+    "Número": "127/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/127/high.webp"
+  },
+  {
+    "Pokemon": "Electabuzz",
+    "Coleção": "Platinum",
+    "Número": "128/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/128/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonchan",
+    "Coleção": "Platinum",
+    "Número": "129/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/129/high.webp"
+  },
+  {
+    "Pokemon": "Scyther",
+    "Coleção": "Platinum",
+    "Número": "130/127",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/130/high.webp"
+  },
+  {
+    "Pokemon": "Lotad",
+    "Coleção": "Platinum",
+    "Número": "SH4",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/SH4/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Platinum",
+    "Número": "SH5",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/SH5/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Platinum",
+    "Número": "SH6",
+    "Imagem": "https://assets.tcgdex.net/en/pl/pl1/SH6/high.webp"
+  }
+]

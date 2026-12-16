@@ -1,0 +1,878 @@
+[
+  {
+    "Pokemon": "Deoxys Normal Forme",
+    "Coleção": "Legends Awakened",
+    "Número": "1/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/1/high.webp"
+  },
+  {
+    "Pokemon": "Dragonite",
+    "Coleção": "Legends Awakened",
+    "Número": "2/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/2/high.webp"
+  },
+  {
+    "Pokemon": "Froslass",
+    "Coleção": "Legends Awakened",
+    "Número": "3/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/3/high.webp"
+  },
+  {
+    "Pokemon": "Giratina",
+    "Coleção": "Legends Awakened",
+    "Número": "4/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/4/high.webp"
+  },
+  {
+    "Pokemon": "Gliscor",
+    "Coleção": "Legends Awakened",
+    "Número": "5/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/5/high.webp"
+  },
+  {
+    "Pokemon": "Heatran",
+    "Coleção": "Legends Awakened",
+    "Número": "6/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/6/high.webp"
+  },
+  {
+    "Pokemon": "Kingdra",
+    "Coleção": "Legends Awakened",
+    "Número": "7/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/7/high.webp"
+  },
+  {
+    "Pokemon": "Luxray",
+    "Coleção": "Legends Awakened",
+    "Número": "8/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/8/high.webp"
+  },
+  {
+    "Pokemon": "Mamoswine",
+    "Coleção": "Legends Awakened",
+    "Número": "9/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/9/high.webp"
+  },
+  {
+    "Pokemon": "Metagross",
+    "Coleção": "Legends Awakened",
+    "Número": "10/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/10/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo",
+    "Coleção": "Legends Awakened",
+    "Número": "11/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/11/high.webp"
+  },
+  {
+    "Pokemon": "Politoed",
+    "Coleção": "Legends Awakened",
+    "Número": "12/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/12/high.webp"
+  },
+  {
+    "Pokemon": "Probopass",
+    "Coleção": "Legends Awakened",
+    "Número": "13/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/13/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza",
+    "Coleção": "Legends Awakened",
+    "Número": "14/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/14/high.webp"
+  },
+  {
+    "Pokemon": "Regigigas",
+    "Coleção": "Legends Awakened",
+    "Número": "15/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/15/high.webp"
+  },
+  {
+    "Pokemon": "Spiritomb",
+    "Coleção": "Legends Awakened",
+    "Número": "16/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/16/high.webp"
+  },
+  {
+    "Pokemon": "Yanmega",
+    "Coleção": "Legends Awakened",
+    "Número": "17/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/17/high.webp"
+  },
+  {
+    "Pokemon": "Armaldo",
+    "Coleção": "Legends Awakened",
+    "Número": "18/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/18/high.webp"
+  },
+  {
+    "Pokemon": "Azelf",
+    "Coleção": "Legends Awakened",
+    "Número": "19/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/19/high.webp"
+  },
+  {
+    "Pokemon": "Bellossom",
+    "Coleção": "Legends Awakened",
+    "Número": "20/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/20/high.webp"
+  },
+  {
+    "Pokemon": "Cradily",
+    "Coleção": "Legends Awakened",
+    "Número": "21/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/21/high.webp"
+  },
+  {
+    "Pokemon": "Crawdaunt",
+    "Coleção": "Legends Awakened",
+    "Número": "22/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/22/high.webp"
+  },
+  {
+    "Pokemon": "Delcatty",
+    "Coleção": "Legends Awakened",
+    "Número": "23/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/23/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys Attack Forme",
+    "Coleção": "Legends Awakened",
+    "Número": "24/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/24/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys Defense Forme",
+    "Coleção": "Legends Awakened",
+    "Número": "25/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/25/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys Speed Forme",
+    "Coleção": "Legends Awakened",
+    "Número": "26/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/26/high.webp"
+  },
+  {
+    "Pokemon": "Ditto",
+    "Coleção": "Legends Awakened",
+    "Número": "27/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/27/high.webp"
+  },
+  {
+    "Pokemon": "Forretress",
+    "Coleção": "Legends Awakened",
+    "Número": "28/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/28/high.webp"
+  },
+  {
+    "Pokemon": "Groudon",
+    "Coleção": "Legends Awakened",
+    "Número": "29/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/29/high.webp"
+  },
+  {
+    "Pokemon": "Heatran",
+    "Coleção": "Legends Awakened",
+    "Número": "30/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/30/high.webp"
+  },
+  {
+    "Pokemon": "Jirachi",
+    "Coleção": "Legends Awakened",
+    "Número": "31/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/31/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre",
+    "Coleção": "Legends Awakened",
+    "Número": "32/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/32/high.webp"
+  },
+  {
+    "Pokemon": "Lopunny",
+    "Coleção": "Legends Awakened",
+    "Número": "33/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/33/high.webp"
+  },
+  {
+    "Pokemon": "Mesprit",
+    "Coleção": "Legends Awakened",
+    "Número": "34/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/34/high.webp"
+  },
+  {
+    "Pokemon": "Poliwrath",
+    "Coleção": "Legends Awakened",
+    "Número": "35/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/35/high.webp"
+  },
+  {
+    "Pokemon": "Regice",
+    "Coleção": "Legends Awakened",
+    "Número": "36/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/36/high.webp"
+  },
+  {
+    "Pokemon": "Regigigas",
+    "Coleção": "Legends Awakened",
+    "Número": "37/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/37/high.webp"
+  },
+  {
+    "Pokemon": "Regirock",
+    "Coleção": "Legends Awakened",
+    "Número": "38/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/38/high.webp"
+  },
+  {
+    "Pokemon": "Registeel",
+    "Coleção": "Legends Awakened",
+    "Número": "39/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/39/high.webp"
+  },
+  {
+    "Pokemon": "Shedinja",
+    "Coleção": "Legends Awakened",
+    "Número": "40/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/40/high.webp"
+  },
+  {
+    "Pokemon": "Torkoal",
+    "Coleção": "Legends Awakened",
+    "Número": "41/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/41/high.webp"
+  },
+  {
+    "Pokemon": "Unown !",
+    "Coleção": "Legends Awakened",
+    "Número": "42/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/42/high.webp"
+  },
+  {
+    "Pokemon": "Uxie",
+    "Coleção": "Legends Awakened",
+    "Número": "43/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/43/high.webp"
+  },
+  {
+    "Pokemon": "Victreebel",
+    "Coleção": "Legends Awakened",
+    "Número": "44/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/44/high.webp"
+  },
+  {
+    "Pokemon": "Vileplume",
+    "Coleção": "Legends Awakened",
+    "Número": "45/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/45/high.webp"
+  },
+  {
+    "Pokemon": "Anorith",
+    "Coleção": "Legends Awakened",
+    "Número": "46/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/46/high.webp"
+  },
+  {
+    "Pokemon": "Camerupt",
+    "Coleção": "Legends Awakened",
+    "Número": "47/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/47/high.webp"
+  },
+  {
+    "Pokemon": "Castform",
+    "Coleção": "Legends Awakened",
+    "Número": "48/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/48/high.webp"
+  },
+  {
+    "Pokemon": "Castform Rain Form",
+    "Coleção": "Legends Awakened",
+    "Número": "49/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/49/high.webp"
+  },
+  {
+    "Pokemon": "Castform Snow-cloud Form",
+    "Coleção": "Legends Awakened",
+    "Número": "50/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/50/high.webp"
+  },
+  {
+    "Pokemon": "Castform Forma Ensolarada",
+    "Coleção": "Legends Awakened",
+    "Número": "51/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/51/high.webp"
+  },
+  {
+    "Pokemon": "Dragonair",
+    "Coleção": "Legends Awakened",
+    "Número": "52/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/52/high.webp"
+  },
+  {
+    "Pokemon": "Drifblim",
+    "Coleção": "Legends Awakened",
+    "Número": "53/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/53/high.webp"
+  },
+  {
+    "Pokemon": "Exeggutor",
+    "Coleção": "Legends Awakened",
+    "Número": "54/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/54/high.webp"
+  },
+  {
+    "Pokemon": "Gliscor",
+    "Coleção": "Legends Awakened",
+    "Número": "55/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/55/high.webp"
+  },
+  {
+    "Pokemon": "Grumpig",
+    "Coleção": "Legends Awakened",
+    "Número": "56/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/56/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Legends Awakened",
+    "Número": "57/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/57/high.webp"
+  },
+  {
+    "Pokemon": "Lanturn",
+    "Coleção": "Legends Awakened",
+    "Número": "58/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/58/high.webp"
+  },
+  {
+    "Pokemon": "Lanturn",
+    "Coleção": "Legends Awakened",
+    "Número": "59/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/59/high.webp"
+  },
+  {
+    "Pokemon": "Ledian",
+    "Coleção": "Legends Awakened",
+    "Número": "60/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/60/high.webp"
+  },
+  {
+    "Pokemon": "Lucario",
+    "Coleção": "Legends Awakened",
+    "Número": "61/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/61/high.webp"
+  },
+  {
+    "Pokemon": "Luxio",
+    "Coleção": "Legends Awakened",
+    "Número": "62/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/62/high.webp"
+  },
+  {
+    "Pokemon": "Marowak",
+    "Coleção": "Legends Awakened",
+    "Número": "63/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/63/high.webp"
+  },
+  {
+    "Pokemon": "Metang",
+    "Coleção": "Legends Awakened",
+    "Número": "64/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/64/high.webp"
+  },
+  {
+    "Pokemon": "Metang",
+    "Coleção": "Legends Awakened",
+    "Número": "65/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/65/high.webp"
+  },
+  {
+    "Pokemon": "Mightyena",
+    "Coleção": "Legends Awakened",
+    "Número": "66/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/66/high.webp"
+  },
+  {
+    "Pokemon": "Ninjask",
+    "Coleção": "Legends Awakened",
+    "Número": "67/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/67/high.webp"
+  },
+  {
+    "Pokemon": "Persian",
+    "Coleção": "Legends Awakened",
+    "Número": "68/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/68/high.webp"
+  },
+  {
+    "Pokemon": "Piloswine",
+    "Coleção": "Legends Awakened",
+    "Número": "69/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/69/high.webp"
+  },
+  {
+    "Pokemon": "Seadra",
+    "Coleção": "Legends Awakened",
+    "Número": "70/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/70/high.webp"
+  },
+  {
+    "Pokemon": "Starmie",
+    "Coleção": "Legends Awakened",
+    "Número": "71/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/71/high.webp"
+  },
+  {
+    "Pokemon": "Swalot",
+    "Coleção": "Legends Awakened",
+    "Número": "72/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/72/high.webp"
+  },
+  {
+    "Pokemon": "Swellow",
+    "Coleção": "Legends Awakened",
+    "Número": "73/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/73/high.webp"
+  },
+  {
+    "Pokemon": "Tauros",
+    "Coleção": "Legends Awakened",
+    "Número": "74/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/74/high.webp"
+  },
+  {
+    "Pokemon": "Tentacruel",
+    "Coleção": "Legends Awakened",
+    "Número": "75/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/75/high.webp"
+  },
+  {
+    "Pokemon": "Unown J",
+    "Coleção": "Legends Awakened",
+    "Número": "76/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/76/high.webp"
+  },
+  {
+    "Pokemon": "Unown R",
+    "Coleção": "Legends Awakened",
+    "Número": "77/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/77/high.webp"
+  },
+  {
+    "Pokemon": "Unown U",
+    "Coleção": "Legends Awakened",
+    "Número": "78/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/78/high.webp"
+  },
+  {
+    "Pokemon": "Unown-V",
+    "Coleção": "Legends Awakened",
+    "Número": "79/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/79/high.webp"
+  },
+  {
+    "Pokemon": "Unown W",
+    "Coleção": "Legends Awakened",
+    "Número": "80/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/80/high.webp"
+  },
+  {
+    "Pokemon": "Unown Y",
+    "Coleção": "Legends Awakened",
+    "Número": "81/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/81/high.webp"
+  },
+  {
+    "Pokemon": "Unown ?",
+    "Coleção": "Legends Awakened",
+    "Número": "82/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/82/high.webp"
+  },
+  {
+    "Pokemon": "Beldum",
+    "Coleção": "Legends Awakened",
+    "Número": "83/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/83/high.webp"
+  },
+  {
+    "Pokemon": "Beldum",
+    "Coleção": "Legends Awakened",
+    "Número": "84/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/84/high.webp"
+  },
+  {
+    "Pokemon": "Bellsprout",
+    "Coleção": "Legends Awakened",
+    "Número": "85/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/85/high.webp"
+  },
+  {
+    "Pokemon": "Buneary",
+    "Coleção": "Legends Awakened",
+    "Número": "86/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/86/high.webp"
+  },
+  {
+    "Pokemon": "Chinchou",
+    "Coleção": "Legends Awakened",
+    "Número": "87/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/87/high.webp"
+  },
+  {
+    "Pokemon": "Chinchou",
+    "Coleção": "Legends Awakened",
+    "Número": "88/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/88/high.webp"
+  },
+  {
+    "Pokemon": "Corphish",
+    "Coleção": "Legends Awakened",
+    "Número": "89/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/89/high.webp"
+  },
+  {
+    "Pokemon": "Cubone",
+    "Coleção": "Legends Awakened",
+    "Número": "90/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/90/high.webp"
+  },
+  {
+    "Pokemon": "Dratini",
+    "Coleção": "Legends Awakened",
+    "Número": "91/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/91/high.webp"
+  },
+  {
+    "Pokemon": "Drifloon",
+    "Coleção": "Legends Awakened",
+    "Número": "92/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/92/high.webp"
+  },
+  {
+    "Pokemon": "Exeggcute",
+    "Coleção": "Legends Awakened",
+    "Número": "93/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/93/high.webp"
+  },
+  {
+    "Pokemon": "Gligar",
+    "Coleção": "Legends Awakened",
+    "Número": "94/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/94/high.webp"
+  },
+  {
+    "Pokemon": "Gligar",
+    "Coleção": "Legends Awakened",
+    "Número": "95/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/95/high.webp"
+  },
+  {
+    "Pokemon": "Gloom",
+    "Coleção": "Legends Awakened",
+    "Número": "96/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/96/high.webp"
+  },
+  {
+    "Pokemon": "Gloom",
+    "Coleção": "Legends Awakened",
+    "Número": "97/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/97/high.webp"
+  },
+  {
+    "Pokemon": "Gulpin",
+    "Coleção": "Legends Awakened",
+    "Número": "98/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/98/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonchan",
+    "Coleção": "Legends Awakened",
+    "Número": "99/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/99/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonlee",
+    "Coleção": "Legends Awakened",
+    "Número": "100/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/100/high.webp"
+  },
+  {
+    "Pokemon": "Hitmontop",
+    "Coleção": "Legends Awakened",
+    "Número": "101/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/101/high.webp"
+  },
+  {
+    "Pokemon": "Horsea",
+    "Coleção": "Legends Awakened",
+    "Número": "102/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/102/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Legends Awakened",
+    "Número": "103/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/103/high.webp"
+  },
+  {
+    "Pokemon": "Ledyba",
+    "Coleção": "Legends Awakened",
+    "Número": "104/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/104/high.webp"
+  },
+  {
+    "Pokemon": "Lileep",
+    "Coleção": "Legends Awakened",
+    "Número": "105/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/105/high.webp"
+  },
+  {
+    "Pokemon": "Meowth",
+    "Coleção": "Legends Awakened",
+    "Número": "106/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/106/high.webp"
+  },
+  {
+    "Pokemon": "Misdreavus",
+    "Coleção": "Legends Awakened",
+    "Número": "107/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/107/high.webp"
+  },
+  {
+    "Pokemon": "Nincada",
+    "Coleção": "Legends Awakened",
+    "Número": "108/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/108/high.webp"
+  },
+  {
+    "Pokemon": "Nosepass",
+    "Coleção": "Legends Awakened",
+    "Número": "109/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/109/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "Legends Awakened",
+    "Número": "110/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/110/high.webp"
+  },
+  {
+    "Pokemon": "Oddish",
+    "Coleção": "Legends Awakened",
+    "Número": "111/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/111/high.webp"
+  },
+  {
+    "Pokemon": "Oddish",
+    "Coleção": "Legends Awakened",
+    "Número": "112/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/112/high.webp"
+  },
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Legends Awakened",
+    "Número": "113/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/113/high.webp"
+  },
+  {
+    "Pokemon": "Poliwag",
+    "Coleção": "Legends Awakened",
+    "Número": "114/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/114/high.webp"
+  },
+  {
+    "Pokemon": "Poliwhirl",
+    "Coleção": "Legends Awakened",
+    "Número": "115/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/115/high.webp"
+  },
+  {
+    "Pokemon": "Poochyena",
+    "Coleção": "Legends Awakened",
+    "Número": "116/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/116/high.webp"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Legends Awakened",
+    "Número": "117/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/117/high.webp"
+  },
+  {
+    "Pokemon": "Shinx",
+    "Coleção": "Legends Awakened",
+    "Número": "118/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/118/high.webp"
+  },
+  {
+    "Pokemon": "Skitty",
+    "Coleção": "Legends Awakened",
+    "Número": "119/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/119/high.webp"
+  },
+  {
+    "Pokemon": "Sneasel",
+    "Coleção": "Legends Awakened",
+    "Número": "120/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/120/high.webp"
+  },
+  {
+    "Pokemon": "Spoink",
+    "Coleção": "Legends Awakened",
+    "Número": "121/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/121/high.webp"
+  },
+  {
+    "Pokemon": "Staryu",
+    "Coleção": "Legends Awakened",
+    "Número": "122/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/122/high.webp"
+  },
+  {
+    "Pokemon": "Swinub",
+    "Coleção": "Legends Awakened",
+    "Número": "123/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/123/high.webp"
+  },
+  {
+    "Pokemon": "Taillow",
+    "Coleção": "Legends Awakened",
+    "Número": "124/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/124/high.webp"
+  },
+  {
+    "Pokemon": "Tentacool",
+    "Coleção": "Legends Awakened",
+    "Número": "125/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/125/high.webp"
+  },
+  {
+    "Pokemon": "Tyrogue",
+    "Coleção": "Legends Awakened",
+    "Número": "126/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/126/high.webp"
+  },
+  {
+    "Pokemon": "Weepinbell",
+    "Coleção": "Legends Awakened",
+    "Número": "127/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/127/high.webp"
+  },
+  {
+    "Pokemon": "Yanma",
+    "Coleção": "Legends Awakened",
+    "Número": "128/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/128/high.webp"
+  },
+  {
+    "Pokemon": "Bubble Coat",
+    "Coleção": "Legends Awakened",
+    "Número": "129/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/129/high.webp"
+  },
+  {
+    "Pokemon": "Buck's Training",
+    "Coleção": "Legends Awakened",
+    "Número": "130/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/130/high.webp"
+  },
+  {
+    "Pokemon": "Feelings da Cíntia",
+    "Coleção": "Legends Awakened",
+    "Número": "131/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/131/high.webp"
+  },
+  {
+    "Pokemon": "Energy Pickup",
+    "Coleção": "Legends Awakened",
+    "Número": "132/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/132/high.webp"
+  },
+  {
+    "Pokemon": "Poké Radar",
+    "Coleção": "Legends Awakened",
+    "Número": "133/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/133/high.webp"
+  },
+  {
+    "Pokemon": "Snowpoint Temple",
+    "Coleção": "Legends Awakened",
+    "Número": "134/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/134/high.webp"
+  },
+  {
+    "Pokemon": "Stark Mountain",
+    "Coleção": "Legends Awakened",
+    "Número": "135/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/135/high.webp"
+  },
+  {
+    "Pokemon": "Technical Machine TS-1",
+    "Coleção": "Legends Awakened",
+    "Número": "136/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/136/high.webp"
+  },
+  {
+    "Pokemon": "Technical Machine TS-2",
+    "Coleção": "Legends Awakened",
+    "Número": "137/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/137/high.webp"
+  },
+  {
+    "Pokemon": "Claw Fossil",
+    "Coleção": "Legends Awakened",
+    "Número": "138/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/138/high.webp"
+  },
+  {
+    "Pokemon": "Root Fossil",
+    "Coleção": "Legends Awakened",
+    "Número": "139/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/139/high.webp"
+  },
+  {
+    "Pokemon": "Azelf",
+    "Coleção": "Legends Awakened",
+    "Número": "140/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/140/high.webp"
+  },
+  {
+    "Pokemon": "Gliscor",
+    "Coleção": "Legends Awakened",
+    "Número": "141/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/141/high.webp"
+  },
+  {
+    "Pokemon": "Magnezone",
+    "Coleção": "Legends Awakened",
+    "Número": "142/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/142/high.webp"
+  },
+  {
+    "Pokemon": "Mesprit",
+    "Coleção": "Legends Awakened",
+    "Número": "143/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/143/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo",
+    "Coleção": "Legends Awakened",
+    "Número": "144/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/144/high.webp"
+  },
+  {
+    "Pokemon": "Rhyperior",
+    "Coleção": "Legends Awakened",
+    "Número": "145/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/145/high.webp"
+  },
+  {
+    "Pokemon": "Uxie",
+    "Coleção": "Legends Awakened",
+    "Número": "146/146",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp6/146/high.webp"
+  }
+]

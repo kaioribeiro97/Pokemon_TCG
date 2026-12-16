@@ -1,4 +1,4 @@
-const CACHE = "tcg-v22"; // troque (tcg-v8...) para forçar atualização do app
+const CACHE = "tcg-v23"; // troque (tcg-v8...) para forçar atualização do app
 const SHELL = ["./", "index.html", "tw.css", "style.css", "script.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "data/index.json"];
 // pokedex.json (~1 MB) NÃO entra no SHELL: só é baixado quando a aba Pokédex abre e, daí em diante, vem do cache.
 // cache: "reload" ignora o cache HTTP do navegador (o GitHub Pages manda guardar por 10 min);

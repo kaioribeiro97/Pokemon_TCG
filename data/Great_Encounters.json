@@ -1,0 +1,638 @@
+[
+  {
+    "Pokemon": "Blaziken",
+    "Coleção": "Great Encounters",
+    "Número": "1/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/1/high.webp"
+  },
+  {
+    "Pokemon": "Cresselia",
+    "Coleção": "Great Encounters",
+    "Número": "2/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/2/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai",
+    "Coleção": "Great Encounters",
+    "Número": "3/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/3/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai",
+    "Coleção": "Great Encounters",
+    "Número": "4/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/4/high.webp"
+  },
+  {
+    "Pokemon": "Pachirisu",
+    "Coleção": "Great Encounters",
+    "Número": "5/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/5/high.webp"
+  },
+  {
+    "Pokemon": "Porygon-Z",
+    "Coleção": "Great Encounters",
+    "Número": "6/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/6/high.webp"
+  },
+  {
+    "Pokemon": "Rotom",
+    "Coleção": "Great Encounters",
+    "Número": "7/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/7/high.webp"
+  },
+  {
+    "Pokemon": "Sceptile",
+    "Coleção": "Great Encounters",
+    "Número": "8/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/8/high.webp"
+  },
+  {
+    "Pokemon": "Swampert",
+    "Coleção": "Great Encounters",
+    "Número": "9/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/9/high.webp"
+  },
+  {
+    "Pokemon": "Tangrowth",
+    "Coleção": "Great Encounters",
+    "Número": "10/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/10/high.webp"
+  },
+  {
+    "Pokemon": "Togekiss",
+    "Coleção": "Great Encounters",
+    "Número": "11/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/11/high.webp"
+  },
+  {
+    "Pokemon": "Altaria",
+    "Coleção": "Great Encounters",
+    "Número": "12/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/12/high.webp"
+  },
+  {
+    "Pokemon": "Beedrill",
+    "Coleção": "Great Encounters",
+    "Número": "13/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/13/high.webp"
+  },
+  {
+    "Pokemon": "Butterfree",
+    "Coleção": "Great Encounters",
+    "Número": "14/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/14/high.webp"
+  },
+  {
+    "Pokemon": "Claydol",
+    "Coleção": "Great Encounters",
+    "Número": "15/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/15/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Great Encounters",
+    "Número": "16/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/16/high.webp"
+  },
+  {
+    "Pokemon": "Exploud",
+    "Coleção": "Great Encounters",
+    "Número": "17/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/17/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Great Encounters",
+    "Número": "18/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/18/high.webp"
+  },
+  {
+    "Pokemon": "Hypno",
+    "Coleção": "Great Encounters",
+    "Número": "19/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/19/high.webp"
+  },
+  {
+    "Pokemon": "Kingler",
+    "Coleção": "Great Encounters",
+    "Número": "20/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/20/high.webp"
+  },
+  {
+    "Pokemon": "Lapras",
+    "Coleção": "Great Encounters",
+    "Número": "21/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/21/high.webp"
+  },
+  {
+    "Pokemon": "Latias",
+    "Coleção": "Great Encounters",
+    "Número": "22/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/22/high.webp"
+  },
+  {
+    "Pokemon": "Latios",
+    "Coleção": "Great Encounters",
+    "Número": "23/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/23/high.webp"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Great Encounters",
+    "Número": "24/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/24/high.webp"
+  },
+  {
+    "Pokemon": "Milotic",
+    "Coleção": "Great Encounters",
+    "Número": "25/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/25/high.webp"
+  },
+  {
+    "Pokemon": "Palkia",
+    "Coleção": "Great Encounters",
+    "Número": "26/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/26/high.webp"
+  },
+  {
+    "Pokemon": "Primeape",
+    "Coleção": "Great Encounters",
+    "Número": "27/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/27/high.webp"
+  },
+  {
+    "Pokemon": "Slowking",
+    "Coleção": "Great Encounters",
+    "Número": "28/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/28/high.webp"
+  },
+  {
+    "Pokemon": "Unown H",
+    "Coleção": "Great Encounters",
+    "Número": "29/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/29/high.webp"
+  },
+  {
+    "Pokemon": "Wailord",
+    "Coleção": "Great Encounters",
+    "Número": "30/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/30/high.webp"
+  },
+  {
+    "Pokemon": "Weezing",
+    "Coleção": "Great Encounters",
+    "Número": "31/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/31/high.webp"
+  },
+  {
+    "Pokemon": "Wigglytuff",
+    "Coleção": "Great Encounters",
+    "Número": "32/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/32/high.webp"
+  },
+  {
+    "Pokemon": "Arbok",
+    "Coleção": "Great Encounters",
+    "Número": "33/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/33/high.webp"
+  },
+  {
+    "Pokemon": "Cacturne",
+    "Coleção": "Great Encounters",
+    "Número": "34/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/34/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "Great Encounters",
+    "Número": "35/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/35/high.webp"
+  },
+  {
+    "Pokemon": "Delibird",
+    "Coleção": "Great Encounters",
+    "Número": "36/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/36/high.webp"
+  },
+  {
+    "Pokemon": "Floatzel",
+    "Coleção": "Great Encounters",
+    "Número": "37/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/37/high.webp"
+  },
+  {
+    "Pokemon": "Gorebyss",
+    "Coleção": "Great Encounters",
+    "Número": "38/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/38/high.webp"
+  },
+  {
+    "Pokemon": "Granbull",
+    "Coleção": "Great Encounters",
+    "Número": "39/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/39/high.webp"
+  },
+  {
+    "Pokemon": "Grovyle",
+    "Coleção": "Great Encounters",
+    "Número": "40/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/40/high.webp"
+  },
+  {
+    "Pokemon": "Hariyama",
+    "Coleção": "Great Encounters",
+    "Número": "41/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/41/high.webp"
+  },
+  {
+    "Pokemon": "Huntail",
+    "Coleção": "Great Encounters",
+    "Número": "42/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/42/high.webp"
+  },
+  {
+    "Pokemon": "Linoone",
+    "Coleção": "Great Encounters",
+    "Número": "43/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/43/high.webp"
+  },
+  {
+    "Pokemon": "Loudred",
+    "Coleção": "Great Encounters",
+    "Número": "44/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/44/high.webp"
+  },
+  {
+    "Pokemon": "Magcargo",
+    "Coleção": "Great Encounters",
+    "Número": "45/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/45/high.webp"
+  },
+  {
+    "Pokemon": "Marshtomp",
+    "Coleção": "Great Encounters",
+    "Número": "46/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/46/high.webp"
+  },
+  {
+    "Pokemon": "Metapod",
+    "Coleção": "Great Encounters",
+    "Número": "47/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/47/high.webp"
+  },
+  {
+    "Pokemon": "Pelipper",
+    "Coleção": "Great Encounters",
+    "Número": "48/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/48/high.webp"
+  },
+  {
+    "Pokemon": "Porygon2",
+    "Coleção": "Great Encounters",
+    "Número": "49/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/49/high.webp"
+  },
+  {
+    "Pokemon": "Purugly",
+    "Coleção": "Great Encounters",
+    "Número": "50/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/50/high.webp"
+  },
+  {
+    "Pokemon": "Relicanth",
+    "Coleção": "Great Encounters",
+    "Número": "51/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/51/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Great Encounters",
+    "Número": "52/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/52/high.webp"
+  },
+  {
+    "Pokemon": "Skarmory",
+    "Coleção": "Great Encounters",
+    "Número": "53/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/53/high.webp"
+  },
+  {
+    "Pokemon": "Slowbro",
+    "Coleção": "Great Encounters",
+    "Número": "54/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/54/high.webp"
+  },
+  {
+    "Pokemon": "Togetic",
+    "Coleção": "Great Encounters",
+    "Número": "55/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/55/high.webp"
+  },
+  {
+    "Pokemon": "Unown F",
+    "Coleção": "Great Encounters",
+    "Número": "56/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/56/high.webp"
+  },
+  {
+    "Pokemon": "Unown G",
+    "Coleção": "Great Encounters",
+    "Número": "57/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/57/high.webp"
+  },
+  {
+    "Pokemon": "Wailmer",
+    "Coleção": "Great Encounters",
+    "Número": "58/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/58/high.webp"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Great Encounters",
+    "Número": "59/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/59/high.webp"
+  },
+  {
+    "Pokemon": "Baltoy",
+    "Coleção": "Great Encounters",
+    "Número": "60/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/60/high.webp"
+  },
+  {
+    "Pokemon": "Buizel",
+    "Coleção": "Great Encounters",
+    "Número": "61/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/61/high.webp"
+  },
+  {
+    "Pokemon": "Cacnea",
+    "Coleção": "Great Encounters",
+    "Número": "62/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/62/high.webp"
+  },
+  {
+    "Pokemon": "Caterpie",
+    "Coleção": "Great Encounters",
+    "Número": "63/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/63/high.webp"
+  },
+  {
+    "Pokemon": "Clamperl",
+    "Coleção": "Great Encounters",
+    "Número": "64/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/64/high.webp"
+  },
+  {
+    "Pokemon": "Drowzee",
+    "Coleção": "Great Encounters",
+    "Número": "65/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/65/high.webp"
+  },
+  {
+    "Pokemon": "Ekans",
+    "Coleção": "Great Encounters",
+    "Número": "66/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/66/high.webp"
+  },
+  {
+    "Pokemon": "Feebas",
+    "Coleção": "Great Encounters",
+    "Número": "67/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/67/high.webp"
+  },
+  {
+    "Pokemon": "Glameow",
+    "Coleção": "Great Encounters",
+    "Número": "68/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/68/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Great Encounters",
+    "Número": "69/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/69/high.webp"
+  },
+  {
+    "Pokemon": "Igglybuff",
+    "Coleção": "Great Encounters",
+    "Número": "70/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/70/high.webp"
+  },
+  {
+    "Pokemon": "Illumise",
+    "Coleção": "Great Encounters",
+    "Número": "71/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/71/high.webp"
+  },
+  {
+    "Pokemon": "Jigglypuff",
+    "Coleção": "Great Encounters",
+    "Número": "72/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/72/high.webp"
+  },
+  {
+    "Pokemon": "Kakuna",
+    "Coleção": "Great Encounters",
+    "Número": "73/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/73/high.webp"
+  },
+  {
+    "Pokemon": "Koffing",
+    "Coleção": "Great Encounters",
+    "Número": "74/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/74/high.webp"
+  },
+  {
+    "Pokemon": "Krabby",
+    "Coleção": "Great Encounters",
+    "Número": "75/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/75/high.webp"
+  },
+  {
+    "Pokemon": "Lunatone",
+    "Coleção": "Great Encounters",
+    "Número": "76/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/76/high.webp"
+  },
+  {
+    "Pokemon": "Luvdisc",
+    "Coleção": "Great Encounters",
+    "Número": "77/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/77/high.webp"
+  },
+  {
+    "Pokemon": "Makuhita",
+    "Coleção": "Great Encounters",
+    "Número": "78/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/78/high.webp"
+  },
+  {
+    "Pokemon": "Mankey",
+    "Coleção": "Great Encounters",
+    "Número": "79/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/79/high.webp"
+  },
+  {
+    "Pokemon": "Mudkip",
+    "Coleção": "Great Encounters",
+    "Número": "80/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/80/high.webp"
+  },
+  {
+    "Pokemon": "Porygon",
+    "Coleção": "Great Encounters",
+    "Número": "81/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/81/high.webp"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Great Encounters",
+    "Número": "82/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/82/high.webp"
+  },
+  {
+    "Pokemon": "Slugma",
+    "Coleção": "Great Encounters",
+    "Número": "83/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/83/high.webp"
+  },
+  {
+    "Pokemon": "Snubbull",
+    "Coleção": "Great Encounters",
+    "Número": "84/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/84/high.webp"
+  },
+  {
+    "Pokemon": "Solrock",
+    "Coleção": "Great Encounters",
+    "Número": "85/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/85/high.webp"
+  },
+  {
+    "Pokemon": "Swablu",
+    "Coleção": "Great Encounters",
+    "Número": "86/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/86/high.webp"
+  },
+  {
+    "Pokemon": "Tangela",
+    "Coleção": "Great Encounters",
+    "Número": "87/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/87/high.webp"
+  },
+  {
+    "Pokemon": "Togepi",
+    "Coleção": "Great Encounters",
+    "Número": "88/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/88/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "Great Encounters",
+    "Número": "89/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/89/high.webp"
+  },
+  {
+    "Pokemon": "Treecko",
+    "Coleção": "Great Encounters",
+    "Número": "90/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/90/high.webp"
+  },
+  {
+    "Pokemon": "Unown L",
+    "Coleção": "Great Encounters",
+    "Número": "91/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/91/high.webp"
+  },
+  {
+    "Pokemon": "Volbeat",
+    "Coleção": "Great Encounters",
+    "Número": "92/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/92/high.webp"
+  },
+  {
+    "Pokemon": "Weedle",
+    "Coleção": "Great Encounters",
+    "Número": "93/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/93/high.webp"
+  },
+  {
+    "Pokemon": "Whismur",
+    "Coleção": "Great Encounters",
+    "Número": "94/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/94/high.webp"
+  },
+  {
+    "Pokemon": "Wingull",
+    "Coleção": "Great Encounters",
+    "Número": "95/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/95/high.webp"
+  },
+  {
+    "Pokemon": "Zigzagoon",
+    "Coleção": "Great Encounters",
+    "Número": "96/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/96/high.webp"
+  },
+  {
+    "Pokemon": "Amulet Coin",
+    "Coleção": "Great Encounters",
+    "Número": "97/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/97/high.webp"
+  },
+  {
+    "Pokemon": "Felicity's Drawing",
+    "Coleção": "Great Encounters",
+    "Número": "98/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/98/high.webp"
+  },
+  {
+    "Pokemon": "Sobras",
+    "Coleção": "Great Encounters",
+    "Número": "99/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/99/high.webp"
+  },
+  {
+    "Pokemon": "Moonlight Stadium",
+    "Coleção": "Great Encounters",
+    "Número": "100/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/100/high.webp"
+  },
+  {
+    "Pokemon": "Premier Ball",
+    "Coleção": "Great Encounters",
+    "Número": "101/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/101/high.webp"
+  },
+  {
+    "Pokemon": "Doce Raro",
+    "Coleção": "Great Encounters",
+    "Número": "102/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/102/high.webp"
+  },
+  {
+    "Pokemon": "Cresselia",
+    "Coleção": "Great Encounters",
+    "Número": "103/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/103/high.webp"
+  },
+  {
+    "Pokemon": "Darkrai",
+    "Coleção": "Great Encounters",
+    "Número": "104/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/104/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Great Encounters",
+    "Número": "105/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/105/high.webp"
+  },
+  {
+    "Pokemon": "Palkia",
+    "Coleção": "Great Encounters",
+    "Número": "106/106",
+    "Imagem": "https://assets.tcgdex.net/en/dp/dp4/106/high.webp"
+  }
+]

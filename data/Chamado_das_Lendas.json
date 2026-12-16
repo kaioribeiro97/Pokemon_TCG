@@ -1,0 +1,638 @@
+[
+  {
+    "Pokemon": "Clefable",
+    "Coleção": "Chamado das Lendas",
+    "Número": "1/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/1/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "Chamado das Lendas",
+    "Número": "2/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/2/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Chamado das Lendas",
+    "Número": "3/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/3/high.webp"
+  },
+  {
+    "Pokemon": "Espeon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "4/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/4/high.webp"
+  },
+  {
+    "Pokemon": "Forretress",
+    "Coleção": "Chamado das Lendas",
+    "Número": "5/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/5/high.webp"
+  },
+  {
+    "Pokemon": "Groudon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "6/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/6/high.webp"
+  },
+  {
+    "Pokemon": "Gyarados",
+    "Coleção": "Chamado das Lendas",
+    "Número": "7/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/7/high.webp"
+  },
+  {
+    "Pokemon": "Hitmontop",
+    "Coleção": "Chamado das Lendas",
+    "Número": "8/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/8/high.webp"
+  },
+  {
+    "Pokemon": "Ho-Oh",
+    "Coleção": "Chamado das Lendas",
+    "Número": "9/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/9/high.webp"
+  },
+  {
+    "Pokemon": "Houndoom",
+    "Coleção": "Chamado das Lendas",
+    "Número": "10/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/10/high.webp"
+  },
+  {
+    "Pokemon": "Jirachi",
+    "Coleção": "Chamado das Lendas",
+    "Número": "11/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/11/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre",
+    "Coleção": "Chamado das Lendas",
+    "Número": "12/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/12/high.webp"
+  },
+  {
+    "Pokemon": "Leafeon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "13/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/13/high.webp"
+  },
+  {
+    "Pokemon": "Lucario",
+    "Coleção": "Chamado das Lendas",
+    "Número": "14/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/14/high.webp"
+  },
+  {
+    "Pokemon": "Lugia",
+    "Coleção": "Chamado das Lendas",
+    "Número": "15/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/15/high.webp"
+  },
+  {
+    "Pokemon": "Magmortar",
+    "Coleção": "Chamado das Lendas",
+    "Número": "16/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/16/high.webp"
+  },
+  {
+    "Pokemon": "Ninetales",
+    "Coleção": "Chamado das Lendas",
+    "Número": "17/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/17/high.webp"
+  },
+  {
+    "Pokemon": "Pachirisu",
+    "Coleção": "Chamado das Lendas",
+    "Número": "18/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/18/high.webp"
+  },
+  {
+    "Pokemon": "Palkia",
+    "Coleção": "Chamado das Lendas",
+    "Número": "19/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/19/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza",
+    "Coleção": "Chamado das Lendas",
+    "Número": "20/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/20/high.webp"
+  },
+  {
+    "Pokemon": "Smeargle",
+    "Coleção": "Chamado das Lendas",
+    "Número": "21/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/21/high.webp"
+  },
+  {
+    "Pokemon": "Umbreon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "22/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/22/high.webp"
+  },
+  {
+    "Pokemon": "Ampharos",
+    "Coleção": "Chamado das Lendas",
+    "Número": "23/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/23/high.webp"
+  },
+  {
+    "Pokemon": "Cleffa",
+    "Coleção": "Chamado das Lendas",
+    "Número": "24/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/24/high.webp"
+  },
+  {
+    "Pokemon": "Feraligatr",
+    "Coleção": "Chamado das Lendas",
+    "Número": "25/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/25/high.webp"
+  },
+  {
+    "Pokemon": "Granbull",
+    "Coleção": "Chamado das Lendas",
+    "Número": "26/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/26/high.webp"
+  },
+  {
+    "Pokemon": "Meganium",
+    "Coleção": "Chamado das Lendas",
+    "Número": "27/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/27/high.webp"
+  },
+  {
+    "Pokemon": "Mismagius",
+    "Coleção": "Chamado das Lendas",
+    "Número": "28/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/28/high.webp"
+  },
+  {
+    "Pokemon": "Mr. Mime",
+    "Coleção": "Chamado das Lendas",
+    "Número": "29/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/29/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeot",
+    "Coleção": "Chamado das Lendas",
+    "Número": "30/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/30/high.webp"
+  },
+  {
+    "Pokemon": "Skarmory",
+    "Coleção": "Chamado das Lendas",
+    "Número": "31/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/31/high.webp"
+  },
+  {
+    "Pokemon": "Slowking",
+    "Coleção": "Chamado das Lendas",
+    "Número": "32/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/32/high.webp"
+  },
+  {
+    "Pokemon": "Snorlax",
+    "Coleção": "Chamado das Lendas",
+    "Número": "33/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/33/high.webp"
+  },
+  {
+    "Pokemon": "Tangrowth",
+    "Coleção": "Chamado das Lendas",
+    "Número": "34/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/34/high.webp"
+  },
+  {
+    "Pokemon": "Typhlosion",
+    "Coleção": "Chamado das Lendas",
+    "Número": "35/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/35/high.webp"
+  },
+  {
+    "Pokemon": "Tyrogue",
+    "Coleção": "Chamado das Lendas",
+    "Número": "36/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/36/high.webp"
+  },
+  {
+    "Pokemon": "Ursaring",
+    "Coleção": "Chamado das Lendas",
+    "Número": "37/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/37/high.webp"
+  },
+  {
+    "Pokemon": "Weezing",
+    "Coleção": "Chamado das Lendas",
+    "Número": "38/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/38/high.webp"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Chamado das Lendas",
+    "Número": "39/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/39/high.webp"
+  },
+  {
+    "Pokemon": "Bayleef",
+    "Coleção": "Chamado das Lendas",
+    "Número": "40/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/40/high.webp"
+  },
+  {
+    "Pokemon": "Croconaw",
+    "Coleção": "Chamado das Lendas",
+    "Número": "41/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/41/high.webp"
+  },
+  {
+    "Pokemon": "Donphan",
+    "Coleção": "Chamado das Lendas",
+    "Número": "42/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/42/high.webp"
+  },
+  {
+    "Pokemon": "Flaaffy",
+    "Coleção": "Chamado das Lendas",
+    "Número": "43/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/43/high.webp"
+  },
+  {
+    "Pokemon": "Flareon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "44/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/44/high.webp"
+  },
+  {
+    "Pokemon": "Jolteon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "45/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/45/high.webp"
+  },
+  {
+    "Pokemon": "Magby",
+    "Coleção": "Chamado das Lendas",
+    "Número": "46/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/46/high.webp"
+  },
+  {
+    "Pokemon": "Mime Jr.",
+    "Coleção": "Chamado das Lendas",
+    "Número": "47/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/47/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeotto",
+    "Coleção": "Chamado das Lendas",
+    "Número": "48/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/48/high.webp"
+  },
+  {
+    "Pokemon": "Quilava",
+    "Coleção": "Chamado das Lendas",
+    "Número": "49/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/49/high.webp"
+  },
+  {
+    "Pokemon": "Riolu",
+    "Coleção": "Chamado das Lendas",
+    "Número": "50/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/50/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Chamado das Lendas",
+    "Número": "51/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/51/high.webp"
+  },
+  {
+    "Pokemon": "Vaporeon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "52/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/52/high.webp"
+  },
+  {
+    "Pokemon": "Chikorita",
+    "Coleção": "Chamado das Lendas",
+    "Número": "53/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/53/high.webp"
+  },
+  {
+    "Pokemon": "Clefairy",
+    "Coleção": "Chamado das Lendas",
+    "Número": "54/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/54/high.webp"
+  },
+  {
+    "Pokemon": "Cyndaquil",
+    "Coleção": "Chamado das Lendas",
+    "Número": "55/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/55/high.webp"
+  },
+  {
+    "Pokemon": "Eevee",
+    "Coleção": "Chamado das Lendas",
+    "Número": "56/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/56/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonchan",
+    "Coleção": "Chamado das Lendas",
+    "Número": "57/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/57/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonlee",
+    "Coleção": "Chamado das Lendas",
+    "Número": "58/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/58/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Chamado das Lendas",
+    "Número": "59/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/59/high.webp"
+  },
+  {
+    "Pokemon": "Koffing",
+    "Coleção": "Chamado das Lendas",
+    "Número": "60/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/60/high.webp"
+  },
+  {
+    "Pokemon": "Magikarp",
+    "Coleção": "Chamado das Lendas",
+    "Número": "61/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/61/high.webp"
+  },
+  {
+    "Pokemon": "Magmar",
+    "Coleção": "Chamado das Lendas",
+    "Número": "62/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/62/high.webp"
+  },
+  {
+    "Pokemon": "Mareep",
+    "Coleção": "Chamado das Lendas",
+    "Número": "63/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/63/high.webp"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Chamado das Lendas",
+    "Número": "64/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/64/high.webp"
+  },
+  {
+    "Pokemon": "Misdreavus",
+    "Coleção": "Chamado das Lendas",
+    "Número": "65/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/65/high.webp"
+  },
+  {
+    "Pokemon": "Phanpy",
+    "Coleção": "Chamado das Lendas",
+    "Número": "66/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/66/high.webp"
+  },
+  {
+    "Pokemon": "Pidgey",
+    "Coleção": "Chamado das Lendas",
+    "Número": "67/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/67/high.webp"
+  },
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Chamado das Lendas",
+    "Número": "68/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/68/high.webp"
+  },
+  {
+    "Pokemon": "Relicanth",
+    "Coleção": "Chamado das Lendas",
+    "Número": "69/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/69/high.webp"
+  },
+  {
+    "Pokemon": "Slowpoke",
+    "Coleção": "Chamado das Lendas",
+    "Número": "70/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/70/high.webp"
+  },
+  {
+    "Pokemon": "Snubbull",
+    "Coleção": "Chamado das Lendas",
+    "Número": "71/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/71/high.webp"
+  },
+  {
+    "Pokemon": "Tangela",
+    "Coleção": "Chamado das Lendas",
+    "Número": "72/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/72/high.webp"
+  },
+  {
+    "Pokemon": "Teddiursa",
+    "Coleção": "Chamado das Lendas",
+    "Número": "73/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/73/high.webp"
+  },
+  {
+    "Pokemon": "Totodile",
+    "Coleção": "Chamado das Lendas",
+    "Número": "74/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/74/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Chamado das Lendas",
+    "Número": "75/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/75/high.webp"
+  },
+  {
+    "Pokemon": "Cheerleader's Cheer",
+    "Coleção": "Chamado das Lendas",
+    "Número": "76/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/76/high.webp"
+  },
+  {
+    "Pokemon": "Imitadora",
+    "Coleção": "Chamado das Lendas",
+    "Número": "77/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/77/high.webp"
+  },
+  {
+    "Pokemon": "Dual Ball",
+    "Coleção": "Chamado das Lendas",
+    "Número": "78/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/78/high.webp"
+  },
+  {
+    "Pokemon": "Interviewer's Questions",
+    "Coleção": "Chamado das Lendas",
+    "Número": "79/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/79/high.webp"
+  },
+  {
+    "Pokemon": "Lost Remover",
+    "Coleção": "Chamado das Lendas",
+    "Número": "80/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/80/high.webp"
+  },
+  {
+    "Pokemon": "Lost World",
+    "Coleção": "Chamado das Lendas",
+    "Número": "81/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/81/high.webp"
+  },
+  {
+    "Pokemon": "Professor Elm's Training Method",
+    "Coleção": "Chamado das Lendas",
+    "Número": "82/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/82/high.webp"
+  },
+  {
+    "Pokemon": "Professor Oak's New Theory",
+    "Coleção": "Chamado das Lendas",
+    "Número": "83/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/83/high.webp"
+  },
+  {
+    "Pokemon": "Research Record",
+    "Coleção": "Chamado das Lendas",
+    "Número": "84/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/84/high.webp"
+  },
+  {
+    "Pokemon": "Sage's Training",
+    "Coleção": "Chamado das Lendas",
+    "Número": "85/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/85/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Chamado das Lendas",
+    "Número": "86/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/86/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Chamado das Lendas",
+    "Número": "87/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/87/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Grama",
+    "Coleção": "Chamado das Lendas",
+    "Número": "88/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/88/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Fogo",
+    "Coleção": "Chamado das Lendas",
+    "Número": "89/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/89/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Água",
+    "Coleção": "Chamado das Lendas",
+    "Número": "90/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/90/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Raio",
+    "Coleção": "Chamado das Lendas",
+    "Número": "91/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/91/high.webp"
+  },
+  {
+    "Pokemon": "Energia Psíquica",
+    "Coleção": "Chamado das Lendas",
+    "Número": "92/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/92/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Luta",
+    "Coleção": "Chamado das Lendas",
+    "Número": "93/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/93/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Chamado das Lendas",
+    "Número": "94/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/94/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Chamado das Lendas",
+    "Número": "95/95",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/95/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL1",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL1/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL10",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL10/high.webp"
+  },
+  {
+    "Pokemon": "Suicune",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL11",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL11/high.webp"
+  },
+  {
+    "Pokemon": "Dialga",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL2",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL2/high.webp"
+  },
+  {
+    "Pokemon": "Entei",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL3",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL3/high.webp"
+  },
+  {
+    "Pokemon": "Groudon",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL4",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL4/high.webp"
+  },
+  {
+    "Pokemon": "Ho-Oh",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL5",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL5/high.webp"
+  },
+  {
+    "Pokemon": "Kyogre",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL6",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL6/high.webp"
+  },
+  {
+    "Pokemon": "Lugia",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL7",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL7/high.webp"
+  },
+  {
+    "Pokemon": "Palkia",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL8",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL8/high.webp"
+  },
+  {
+    "Pokemon": "Raikou",
+    "Coleção": "Chamado das Lendas",
+    "Número": "SL9",
+    "Imagem": "https://assets.tcgdex.net/en/col/col1/SL9/high.webp"
+  }
+]

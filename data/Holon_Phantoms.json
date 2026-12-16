@@ -1,0 +1,668 @@
+[
+  {
+    "Pokemon": "Armaldo δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "1/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/1/high.webp"
+  },
+  {
+    "Pokemon": "Cradily δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "2/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/2/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "3/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/3/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "4/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/4/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "5/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/5/high.webp"
+  },
+  {
+    "Pokemon": "Deoxys δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "6/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/6/high.webp"
+  },
+  {
+    "Pokemon": "Flygon δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "7/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/7/high.webp"
+  },
+  {
+    "Pokemon": "Gyarados δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "8/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/8/high.webp"
+  },
+  {
+    "Pokemon": "Kabutops δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "9/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/9/high.webp"
+  },
+  {
+    "Pokemon": "Kingdra δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "10/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/10/high.webp"
+  },
+  {
+    "Pokemon": "Latias δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "11/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/11/high.webp"
+  },
+  {
+    "Pokemon": "Latios δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "12/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/12/high.webp"
+  },
+  {
+    "Pokemon": "Omastar δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "13/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/13/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeot δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "14/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/14/high.webp"
+  },
+  {
+    "Pokemon": "Raichu δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "15/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/15/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "16/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/16/high.webp"
+  },
+  {
+    "Pokemon": "Vileplume δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "17/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/17/high.webp"
+  },
+  {
+    "Pokemon": "Absol",
+    "Coleção": "Holon Phantoms",
+    "Número": "18/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/18/high.webp"
+  },
+  {
+    "Pokemon": "Bellossom δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "19/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/19/high.webp"
+  },
+  {
+    "Pokemon": "Blaziken",
+    "Coleção": "Holon Phantoms",
+    "Número": "20/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/20/high.webp"
+  },
+  {
+    "Pokemon": "Latias δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "21/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/21/high.webp"
+  },
+  {
+    "Pokemon": "Latios δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "22/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/22/high.webp"
+  },
+  {
+    "Pokemon": "Mawile",
+    "Coleção": "Holon Phantoms",
+    "Número": "23/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/23/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "24/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/24/high.webp"
+  },
+  {
+    "Pokemon": "Nosepass",
+    "Coleção": "Holon Phantoms",
+    "Número": "25/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/25/high.webp"
+  },
+  {
+    "Pokemon": "Rayquaza δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "26/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/26/high.webp"
+  },
+  {
+    "Pokemon": "Regice",
+    "Coleção": "Holon Phantoms",
+    "Número": "27/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/27/high.webp"
+  },
+  {
+    "Pokemon": "Regirock",
+    "Coleção": "Holon Phantoms",
+    "Número": "28/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/28/high.webp"
+  },
+  {
+    "Pokemon": "Registeel",
+    "Coleção": "Holon Phantoms",
+    "Número": "29/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/29/high.webp"
+  },
+  {
+    "Pokemon": "Relicanth",
+    "Coleção": "Holon Phantoms",
+    "Número": "30/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/30/high.webp"
+  },
+  {
+    "Pokemon": "Sableye",
+    "Coleção": "Holon Phantoms",
+    "Número": "31/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/31/high.webp"
+  },
+  {
+    "Pokemon": "Seviper",
+    "Coleção": "Holon Phantoms",
+    "Número": "32/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/32/high.webp"
+  },
+  {
+    "Pokemon": "Torkoal",
+    "Coleção": "Holon Phantoms",
+    "Número": "33/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/33/high.webp"
+  },
+  {
+    "Pokemon": "Zangoose",
+    "Coleção": "Holon Phantoms",
+    "Número": "34/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/34/high.webp"
+  },
+  {
+    "Pokemon": "Aerodactyl δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "35/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/35/high.webp"
+  },
+  {
+    "Pokemon": "Camerupt",
+    "Coleção": "Holon Phantoms",
+    "Número": "36/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/36/high.webp"
+  },
+  {
+    "Pokemon": "Chimecho δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "37/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/37/high.webp"
+  },
+  {
+    "Pokemon": "Claydol",
+    "Coleção": "Holon Phantoms",
+    "Número": "38/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/38/high.webp"
+  },
+  {
+    "Pokemon": "Combusken",
+    "Coleção": "Holon Phantoms",
+    "Número": "39/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/39/high.webp"
+  },
+  {
+    "Pokemon": "Donphan",
+    "Coleção": "Holon Phantoms",
+    "Número": "40/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/40/high.webp"
+  },
+  {
+    "Pokemon": "Exeggutor δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "41/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/41/high.webp"
+  },
+  {
+    "Pokemon": "Gloom δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "42/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/42/high.webp"
+  },
+  {
+    "Pokemon": "Golduck δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "43/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/43/high.webp"
+  },
+  {
+    "Pokemon": "Holon's Castform",
+    "Coleção": "Holon Phantoms",
+    "Número": "44/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/44/high.webp"
+  },
+  {
+    "Pokemon": "Lairon",
+    "Coleção": "Holon Phantoms",
+    "Número": "45/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/45/high.webp"
+  },
+  {
+    "Pokemon": "Manectric",
+    "Coleção": "Holon Phantoms",
+    "Número": "46/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/46/high.webp"
+  },
+  {
+    "Pokemon": "Masquerain",
+    "Coleção": "Holon Phantoms",
+    "Número": "47/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/47/high.webp"
+  },
+  {
+    "Pokemon": "Persian δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "48/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/48/high.webp"
+  },
+  {
+    "Pokemon": "Pidgeotto δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "49/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/49/high.webp"
+  },
+  {
+    "Pokemon": "Primeape δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "50/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/50/high.webp"
+  },
+  {
+    "Pokemon": "Raichu",
+    "Coleção": "Holon Phantoms",
+    "Número": "51/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/51/high.webp"
+  },
+  {
+    "Pokemon": "Seadra δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "52/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/52/high.webp"
+  },
+  {
+    "Pokemon": "Sharpedo δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "53/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/53/high.webp"
+  },
+  {
+    "Pokemon": "Vibrava δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "54/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/54/high.webp"
+  },
+  {
+    "Pokemon": "Whiscash",
+    "Coleção": "Holon Phantoms",
+    "Número": "55/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/55/high.webp"
+  },
+  {
+    "Pokemon": "Wobbuffet",
+    "Coleção": "Holon Phantoms",
+    "Número": "56/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/56/high.webp"
+  },
+  {
+    "Pokemon": "Anorith δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "57/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/57/high.webp"
+  },
+  {
+    "Pokemon": "Aron",
+    "Coleção": "Holon Phantoms",
+    "Número": "58/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/58/high.webp"
+  },
+  {
+    "Pokemon": "Baltoy",
+    "Coleção": "Holon Phantoms",
+    "Número": "59/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/59/high.webp"
+  },
+  {
+    "Pokemon": "Barboach",
+    "Coleção": "Holon Phantoms",
+    "Número": "60/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/60/high.webp"
+  },
+  {
+    "Pokemon": "Carvanha δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "61/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/61/high.webp"
+  },
+  {
+    "Pokemon": "Corphish",
+    "Coleção": "Holon Phantoms",
+    "Número": "62/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/62/high.webp"
+  },
+  {
+    "Pokemon": "Corphish",
+    "Coleção": "Holon Phantoms",
+    "Número": "63/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/63/high.webp"
+  },
+  {
+    "Pokemon": "Electrike",
+    "Coleção": "Holon Phantoms",
+    "Número": "64/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/64/high.webp"
+  },
+  {
+    "Pokemon": "Exeggcute δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "65/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/65/high.webp"
+  },
+  {
+    "Pokemon": "Horsea δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "66/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/66/high.webp"
+  },
+  {
+    "Pokemon": "Kabuto δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "67/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/67/high.webp"
+  },
+  {
+    "Pokemon": "Lileep δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "68/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/68/high.webp"
+  },
+  {
+    "Pokemon": "Magikarp δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "69/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/69/high.webp"
+  },
+  {
+    "Pokemon": "Mankey δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "70/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/70/high.webp"
+  },
+  {
+    "Pokemon": "Meowth δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "71/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/71/high.webp"
+  },
+  {
+    "Pokemon": "Numel",
+    "Coleção": "Holon Phantoms",
+    "Número": "72/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/72/high.webp"
+  },
+  {
+    "Pokemon": "Oddish δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "73/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/73/high.webp"
+  },
+  {
+    "Pokemon": "Omanyte δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "74/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/74/high.webp"
+  },
+  {
+    "Pokemon": "Phanpy",
+    "Coleção": "Holon Phantoms",
+    "Número": "75/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/75/high.webp"
+  },
+  {
+    "Pokemon": "Pichu δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "76/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/76/high.webp"
+  },
+  {
+    "Pokemon": "Pidgey δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "77/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/77/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu",
+    "Coleção": "Holon Phantoms",
+    "Número": "78/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/78/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "79/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/79/high.webp"
+  },
+  {
+    "Pokemon": "Poochyena",
+    "Coleção": "Holon Phantoms",
+    "Número": "80/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/80/high.webp"
+  },
+  {
+    "Pokemon": "Psyduck δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "81/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/81/high.webp"
+  },
+  {
+    "Pokemon": "Surskit",
+    "Coleção": "Holon Phantoms",
+    "Número": "82/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/82/high.webp"
+  },
+  {
+    "Pokemon": "Torchic",
+    "Coleção": "Holon Phantoms",
+    "Número": "83/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/83/high.webp"
+  },
+  {
+    "Pokemon": "Trapinch δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "84/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/84/high.webp"
+  },
+  {
+    "Pokemon": "Holon Adventurer",
+    "Coleção": "Holon Phantoms",
+    "Número": "85/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/85/high.webp"
+  },
+  {
+    "Pokemon": "Holon Fossil",
+    "Coleção": "Holon Phantoms",
+    "Número": "86/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/86/high.webp"
+  },
+  {
+    "Pokemon": "Holon Lake",
+    "Coleção": "Holon Phantoms",
+    "Número": "87/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/87/high.webp"
+  },
+  {
+    "Pokemon": "Mr. Stone's Project",
+    "Coleção": "Holon Phantoms",
+    "Número": "88/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/88/high.webp"
+  },
+  {
+    "Pokemon": "Professor Cozmo's Discovery",
+    "Coleção": "Holon Phantoms",
+    "Número": "89/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/89/high.webp"
+  },
+  {
+    "Pokemon": "Doce Raro",
+    "Coleção": "Holon Phantoms",
+    "Número": "90/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/90/high.webp"
+  },
+  {
+    "Pokemon": "Claw Fossil",
+    "Coleção": "Holon Phantoms",
+    "Número": "91/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/91/high.webp"
+  },
+  {
+    "Pokemon": "Mysterious Fossil",
+    "Coleção": "Holon Phantoms",
+    "Número": "92/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/92/high.webp"
+  },
+  {
+    "Pokemon": "Root Fossil",
+    "Coleção": "Holon Phantoms",
+    "Número": "93/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/93/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Escuridão",
+    "Coleção": "Holon Phantoms",
+    "Número": "94/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/94/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Metal",
+    "Coleção": "Holon Phantoms",
+    "Número": "95/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/95/high.webp"
+  },
+  {
+    "Pokemon": "Multi Energy",
+    "Coleção": "Holon Phantoms",
+    "Número": "96/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/96/high.webp"
+  },
+  {
+    "Pokemon": "Dark Metal Energy",
+    "Coleção": "Holon Phantoms",
+    "Número": "97/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/97/high.webp"
+  },
+  {
+    "Pokemon": "δ Rainbow Energy",
+    "Coleção": "Holon Phantoms",
+    "Número": "98/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/98/high.webp"
+  },
+  {
+    "Pokemon": "Crawdaunt ex",
+    "Coleção": "Holon Phantoms",
+    "Número": "99/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/99/high.webp"
+  },
+  {
+    "Pokemon": "Mew ex",
+    "Coleção": "Holon Phantoms",
+    "Número": "100/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/100/high.webp"
+  },
+  {
+    "Pokemon": "Mightyena ex",
+    "Coleção": "Holon Phantoms",
+    "Número": "101/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/101/high.webp"
+  },
+  {
+    "Pokemon": "Gyarados ☆ δ",
+    "Coleção": "Holon Phantoms",
+    "Número": "102/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/102/high.webp"
+  },
+  {
+    "Pokemon": "Mewtwo Star",
+    "Coleção": "Holon Phantoms",
+    "Número": "103/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/103/high.webp"
+  },
+  {
+    "Pokemon": "Pikachu Star",
+    "Coleção": "Holon Phantoms",
+    "Número": "104/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/104/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Grama",
+    "Coleção": "Holon Phantoms",
+    "Número": "105/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/105/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Fogo",
+    "Coleção": "Holon Phantoms",
+    "Número": "106/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/106/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Água",
+    "Coleção": "Holon Phantoms",
+    "Número": "107/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/107/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Raio",
+    "Coleção": "Holon Phantoms",
+    "Número": "108/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/108/high.webp"
+  },
+  {
+    "Pokemon": "Energia Psíquica",
+    "Coleção": "Holon Phantoms",
+    "Número": "109/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/109/high.webp"
+  },
+  {
+    "Pokemon": "Energia de Luta",
+    "Coleção": "Holon Phantoms",
+    "Número": "110/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/110/high.webp"
+  },
+  {
+    "Pokemon": "Mew",
+    "Coleção": "Holon Phantoms",
+    "Número": "111/110",
+    "Imagem": "https://assets.tcgdex.net/en/ex/ex13/111/high.webp"
+  }
+]

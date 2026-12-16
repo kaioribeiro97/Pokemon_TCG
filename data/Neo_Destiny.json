@@ -1,0 +1,680 @@
+[
+  {
+    "Pokemon": "Dark Ampharos",
+    "Coleção": "Neo Destiny",
+    "Número": "1/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/1/high.webp"
+  },
+  {
+    "Pokemon": "Dark Crobat",
+    "Coleção": "Neo Destiny",
+    "Número": "2/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/2/high.webp"
+  },
+  {
+    "Pokemon": "Dark Donphan",
+    "Coleção": "Neo Destiny",
+    "Número": "3/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/3/high.webp"
+  },
+  {
+    "Pokemon": "Dark Espeon",
+    "Coleção": "Neo Destiny",
+    "Número": "4/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/4/high.webp"
+  },
+  {
+    "Pokemon": "Dark Feraligatr",
+    "Coleção": "Neo Destiny",
+    "Número": "5/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/5/high.webp"
+  },
+  {
+    "Pokemon": "Dark Gengar",
+    "Coleção": "Neo Destiny",
+    "Número": "6/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/6/high.webp"
+  },
+  {
+    "Pokemon": "Dark Houndoom",
+    "Coleção": "Neo Destiny",
+    "Número": "7/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/7/high.webp"
+  },
+  {
+    "Pokemon": "Dark Porygon2",
+    "Coleção": "Neo Destiny",
+    "Número": "8/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/8/high.webp"
+  },
+  {
+    "Pokemon": "Dark Scizor",
+    "Coleção": "Neo Destiny",
+    "Número": "9/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/9/high.webp"
+  },
+  {
+    "Pokemon": "Dark Typhlosion",
+    "Coleção": "Neo Destiny",
+    "Número": "10/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/10/high.webp"
+  },
+  {
+    "Pokemon": "Dark Tyranitar",
+    "Coleção": "Neo Destiny",
+    "Número": "11/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/11/high.webp"
+  },
+  {
+    "Pokemon": "Light Arcanine",
+    "Coleção": "Neo Destiny",
+    "Número": "12/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/12/high.webp"
+  },
+  {
+    "Pokemon": "Light Azumarill",
+    "Coleção": "Neo Destiny",
+    "Número": "13/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/13/high.webp"
+  },
+  {
+    "Pokemon": "Light Dragonite",
+    "Coleção": "Neo Destiny",
+    "Número": "14/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/14/high.webp"
+  },
+  {
+    "Pokemon": "Light Togetic",
+    "Coleção": "Neo Destiny",
+    "Número": "15/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/15/high.webp"
+  },
+  {
+    "Pokemon": "Miracle Energy",
+    "Coleção": "Neo Destiny",
+    "Número": "16/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/16/high.webp"
+  },
+  {
+    "Pokemon": "Dark Ariados",
+    "Coleção": "Neo Destiny",
+    "Número": "17/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/17/high.webp"
+  },
+  {
+    "Pokemon": "Dark Magcargo",
+    "Coleção": "Neo Destiny",
+    "Número": "18/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/18/high.webp"
+  },
+  {
+    "Pokemon": "Dark Omastar",
+    "Coleção": "Neo Destiny",
+    "Número": "19/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/19/high.webp"
+  },
+  {
+    "Pokemon": "Dark Slowking",
+    "Coleção": "Neo Destiny",
+    "Número": "20/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/20/high.webp"
+  },
+  {
+    "Pokemon": "Dark Ursaring",
+    "Coleção": "Neo Destiny",
+    "Número": "21/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/21/high.webp"
+  },
+  {
+    "Pokemon": "Light Dragonair",
+    "Coleção": "Neo Destiny",
+    "Número": "22/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/22/high.webp"
+  },
+  {
+    "Pokemon": "Light Lanturn",
+    "Coleção": "Neo Destiny",
+    "Número": "23/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/23/high.webp"
+  },
+  {
+    "Pokemon": "Light Ledian",
+    "Coleção": "Neo Destiny",
+    "Número": "24/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/24/high.webp"
+  },
+  {
+    "Pokemon": "Light Machamp",
+    "Coleção": "Neo Destiny",
+    "Número": "25/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/25/high.webp"
+  },
+  {
+    "Pokemon": "Light Piloswine",
+    "Coleção": "Neo Destiny",
+    "Número": "26/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/26/high.webp"
+  },
+  {
+    "Pokemon": "Unown [G]",
+    "Coleção": "Neo Destiny",
+    "Número": "27/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/27/high.webp"
+  },
+  {
+    "Pokemon": "Unown [H]",
+    "Coleção": "Neo Destiny",
+    "Número": "28/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/28/high.webp"
+  },
+  {
+    "Pokemon": "Unown [W]",
+    "Coleção": "Neo Destiny",
+    "Número": "29/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/29/high.webp"
+  },
+  {
+    "Pokemon": "Unown [X]",
+    "Coleção": "Neo Destiny",
+    "Número": "30/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/30/high.webp"
+  },
+  {
+    "Pokemon": "Chansey",
+    "Coleção": "Neo Destiny",
+    "Número": "31/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/31/high.webp"
+  },
+  {
+    "Pokemon": "Dark Croconaw",
+    "Coleção": "Neo Destiny",
+    "Número": "32/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/32/high.webp"
+  },
+  {
+    "Pokemon": "Dark Exeggutor",
+    "Coleção": "Neo Destiny",
+    "Número": "33/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/33/high.webp"
+  },
+  {
+    "Pokemon": "Dark Flaaffy",
+    "Coleção": "Neo Destiny",
+    "Número": "34/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/34/high.webp"
+  },
+  {
+    "Pokemon": "Dark Forretress",
+    "Coleção": "Neo Destiny",
+    "Número": "35/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/35/high.webp"
+  },
+  {
+    "Pokemon": "Dark Haunter",
+    "Coleção": "Neo Destiny",
+    "Número": "36/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/36/high.webp"
+  },
+  {
+    "Pokemon": "Dark Omanyte",
+    "Coleção": "Neo Destiny",
+    "Número": "37/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/37/high.webp"
+  },
+  {
+    "Pokemon": "Dark Pupitar",
+    "Coleção": "Neo Destiny",
+    "Número": "38/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/38/high.webp"
+  },
+  {
+    "Pokemon": "Dark Quilava",
+    "Coleção": "Neo Destiny",
+    "Número": "39/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/39/high.webp"
+  },
+  {
+    "Pokemon": "Dark Wigglytuff",
+    "Coleção": "Neo Destiny",
+    "Número": "40/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/40/high.webp"
+  },
+  {
+    "Pokemon": "Heracross",
+    "Coleção": "Neo Destiny",
+    "Número": "41/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/41/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonlee",
+    "Coleção": "Neo Destiny",
+    "Número": "42/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/42/high.webp"
+  },
+  {
+    "Pokemon": "Houndour",
+    "Coleção": "Neo Destiny",
+    "Número": "43/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/43/high.webp"
+  },
+  {
+    "Pokemon": "Jigglypuff",
+    "Coleção": "Neo Destiny",
+    "Número": "44/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/44/high.webp"
+  },
+  {
+    "Pokemon": "Light Dewgong",
+    "Coleção": "Neo Destiny",
+    "Número": "45/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/45/high.webp"
+  },
+  {
+    "Pokemon": "Light Flareon",
+    "Coleção": "Neo Destiny",
+    "Número": "46/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/46/high.webp"
+  },
+  {
+    "Pokemon": "Light Golduck",
+    "Coleção": "Neo Destiny",
+    "Número": "47/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/47/high.webp"
+  },
+  {
+    "Pokemon": "Light Jolteon",
+    "Coleção": "Neo Destiny",
+    "Número": "48/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/48/high.webp"
+  },
+  {
+    "Pokemon": "Light Machoke",
+    "Coleção": "Neo Destiny",
+    "Número": "49/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/49/high.webp"
+  },
+  {
+    "Pokemon": "Light Ninetales",
+    "Coleção": "Neo Destiny",
+    "Número": "50/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/50/high.webp"
+  },
+  {
+    "Pokemon": "Light Slowbro",
+    "Coleção": "Neo Destiny",
+    "Número": "51/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/51/high.webp"
+  },
+  {
+    "Pokemon": "Light Vaporeon",
+    "Coleção": "Neo Destiny",
+    "Número": "52/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/52/high.webp"
+  },
+  {
+    "Pokemon": "Light Venomoth",
+    "Coleção": "Neo Destiny",
+    "Número": "53/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/53/high.webp"
+  },
+  {
+    "Pokemon": "Light Wigglytuff",
+    "Coleção": "Neo Destiny",
+    "Número": "54/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/54/high.webp"
+  },
+  {
+    "Pokemon": "Scyther",
+    "Coleção": "Neo Destiny",
+    "Número": "55/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/55/high.webp"
+  },
+  {
+    "Pokemon": "Togepi",
+    "Coleção": "Neo Destiny",
+    "Número": "56/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/56/high.webp"
+  },
+  {
+    "Pokemon": "Unown [C]",
+    "Coleção": "Neo Destiny",
+    "Número": "57/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/57/high.webp"
+  },
+  {
+    "Pokemon": "Unown [P]",
+    "Coleção": "Neo Destiny",
+    "Número": "58/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/58/high.webp"
+  },
+  {
+    "Pokemon": "Unown [Q]",
+    "Coleção": "Neo Destiny",
+    "Número": "59/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/59/high.webp"
+  },
+  {
+    "Pokemon": "Unown [Z]",
+    "Coleção": "Neo Destiny",
+    "Número": "60/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/60/high.webp"
+  },
+  {
+    "Pokemon": "Cyndaquil",
+    "Coleção": "Neo Destiny",
+    "Número": "61/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/61/high.webp"
+  },
+  {
+    "Pokemon": "Dark Octillery",
+    "Coleção": "Neo Destiny",
+    "Número": "62/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/62/high.webp"
+  },
+  {
+    "Pokemon": "Dratini",
+    "Coleção": "Neo Destiny",
+    "Número": "63/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/63/high.webp"
+  },
+  {
+    "Pokemon": "Exeggcute",
+    "Coleção": "Neo Destiny",
+    "Número": "64/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/64/high.webp"
+  },
+  {
+    "Pokemon": "Gastly",
+    "Coleção": "Neo Destiny",
+    "Número": "65/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/65/high.webp"
+  },
+  {
+    "Pokemon": "Girafarig",
+    "Coleção": "Neo Destiny",
+    "Número": "66/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/66/high.webp"
+  },
+  {
+    "Pokemon": "Gligar",
+    "Coleção": "Neo Destiny",
+    "Número": "67/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/67/high.webp"
+  },
+  {
+    "Pokemon": "Growlithe",
+    "Coleção": "Neo Destiny",
+    "Número": "68/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/68/high.webp"
+  },
+  {
+    "Pokemon": "Hitmonchan",
+    "Coleção": "Neo Destiny",
+    "Número": "69/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/69/high.webp"
+  },
+  {
+    "Pokemon": "Larvitar",
+    "Coleção": "Neo Destiny",
+    "Número": "70/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/70/high.webp"
+  },
+  {
+    "Pokemon": "Ledyba",
+    "Coleção": "Neo Destiny",
+    "Número": "71/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/71/high.webp"
+  },
+  {
+    "Pokemon": "Light Sunflora",
+    "Coleção": "Neo Destiny",
+    "Número": "72/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/72/high.webp"
+  },
+  {
+    "Pokemon": "Machop",
+    "Coleção": "Neo Destiny",
+    "Número": "73/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/73/high.webp"
+  },
+  {
+    "Pokemon": "Mantine",
+    "Coleção": "Neo Destiny",
+    "Número": "74/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/74/high.webp"
+  },
+  {
+    "Pokemon": "Mareep",
+    "Coleção": "Neo Destiny",
+    "Número": "75/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/75/high.webp"
+  },
+  {
+    "Pokemon": "Phanpy",
+    "Coleção": "Neo Destiny",
+    "Número": "76/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/76/high.webp"
+  },
+  {
+    "Pokemon": "Pineco",
+    "Coleção": "Neo Destiny",
+    "Número": "77/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/77/high.webp"
+  },
+  {
+    "Pokemon": "Porygon",
+    "Coleção": "Neo Destiny",
+    "Número": "78/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/78/high.webp"
+  },
+  {
+    "Pokemon": "Psyduck",
+    "Coleção": "Neo Destiny",
+    "Número": "79/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/79/high.webp"
+  },
+  {
+    "Pokemon": "Remoraid",
+    "Coleção": "Neo Destiny",
+    "Número": "80/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/80/high.webp"
+  },
+  {
+    "Pokemon": "Seel",
+    "Coleção": "Neo Destiny",
+    "Número": "81/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/81/high.webp"
+  },
+  {
+    "Pokemon": "Slugma",
+    "Coleção": "Neo Destiny",
+    "Número": "82/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/82/high.webp"
+  },
+  {
+    "Pokemon": "Sunkern",
+    "Coleção": "Neo Destiny",
+    "Número": "83/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/83/high.webp"
+  },
+  {
+    "Pokemon": "Swinub",
+    "Coleção": "Neo Destiny",
+    "Número": "84/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/84/high.webp"
+  },
+  {
+    "Pokemon": "Totodile",
+    "Coleção": "Neo Destiny",
+    "Número": "85/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/85/high.webp"
+  },
+  {
+    "Pokemon": "Unown [L]",
+    "Coleção": "Neo Destiny",
+    "Número": "86/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/86/high.webp"
+  },
+  {
+    "Pokemon": "Unown [S]",
+    "Coleção": "Neo Destiny",
+    "Número": "87/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/87/high.webp"
+  },
+  {
+    "Pokemon": "Unown [T]",
+    "Coleção": "Neo Destiny",
+    "Número": "88/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/88/high.webp"
+  },
+  {
+    "Pokemon": "Unown [V]",
+    "Coleção": "Neo Destiny",
+    "Número": "89/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/89/high.webp"
+  },
+  {
+    "Pokemon": "Venonat",
+    "Coleção": "Neo Destiny",
+    "Número": "90/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/90/high.webp"
+  },
+  {
+    "Pokemon": "Vulpix",
+    "Coleção": "Neo Destiny",
+    "Número": "91/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/91/high.webp"
+  },
+  {
+    "Pokemon": "Broken Ground Gym",
+    "Coleção": "Neo Destiny",
+    "Número": "92/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/92/high.webp"
+  },
+  {
+    "Pokemon": "EXP.ALL",
+    "Coleção": "Neo Destiny",
+    "Número": "93/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/93/high.webp"
+  },
+  {
+    "Pokemon": "Impostor Professor Oak's Invention",
+    "Coleção": "Neo Destiny",
+    "Número": "94/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/94/high.webp"
+  },
+  {
+    "Pokemon": "Radio Tower",
+    "Coleção": "Neo Destiny",
+    "Número": "95/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/95/high.webp"
+  },
+  {
+    "Pokemon": "Thought Wave Machine (Rocket's Secret Machine)",
+    "Coleção": "Neo Destiny",
+    "Número": "96/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/96/high.webp"
+  },
+  {
+    "Pokemon": "Counterattack Claws",
+    "Coleção": "Neo Destiny",
+    "Número": "97/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/97/high.webp"
+  },
+  {
+    "Pokemon": "Energy Amplifier",
+    "Coleção": "Neo Destiny",
+    "Número": "98/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/98/high.webp"
+  },
+  {
+    "Pokemon": "Energy Stadium",
+    "Coleção": "Neo Destiny",
+    "Número": "99/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/99/high.webp"
+  },
+  {
+    "Pokemon": "Lucky Stadium",
+    "Coleção": "Neo Destiny",
+    "Número": "100/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/100/high.webp"
+  },
+  {
+    "Pokemon": "Magnifier",
+    "Coleção": "Neo Destiny",
+    "Número": "101/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/101/high.webp"
+  },
+  {
+    "Pokemon": "Pokémon Personality Test",
+    "Coleção": "Neo Destiny",
+    "Número": "102/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/102/high.webp"
+  },
+  {
+    "Pokemon": "Evil Deeds da Equipe Rocket",
+    "Coleção": "Neo Destiny",
+    "Número": "103/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/103/high.webp"
+  },
+  {
+    "Pokemon": "Heal Powder",
+    "Coleção": "Neo Destiny",
+    "Número": "104/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/104/high.webp"
+  },
+  {
+    "Pokemon": "Mail from Bill",
+    "Coleção": "Neo Destiny",
+    "Número": "105/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/105/high.webp"
+  },
+  {
+    "Pokemon": "Shining Celebi",
+    "Coleção": "Neo Destiny",
+    "Número": "106/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/106/high.webp"
+  },
+  {
+    "Pokemon": "Shining Charizard",
+    "Coleção": "Neo Destiny",
+    "Número": "107/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/107/high.webp"
+  },
+  {
+    "Pokemon": "Shining Kabutops",
+    "Coleção": "Neo Destiny",
+    "Número": "108/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/108/high.webp"
+  },
+  {
+    "Pokemon": "Shining Mewtwo",
+    "Coleção": "Neo Destiny",
+    "Número": "109/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/109/high.webp"
+  },
+  {
+    "Pokemon": "Shining Noctowl",
+    "Coleção": "Neo Destiny",
+    "Número": "110/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/110/high.webp"
+  },
+  {
+    "Pokemon": "Shining Raichu",
+    "Coleção": "Neo Destiny",
+    "Número": "111/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/111/high.webp"
+  },
+  {
+    "Pokemon": "Shining Steelix",
+    "Coleção": "Neo Destiny",
+    "Número": "112/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/112/high.webp"
+  },
+  {
+    "Pokemon": "Shining Tyranitar",
+    "Coleção": "Neo Destiny",
+    "Número": "113/105",
+    "Imagem": "https://assets.tcgdex.net/en/neo/neo4/113/high.webp"
+  }
+]
