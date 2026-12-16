@@ -1787,6 +1787,7 @@ async function toggleCard(cardId, isOwned, silent = false) {
     if (state.currentView === 'pokedex') renderPokedex();
     if (!silent && state.currentView === 'custom-col' && state.currentThematicCollection) renderThematicCards();
     if (state.currentView === 'binders') renderBindersView();
+    scannerOnCollectionChange(cardId);
   } catch (error) {
     // Se falhar, reverte o estado local
     if (state.collections[colId]) {
@@ -3447,6 +3448,7 @@ async function setCardQty(cardId, n) {
     update[VAR_FIELD] = { [cardId]: kept.length ? kept : deleteField() };
   }
   updateGlobalProgress(); renderAlbums(); if (state.currentCollection === colId) renderCards(); if (state.currentView === "binders") renderBindersView();
+  scannerOnCollectionChange(cardId);
   try { await setDoc(userDoc("collections", colId), update, { merge: true }); }
   catch { showToast("Erro ao salvar a quantidade.", "error"); }
 }
@@ -5437,14 +5439,17 @@ function renderScanResults() {
     const col = state.collections[colIdOf(id)], has = col?.owned.has(id), qty = has ? (col.qty?.[id] || 1) : 0;
     const meta = setMetaOfCard(card);
     return `<div class="scan-result" data-id="${escHTML(id)}">
-      <img src="${escHTML(card.Imagem)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'">
+      <button type="button" class="scan-open" data-scan-open aria-label="Abrir ${escHTML(card.Pokemon)} #${escHTML(card.Número)}"><img src="${escHTML(card.Imagem)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.onerror=null;this.src='${PLACEHOLDER_IMG}'"></button>
       <div class="min-w-0">
-        <p class="font-bold text-white truncate">${escHTML(card.Pokemon)}</p>
-        <p class="text-xs text-slate-400 truncate">#${escHTML(card.Número)} · ${escHTML(card.Coleção)}${meta.codigo ? ` (${escHTML(meta.codigo)})` : ""}</p>
+        <button type="button" class="scan-open block w-full text-left" data-scan-open tabindex="-1">
+          <span class="block font-bold text-white truncate">${escHTML(card.Pokemon)}</span>
+          <span class="block text-xs text-slate-400 truncate">#${escHTML(card.Número)} · ${escHTML(card.Coleção)}${meta.codigo ? ` (${escHTML(meta.codigo)})` : ""}</span>
+        </button>
         <p class="text-[11px] mt-0.5 ${has ? "text-emerald-400" : "text-slate-500"}">${has ? `<i class="fa-solid fa-check mr-1"></i>Você tem ${qty} ${qty > 1 ? "cópias" : "cópia"}` : "Ainda não está na coleção"}</p>
         ${hasVariants(card) ? `<p class="text-[10px] text-slate-500 mt-2 mb-1">Toque na variante que você tem em mãos:</p><div class="var-picker">${variantChipsHTML(card, id)}</div>` : ""}
         <div class="flex flex-wrap gap-2 mt-2">
           <button type="button" class="btn-outline text-xs py-1.5" data-scan-add><i class="fa-solid fa-plus" aria-hidden="true"></i>${has ? "Mais 1 cópia" : "Adicionar"}</button>
+          <a class="btn-outline text-xs py-1.5 hidden" data-scan-liga target="_blank" rel="noopener"><i class="fa-solid fa-store" aria-hidden="true"></i>Ver na Liga</a>
           <button type="button" class="text-xs text-slate-400 hover:text-white transition px-2" data-scan-next><i class="fa-solid fa-camera mr-1" aria-hidden="true"></i>Escanear próxima</button>
         </div>
       </div>
@@ -5465,7 +5470,23 @@ function renderScanResults() {
       scanAdded(card);
     };
     row.querySelector("[data-scan-next]").onclick = scanNext;
+    row.querySelectorAll("[data-scan-open]").forEach(b => b.onclick = () => openCardFromScanner(card, id));
+    const liga = row.querySelector("[data-scan-liga]");
+    ligaUrl(card).then(l => { if (l?.url && liga.isConnected) { liga.href = l.url; liga.classList.remove("hidden"); } }).catch(() => {});
   });
+}
+// Abre a janela completa da carta por cima do scanner; ao fechar, volta para o scanner atualizado
+function openCardFromScanner(card, id) {
+  clearTimeout(scanner.timer);
+  const modal = $("#card-modal");
+  modal.style.zIndex = "60";
+  openModal(card, id, !!state.collections[colIdOf(id)]?.owned.has(id));
+  const obs = new MutationObserver(() => {
+    if (!modal.classList.contains("hidden")) return;
+    obs.disconnect(); modal.style.zIndex = "";
+    renderScanResults();
+  });
+  obs.observe(modal, { attributes: true, attributeFilter: ["class"] });
 }
 function scanAdded(card, variant) {
   scanner.added++;
